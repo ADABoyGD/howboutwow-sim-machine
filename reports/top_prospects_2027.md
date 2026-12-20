@@ -1,6 +1,10 @@
-# 2027 NFL Draft: Radio-Ready Scouting Reports
+# Draftcaster. The Ultimate NFL Draft Simulator.
 
-Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages from 23 big boards and 19 mock drafts. Ranks reflect the 300-player edition, which uses a depth-adjusted consensus score.
+## 2027 NFL Draft: Radio-Ready Scouting Reports, Top 60
+
+Draftcaster Consensus Big Board (Top 300), a How Bout Wow product hosted on howboutwow.com. Updated Saturday, Dec 19, 2026. Averages from 23 big boards and 19 mock drafts. Ranks reflect the 300-player edition, which uses a depth-adjusted consensus score.
+
+All 60 Top 60 prospects are listed below in consensus order, including No. 20 Boubacar Traore and No. 21 Trey'Dez Green, whose full reports were newly researched and added in the Dec 19 merge. Every prospect carries a broadcast hook, production, strengths, weaknesses, a league-neutral scheme fit, draft range and live-checked player card links. The full 300-player set is in reports/scouting_reports_2027_300.md and data/scouting_reports_2027_300.json.
 
 | Rank | Pos Rank | Player | Pos | School | Avg Board | Avg Mock | Range |
 |---|---|---|---|---|---|---|---|
@@ -69,6 +73,8 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Profile:** 6'4", 222 lbs | Junior | WR1 | Status: Not declared as of Dec 19
 
+**Broadcast hook:** The 2026 Heisman winner and unanimous No. 1 prospect is a big, fast, physical receiver who wins vertically, at the catch point and after the catch.
+
 **Production:** 2026 (12 games): 94 catches, 1,572 yards, 20 TDs, 16.7 yards per catch (CBS Sports, Tankathon). Kiper: 47 career TD catches, 8 drops on 354 career targets, 502 yards after catch in 2026.
 
 **Strengths**
@@ -86,11 +92,22 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 5 | Avg big board: 1.1 (23 boards) | Avg mock: 1.8 (19 mocks)
 
-**Note:** Won the 2026 Heisman Trophy (ESPN). Had not declared as of Dec 19 (Heavy, Columbus Dispatch); said on Dec 8 he 'might come back,' though a return would be a surprise.
+**Stock note:** Not declared as of Dec 19. Won the 2026 Heisman Trophy (ESPN). Had not declared as of Dec 19 (Heavy, Columbus Dispatch); said on Dec 8 he 'might come back,' though a return would be a surprise. Consensus No. 1 and WR1, average big board 1.1 (23 boards), average mock 1.8 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/jeremiah-smith)
+- Highlights: [YouTube: Jeremiah Smith Heisman Highlights, Top Plays of 2026 Season (Bleacher Report)](https://www.youtube.com/watch?v=mr72djOnWm0)
+- News: [B/R: Jeremiah Smith wins 2026 Heisman Trophy (Dec 2026)](https://bleacherreport.com/articles/25544503-jeremiah-smith-wins-2026-heisman-trophy-cfb-world-reacts-ohio-state-wr-joining-exclusive-club)
+- News: [B/R: Jeremiah Smith does not rule out Ohio State return ahead of Heisman ceremony (Dec 2026)](https://bleacherreport.com/articles/25543177-jeremiah-smith-doesnt-rule-out-ohio-state-return-ahead-heisman-ceremony-amid-nfl-draft-rumors)
+- Scouting: [PFN draft profile: Jeremiah Smith](https://www.profootballnetwork.com/players/jeremiah-smith/draft)
+- Scouting: [Bleacher Report scouting report: Jeremiah Smith](https://bleacherreport.com/articles/25496213-nfl-draft-2027-scouting-report-ohio-state-wr-jeremiah-smith)
 
 ## No. 2: Leonard Moore, CB, Notre Dame
 
 **Profile:** 6'2", 197 lbs | Junior | CB1 | Status: No declaration logged
+
+**Broadcast hook:** Notre Dame's top corner is a long, fast press-man bully with ball skills who can also read route concepts in zone.
 
 **Production:** 2026: 20 tackles, 1 INT, 7 passes defensed, 1 forced fumble (Tankathon). Kiper: 8 INTs and 25 pass breakups over three seasons. Reid: 38.1% completion rate allowed.
 
@@ -108,11 +125,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 5 | Avg big board: 3.3 (23 boards) | Avg mock: 5.2 (19 mocks)
 
-**Note:** No. 2 in the ESPN Kiper/Reid/Yates consensus top 10 (Dec 16).
+**Stock note:** No declaration logged. No. 2 in the ESPN Kiper/Reid/Yates consensus top 10 (Dec 16). Consensus No. 2 and CB1, average big board 3.3 (23 boards), average mock 5.2 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Leonard Moore](https://www.espn.com/college-football/player/_/id/5079629)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/leonard-moore)
+- Highlights: [YouTube: Leonard Moore college football highlights, Notre Dame cornerback, NFL Draft film (The NFL Film Room)](https://www.youtube.com/watch?v=dZjCnQF2ir4)
+- Scouting: [PFN draft profile: Leonard Moore](https://www.profootballnetwork.com/players/leonard-moore/draft)
+- Scouting: [Bleacher Report scouting report: Leonard Moore](https://bleacherreport.com/articles/25495815-nfl-draft-2027-scouting-report-notre-dame-cb-leonard-moore)
 
 ## No. 3: Colin Simmons, EDGE, Texas
 
 **Profile:** 6'3", 246 lbs | Junior | EDGE1 | Status: No declaration logged
+
+**Broadcast hook:** Texas edge rusher with an explosive first step, natural bend and a deep bag of hesitation moves, backed by elite career production.
 
 **Production:** 2026 (8 games): 35 tackles, 16.0 TFL, 10.5 sacks, 2 forced fumbles (Tankathon). Kiper: 31.5 career sacks, 44.5 TFL, 8 forced fumbles; 5.5 sacks in one game vs Tennessee.
 
@@ -130,11 +156,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 5 | Avg big board: 3.5 (23 boards) | Avg mock: 2.9 (19 mocks)
 
-**Note:** Highest average mock slot among non-QBs in the tracked mocks.
+**Stock note:** No declaration logged. Highest average mock slot among non-QBs in the tracked mocks. Consensus No. 3 and EDGE1, average big board 3.5 (23 boards), average mock 2.9 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Colin Simmons](https://www.espn.com/college-football/player/_/id/5079689)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/colin-simmons)
+- Highlights: [YouTube: Colin Simmons SEC Defensive Player of the Year, Texas Longhorns (SEC)](https://www.youtube.com/watch?v=4PRcL1Mp5WY)
+- Scouting: [PFN draft profile: Colin Simmons](https://www.profootballnetwork.com/players/colin-simmons/draft)
+- Scouting: [Bleacher Report scouting report: Colin Simmons](https://bleacherreport.com/articles/25504821-nfl-draft-2027-scouting-report-texas-edge-colin-simmons)
 
 ## No. 4: Charlie Becker, WR, Indiana
 
 **Profile:** 6'4", 208 lbs | Junior | WR2 | Status: No declaration logged
+
+**Broadcast hook:** Indiana's vertical burner pairs rare straight-line speed with elite body control on 50-50 balls.
 
 **Production:** 2026 (14 games): 73 catches, 1,409 yards, 15 TDs, 19.3 yards per catch (CBS Sports, Tankathon).
 
@@ -151,11 +186,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 6.5 (22 boards) | Avg mock: 10.9 (19 mocks)
 
-**Note:** No. 5 in the ESPN consensus top 10, higher than his mock average.
+**Stock note:** No declaration logged. No. 5 in the ESPN consensus top 10, higher than his mock average. Consensus No. 4 and WR2, average big board 6.5 (22 boards), average mock 10.9 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Charlie Becker](https://www.espn.com/college-football/player/_/id/5146735)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/charlie-becker)
+- Highlights: [YouTube: Charlie Becker 2026 season highlights, every positive play, Indiana (CFBHL)](https://www.youtube.com/watch?v=gpPtAEDY0JA)
+- Scouting: [PFN draft profile: Charlie Becker](https://www.profootballnetwork.com/players/charlie-becker/draft)
+- Scouting: [Bleacher Report scouting report: Charlie Becker](https://bleacherreport.com/articles/25497531-nfl-draft-2027-scouting-report-indiana-wr-charlie-becker)
 
 ## No. 5: Dylan Stewart, EDGE, South Carolina
 
 **Profile:** 6'5", 250 lbs | Junior | EDGE2 | Status: Declared (Dec 10, 2026)
+
+**Broadcast hook:** South Carolina edge with rare burst and bend who is dangerous as a looper on stunts, though the traits have not yet turned into big sack totals.
 
 **Production:** 2026 (8 games): 20 tackles, 6.5 TFL, 2.5 sacks, 3 forced fumbles (Tankathon). Kiper: 13.5 career sacks but 89 pressures over 32 games.
 
@@ -175,11 +219,21 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 10 | Avg big board: 5.5 (23 boards) | Avg mock: 7.5 (19 mocks)
 
-**Note:** Declared for the 2027 draft on Dec 10 (ESPN's Pete Thamel via B/R).
+**Stock note:** Declared (Dec 10, 2026). Declared for the 2027 draft on Dec 10 (ESPN's Pete Thamel via B/R). Consensus No. 5 and EDGE2, average big board 5.5 (23 boards), average mock 7.5 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Dylan Stewart](https://www.espn.com/college-football/player/_/id/5079709)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/dylan-stewart)
+- Highlights: [YouTube: Dylan Stewart 2026 highlights (Sports Productions)](https://www.youtube.com/watch?v=CusHIEoUuEI)
+- News: [B/R: Dylan Stewart declares for 2027 NFL Draft (Dec 10, 2026)](https://bleacherreport.com/articles/25543742-dylan-stewart-declares-2027-nfl-draft-where-does-south-carolina-edge-rank-br-big-board)
+- Scouting: [PFN draft profile: Dylan Stewart](https://www.profootballnetwork.com/players/dylan-stewart/draft)
+- Scouting: [Bleacher Report scouting report: Dylan Stewart](https://bleacherreport.com/articles/25518732-nfl-draft-2027-scouting-report-south-carolina-edge-dylan-stewart)
 
 ## No. 6: Drew Mestemaker, QB, Oklahoma State
 
 **Profile:** 6'3", 215 lbs | Redshirt sophomore | QB1 | Status: Declared (Dec 12, 2026)
+
+**Broadcast hook:** Oklahoma State's big-armed gunslinger leads the FBS in 20-plus-yard completions and is the consensus mock QB1, with turnover decisions the swing factor.
 
 **Production:** 2026 (12 games): 3,926 passing yards, 34 TDs, 11 INTs, 65.7% completions, 162.3 passer rating (Tankathon, CBS Sports); 181 rushing yards and 5 rushing TDs (Fox Sports, Reid).
 
@@ -199,11 +253,21 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 5 | Avg big board: 8.6 (22 boards) | Avg mock: 1.9 (19 mocks)
 
-**Note:** Declared Dec 12 and will skip Oklahoma State's Pop-Tarts Bowl vs Clemson (ESPN via Fox Sports). Former North Texas walk-on who followed coach Eric Morris to Oklahoma State.
+**Stock note:** Declared (Dec 12, 2026). Declared Dec 12 and will skip Oklahoma State's Pop-Tarts Bowl vs Clemson (ESPN via Fox Sports). Former North Texas walk-on who followed coach Eric Morris to Oklahoma State. Consensus No. 6 and QB1, average big board 8.6 (22 boards), average mock 1.9 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Drew Mestemaker](https://www.espn.com/college-football/player/_/id/5219834)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/drew-mestemaker)
+- Highlights: [YouTube: Oklahoma State QB Drew Mestemaker regular season highlights, 2026 (Big 12 Conference)](https://www.youtube.com/watch?v=nZ68Z9s5ylU)
+- News: [B/R: Drew Mestemaker declares for 2027 NFL Draft (Dec 12, 2026)](https://bleacherreport.com/articles/25534676-drew-mestemaker-declares-2027-nfl-draft-where-does-oklahoma-state-qb-rank-br-big-board)
+- Scouting: [PFN draft profile: Drew Mestemaker](https://www.profootballnetwork.com/players/drew-mestemaker/draft)
+- Scouting: [Bleacher Report scouting report: Drew Mestemaker](https://bleacherreport.com/articles/25505931-nfl-draft-2027-scouting-report-oklahoma-state-qb-drew-mestemaker)
 
 ## No. 7: Chris Cole, LB, Georgia
 
 **Profile:** 6'3", 235 lbs | Junior | LB1 | Status: No declaration logged
+
+**Broadcast hook:** Georgia's Bednarik Award-winning linebacker brings safety-like speed at 235 pounds and can play inside or outside, in the run game, coverage or as a blitzer.
 
 **Production:** 2026 (13 games): 78 tackles, 15.0 TFL, 6.0 sacks, 3 passes defensed, 1 forced fumble (Tankathon).
 
@@ -221,11 +285,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 9.4 (21 boards) | Avg mock: 13.1 (19 mocks)
 
-**Note:** No. 7 in the ESPN consensus top 10. MDDB consensus mock has him going to Dallas at No. 16.
+**Stock note:** No declaration logged. No. 7 in the ESPN consensus top 10. MDDB consensus mock has him going to Dallas at No. 16. Consensus No. 7 and LB1, average big board 9.4 (21 boards), average mock 13.1 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Chris Cole](https://www.espn.com/college-football/player/_/id/5145410)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/chris-cole)
+- Highlights: [YouTube: Chris Cole regular season highlights, Georgia Bulldogs, 2026 (SEC)](https://www.youtube.com/watch?v=AbXltOeDU6Y)
+- Scouting: [PFN draft profile: Chris Cole](https://www.profootballnetwork.com/players/chris-cole/draft)
+- Scouting: [Bleacher Report scouting report: Chris Cole](https://bleacherreport.com/articles/25510307-nfl-draft-2027-scouting-report-georgia-lb-chris-cole)
 
 ## No. 8: Jordan Seaton, OT, LSU
 
 **Profile:** 6'5", 311 lbs | Junior | OT1 | Status: No declaration logged
+
+**Broadcast hook:** LSU left tackle and top OT on most boards is a high-level pass protector with 34 career starts at left tackle, with run blocking the area to improve.
 
 **Production:** 2026 (12 starts): 2 sacks allowed, 7 pressures allowed (Kiper). Reid: 835 snaps, 1.5% pressure rate allowed.
 
@@ -243,11 +316,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 10 | Avg big board: 12.7 (23 boards) | Avg mock: 7.6 (19 mocks)
 
-**Note:** Transferred from Colorado to LSU before 2026.
+**Stock note:** No declaration logged. Transferred from Colorado to LSU before 2026. Consensus No. 8 and OT1, average big board 12.7 (23 boards), average mock 7.6 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Jordan Seaton](https://www.espn.com/college-football/player/_/id/5079682)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/jordan-seaton)
+- Highlights: [YouTube: 2027 NFL Draft Prospect Profile, OT Jordan Seaton (LSU) (The Draft Hub)](https://www.youtube.com/watch?v=tftepuFuTyY)
+- Scouting: [PFN draft profile: Jordan Seaton](https://www.profootballnetwork.com/players/jordan-seaton/draft)
+- Scouting: [Bleacher Report scouting report: Jordan Seaton](https://bleacherreport.com/articles/25504220-nfl-draft-2027-scouting-report-lsu-ot-jordan-seaton)
 
 ## No. 9: Ashton Hampton, CB, Clemson
 
 **Profile:** 6'2", 205 lbs | Junior | CB2 | Status: Declared (Dec 15, 2026)
+
+**Broadcast hook:** Clemson's physical press corner combines elite ball tracking with burst to close downfield and willingness as a tackler.
 
 **Production:** 2026 (12 games): 48 tackles, 4.0 TFL, 2 INTs, 14 passes defensed (Tankathon). Kiper: allowed 2.7 yards per pass attempt, 4th in the nation.
 
@@ -266,11 +348,21 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 16.0 (22 boards) | Avg mock: 11.8 (19 mocks)
 
-**Note:** Declared Dec 15 (ESPN's Pete Thamel via B/R).
+**Stock note:** Declared (Dec 15, 2026). Declared Dec 15 (ESPN's Pete Thamel via B/R). Consensus No. 9 and CB2, average big board 16.0 (22 boards), average mock 11.8 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Ashton Hampton](https://www.espn.com/college-football/player/_/id/5127738)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/ashton-hampton)
+- Highlights: [YouTube: Clemson CB Ashton Hampton regular season highlights, 2026 (ACC Digital Network)](https://www.youtube.com/watch?v=ui7b8LFdKPM)
+- News: [B/R: Ashton Hampton declares for 2027 NFL Draft (Dec 15, 2026)](https://bleacherreport.com/articles/25545581-ashton-hampton-declares-2027-nfl-draft-where-does-clemson-cb-rank-br-big-board)
+- Scouting: [PFN draft profile: Ashton Hampton](https://www.profootballnetwork.com/players/ashton-hampton/draft)
+- Scouting: [Bleacher Report scouting report: Ashton Hampton](https://bleacherreport.com/articles/25495821-nfl-draft-2027-scouting-report-clemson-cb-ashton-hampton)
 
 ## No. 10: Ellis Robinson IV, CB, Georgia
 
 **Profile:** 6'0", 180 lbs | Redshirt sophomore | CB3 | Status: No declaration logged
+
+**Broadcast hook:** Georgia's ultra-athletic corner is at his best in zone with a great feel for concepts and attacks the ball in flight.
 
 **Production:** 2026: 25 tackles, 2 INTs, 9 passes defensed, 1 forced fumble (Tankathon). Kiper: 6 INTs over the past two seasons. Reid: 38.2% completion rate allowed.
 
@@ -288,9 +380,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 14.4 (23 boards) | Avg mock: 14.5 (19 mocks)
 
+**Stock note:** No declaration logged. Consensus No. 10 and CB3, average big board 14.4 (23 boards), average mock 14.5 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Ellis Robinson IV](https://www.espn.com/college-football/player/_/id/5079698)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/ellis-robinson-iv)
+- Highlights: [YouTube: Ellis Robinson regular season highlights, Georgia Bulldogs, 2026 (SEC)](https://www.youtube.com/watch?v=R34VCFyiMkI)
+- Scouting: [PFN draft profile: Ellis Robinson IV](https://www.profootballnetwork.com/players/ellis-robinson-iv/draft)
+- Scouting: [Bleacher Report scouting report: Ellis Robinson IV](https://bleacherreport.com/articles/25497125-nfl-draft-2027-scouting-report-georgia-cb-ellis-robinson-iv)
+
 ## No. 11: Xavier Gilliam, DT, Tennessee
 
 **Profile:** 6'2", 305 lbs | Redshirt sophomore | DT1 | Status: No declaration logged
+
+**Broadcast hook:** Tennessee's Outland Trophy-winning tackle is an explosive upfield interior rusher with active hands and strong run defense.
 
 **Production:** 2026 (12 games): 28 tackles, 12.5 TFL, 7.0 sacks, 2 forced fumbles (Tankathon). Kiper: 31 pressures, 10 run stops.
 
@@ -307,11 +410,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 17.6 (21 boards) | Avg mock: 11.2 (19 mocks)
 
-**Note:** Kiper: no player improved his draft stock more since the start of the season. Followed DC Jim Knowles from Penn State to Tennessee.
+**Stock note:** No declaration logged. Kiper: no player improved his draft stock more since the start of the season. Followed DC Jim Knowles from Penn State to Tennessee. Consensus No. 11 and DT1, average big board 17.6 (21 boards), average mock 11.2 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Xavier Gilliam](https://www.espn.com/college-football/player/_/id/5146422)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/xavier-gilliam)
+- Highlights: [YouTube: Xavier Gilliam SEC Co-Newcomer of the Year, Tennessee Volunteers, 2026 (SEC)](https://www.youtube.com/watch?v=nNv02OYRlnE)
+- Scouting: [PFN draft profile: Xavier Gilliam](https://www.profootballnetwork.com/players/xavier-gilliam/draft)
+- Scouting: [Bleacher Report scouting report: Xavier Gilliam](https://bleacherreport.com/articles/25513875-nfl-draft-2027-scouting-report-tennessee-dl-xavier-gilliam)
 
 ## No. 12: CJ Carr, QB, Notre Dame
 
 **Profile:** 6'2", 215 lbs | Redshirt sophomore | QB2 | Status: No declaration logged
+
+**Broadcast hook:** Notre Dame's refined pocket passer is a quick processor who is accurate to all levels and controls protections at the line, with average arm strength the main question.
 
 **Production:** 2026 (12 games): 2,966 passing yards, 27 TDs, 4 INTs, 67.5% completions (CBS Sports, Tankathon); 100 rushing yards and 4 rushing TDs (Reid).
 
@@ -329,11 +441,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 10 | Avg big board: 18.7 (23 boards) | Avg mock: 6.2 (19 mocks)
 
-**Note:** Notre Dame is a CFP contender, so Carr could have up to three more games.
+**Stock note:** No declaration logged. Notre Dame is a CFP contender, so Carr could have up to three more games. Consensus No. 12 and QB2, average big board 18.7 (23 boards), average mock 6.2 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: CJ Carr](https://www.espn.com/college-football/player/_/id/5079369)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/cj-carr)
+- Highlights: [YouTube: Notre Dame 2026 highlights, CJ Carr greatest hits from junior year (NBC Sports)](https://www.youtube.com/watch?v=0ZtC85hEzig)
+- Scouting: [PFN draft profile: CJ Carr](https://www.profootballnetwork.com/players/cj-carr/draft)
+- Scouting: [Bleacher Report scouting report: CJ Carr](https://bleacherreport.com/articles/25513589-nfl-draft-2027-scouting-report-notre-dame-qb-cj-carr)
 
 ## No. 13: Will Echoles, DT, Ole Miss
 
 **Profile:** 6'3", 315 lbs | Junior | DT2 | Status: No declaration logged
+
+**Broadcast hook:** Ole Miss 3-technique is an explosive, high-effort interior defender who beats double teams, with counter moves still needing work.
 
 **Production:** 2026 (11 games): 29 tackles, 7.5 TFL, 3.5 sacks, 3 passes defensed (Tankathon). 2025: 11.5 TFL and 5 sacks (Kiper).
 
@@ -351,9 +472,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 17.0 (22 boards) | Avg mock: 16.5 (19 mocks)
 
+**Stock note:** No declaration logged. Consensus No. 13 and DT2, average big board 17.0 (22 boards), average mock 16.5 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Will Echoles](https://www.espn.com/college-football/player/_/id/5218778)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/will-echoles)
+- Highlights: [YouTube: Will Echoles highlights, 2026 season (The Highlight Zone)](https://www.youtube.com/watch?v=D0ebrBYSRIk)
+- Scouting: [PFN draft profile: Will Echoles](https://www.profootballnetwork.com/players/will-echoles/draft)
+- Scouting: [Bleacher Report scouting report: Will Echoles](https://bleacherreport.com/articles/25504900-nfl-draft-2027-scouting-report-ole-miss-dl-will-echoles)
+
 ## No. 14: Jadan Baugh, RB, Florida
 
 **Profile:** 6'1", 225 lbs | Junior | RB1 | Status: No declaration logged
+
+**Broadcast hook:** Florida's unanimous RB1 is a chiseled, powerful runner with 17 rushing touchdowns in 2026, though he lacks home run speed.
 
 **Production:** 2026 (12 games): 216 carries, 1,057 yards, 4.9 yards per carry, 17 TDs; 92 receiving yards (CBS Sports, Tankathon).
 
@@ -370,11 +502,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 22.0 (21 boards) | Avg mock: 24.1 (16 mocks)
 
-**Note:** Top running back in the class.
+**Stock note:** No declaration logged. Top running back in the class. Consensus No. 14 and RB1, average big board 22.0 (21 boards), average mock 24.1 (16 mocks).
+
+**Links**
+- Stats: [ESPN player page: Jadan Baugh](https://www.espn.com/college-football/player/_/id/5079322)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/jadan-baugh)
+- Highlights: [YouTube: Jadan Baugh highlights, 2026 season (The Highlight Zone)](https://www.youtube.com/watch?v=rzEh3ih01TA)
+- Scouting: [PFN draft profile: Jadan Baugh](https://www.profootballnetwork.com/players/jadan-baugh/draft)
+- Scouting: [Bleacher Report scouting report: Jadan Baugh](https://bleacherreport.com/articles/25496282-nfl-draft-2027-scouting-report-florida-rb-jadan-baugh)
 
 ## No. 15: Greg Johnson, IOL, Minnesota
 
 **Profile:** 6'6", 325 lbs | Senior | IOL1 | Status: Declared (Dec 12, 2026)
+
+**Broadcast hook:** Minnesota's hulking interior lineman latches and sustains with a reliable anchor, projecting as a starting center or guard.
 
 **Production:** 2026 (12 games). Reid: 693 snaps, 0.3% pressure rate allowed, 0.7% blown run block rate.
 
@@ -391,11 +532,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 21.4 (21 boards) | Avg mock: 24.1 (19 mocks)
 
-**Note:** Top interior lineman on the consensus board.
+**Stock note:** Declared (Dec 12, 2026). Top interior lineman on the consensus board. Consensus No. 15 and IOL1, average big board 21.4 (21 boards), average mock 24.1 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Greg Johnson](https://www.espn.com/college-football/player/_/id/5090565)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/greg-johnson)
+- Highlights: [YouTube: 2027 NFL Draft Prospect Profile, OG Greg Johnson (Minnesota) (The Draft Hub)](https://www.youtube.com/watch?v=yRO4j8SzRaI)
+- Scouting: [PFN draft profile: Greg Johnson](https://www.profootballnetwork.com/players/greg-johnson/draft)
+- Scouting: [Bleacher Report scouting report: Greg Johnson](https://bleacherreport.com/articles/25505322-nfl-draft-2027-scouting-report-minnesota-iol-greg-johnson)
 
 ## No. 16: Nick Marsh, WR, Indiana
 
 **Profile:** 6'3", 210 lbs | Junior | WR3 | Status: No declaration logged
+
+**Broadcast hook:** Indiana's physical possession receiver is built like a running back, wins through contact after the catch and is an outstanding run blocker.
 
 **Production:** 2026 (14 games): 50 catches, 861 yards, 10 TDs, 17.2 yards per catch (CBS Sports, Tankathon).
 
@@ -412,9 +562,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 21.5 (21 boards) | Avg mock: 20.0 (18 mocks)
 
+**Stock note:** No declaration logged. Consensus No. 16 and WR3, average big board 21.5 (21 boards), average mock 20.0 (18 mocks).
+
+**Links**
+- Stats: [ESPN player page: Nick Marsh](https://www.espn.com/college-football/player/_/id/5079600)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/nick-marsh)
+- Highlights: [YouTube: Nick Marsh, elite Indiana wide receiver, 2026 highlights (Ball Game Productions)](https://www.youtube.com/watch?v=CDKTjkku4rQ)
+- Scouting: [PFN draft profile: Nick Marsh](https://www.profootballnetwork.com/players/nick-marsh/draft)
+- Scouting: [Bleacher Report scouting report: Nick Marsh](https://bleacherreport.com/articles/25518896-nfl-draft-2027-scouting-report-indiana-wr-nick-marsh)
+
 ## No. 17: Zereoue Williams, OT, Utah
 
 **Profile:** 6'8", 305 lbs | Redshirt senior | OT2 | Status: Senior, draft eligible
+
+**Broadcast hook:** Utah's 6-foot-8 left tackle has rare length and the footwork to mirror edge rushers, with first-year-starter inexperience the caveat.
 
 **Production:** 2026: 12 starts, 0 sacks allowed, 3 pressures allowed (Kiper). Reid: 753 snaps, 0.8% pressure rate allowed.
 
@@ -432,11 +593,20 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 24.7 (21 boards) | Avg mock: 14.8 (17 mocks)
 
-**Note:** Did not play football until his senior year of high school (Kiper).
+**Stock note:** Senior, draft eligible. Did not play football until his senior year of high school (Kiper). Consensus No. 17 and OT2, average big board 24.7 (21 boards), average mock 14.8 (17 mocks).
+
+**Links**
+- Stats: [ESPN player page: Zereoue Williams](https://www.espn.com/college-football/player/_/id/4701308)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/zereoue-williams)
+- Highlights: [YouTube: 2027 NFL Draft Prospect Profile, OT Zereoue Williams (Utah) (The Draft Hub)](https://www.youtube.com/watch?v=qcXVGgN3kK8)
+- Scouting: [PFN draft profile: Zereoue Williams](https://www.profootballnetwork.com/players/zereoue-williams/draft)
+- Scouting: [Bleacher Report scouting report: Zereoue Williams](https://bleacherreport.com/articles/25518712-nfl-draft-2027-scouting-report-utah-ot-zereoue-williams)
 
 ## No. 18: Austin Simmons, QB, Missouri
 
 **Profile:** 6'4", 220 lbs | Redshirt junior | QB3 | Status: Declared (Dec 7, 2026)
+
+**Broadcast hook:** Missouri's left-handed quarterback has an elite arm, velocity to thread tight windows and excellent deep-ball touch, on a small sample of 14 career starts.
 
 **Production:** 2026 (12 games): 3,078 passing yards, 28 TDs, 6 INTs, 63.9% completions (CBS Sports, Tankathon). Fox Sports: led the SEC in passing TDs.
 
@@ -455,11 +625,21 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Top 10 | Avg big board: 22.9 (20 boards) | Avg mock: 9.0 (19 mocks)
 
-**Note:** Declared Dec 7 (ESPN via Fox Sports). Transferred from Ole Miss to Missouri.
+**Stock note:** Declared (Dec 7, 2026). Declared Dec 7 (ESPN via Fox Sports). Transferred from Ole Miss to Missouri. Consensus No. 18 and QB3, average big board 22.9 (20 boards), average mock 9.0 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Austin Simmons](https://www.espn.com/college-football/player/_/id/5141684)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/austin-simmons)
+- Highlights: [YouTube: Austin Simmons 2026 highlights (Sports Productions)](https://www.youtube.com/watch?v=7wIUTgfM7BE)
+- News: [B/R: Austin Simmons reportedly declaring for 2027 NFL Draft (Dec 2026)](https://bleacherreport.com/articles/25542692-austin-simmons-reportedly-declaring-2027-nfl-draft-what-missouri-qbs-projected-draft-stock)
+- Scouting: [PFN draft profile: Austin Simmons](https://www.profootballnetwork.com/players/austin-simmons/draft)
+- Scouting: [Bleacher Report scouting report: Austin Simmons](https://bleacherreport.com/articles/25519303-nfl-draft-2027-scouting-report-missouri-qb-austin-simmons)
 
 ## No. 19: Darian Mensah, QB, Miami (FL)
 
 **Profile:** 6'3", 205 lbs | Redshirt junior | QB4 | Status: No declaration logged
+
+**Broadcast hook:** Miami's hyper-accurate rhythm passer led the nation in completion percentage and QBR, with average velocity into tight windows the concern.
 
 **Production:** 2026 (13 games): 3,970 passing yards, 36 TDs, 4 INTs (Tankathon); 76.1% completions per CBS Sports. Kiper (through 12 games): led the nation in completion percentage (75.1%) and QBR (87.2).
 
@@ -477,11 +657,88 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 
 **Draft range:** Round 1 | Avg big board: 24.1 (23 boards) | Avg mock: 15.9 (19 mocks)
 
-**Note:** Third program in three years.
+**Stock note:** No declaration logged. Third program in three years. Consensus No. 19 and QB4, average big board 24.1 (23 boards), average mock 15.9 (19 mocks).
+
+**Links**
+- Stats: [ESPN player page: Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/darian-mensah)
+- Highlights: [YouTube: Miami QB Darian Mensah season highlights, 2026 (ACC Digital Network)](https://www.youtube.com/watch?v=ZarO7uyPdwQ)
+- Scouting: [PFN draft profile: Darian Mensah](https://www.profootballnetwork.com/players/darian-mensah/draft)
+- Scouting: [Bleacher Report scouting report: Darian Mensah](https://bleacherreport.com/articles/25496190-nfl-draft-2027-scouting-report-miami-qb-darian-mensah)
+
+## No. 20: Boubacar Traore, EDGE, Notre Dame
+
+**Profile:** 6'5", 253 lbs | Redshirt junior | EDGE3 | Status: No declaration logged
+
+**Broadcast hook:** Notre Dame's explosive edge rusher pairs a quick first step with a nasty spin move and a deep rush plan, with scouts split on how well he holds up against the run.
+
+**Production:** 2026 (12 games): 44 tackles, 12.5 TFL, 6.0 sacks, 4 passes defensed, 1 interception, 4 forced fumbles (Tankathon; ESPN lists 6 sacks and 4 forced fumbles). 2025 (11 games): 37 tackles, 10.0 TFL, 6.5 sacks, team highs in sacks (Tankathon, PFN). 2024: 5 games, 5.0 TFL, 3.0 sacks before a torn ACL ended his season (Tankathon, B/R). Career: 93 tackles, 28.0 TFL, 16.5 sacks (Tankathon). Midseason All-American in 2026 (A to Z Sports).
+
+**Strengths**
+- Explosive first step that creates instant angle advantages, forcing tackles to flip their hips before he wins with power or finishing speed (PFN).
+- Deep rush plan: a very good spin move, euro-step setups, cross-chops, dip-and-rips and swipes, plus the length and lower-body power to convert speed to power (B/R, PFN).
+- High-level athlete with lateral quickness to win across tackles' faces and the lower-half flexibility to bend at the top of the rush (B/R).
+- PFN credits his length, motor, gap discipline and shedding ability as a run defender who can stack blockers and chase down pullers and misdirection.
+
+**Weaknesses**
+- Run defense is debated: B/R says he makes little impact against the run, was often taken out on run downs and can leave his gap early, while PFN sees a reliable run defense floor.
+- Pad level: upright drift on counters can sap his power and extensions as a rusher (PFN).
+- Hip flexibility is very good but not elite, which can stall counters when he gets upright at the top of the rush (PFN); B/R says his burst off the snap leaves something to be desired.
+- Medical history: torn ACL in 2024, plus a foot injury that cost him most of his junior high school season, so teams will check his medicals (PFN, B/R).
+
+**Scheme fit / projection:** Best suited as a stand-up edge in odd and hybrid fronts, with the build to hold up with a hand down in even fronts (PFN). B/R lists him as a pass-rush specialist in the Odafe Oweh to Joseph Ossai mold.
+
+**Draft range:** Round 1 | Avg big board: 26.5 (21 boards) | Avg mock: 18.1 (17 mocks)
+
+**Stock note:** No declaration logged. A to Z Sports (Dec 14) lists him as most likely heading to the NFL Draft rather than using another college season. Consensus No. 20 and EDGE3, average big board 26.5 (21 boards), average mock 18.1 (17 mocks).
+
+**Links**
+- Stats: [ESPN player page: Boubacar Traore](https://www.espn.com/college-football/player/_/id/4871079)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/boubacar-traore)
+- Highlights: [YouTube: Boubacar Traore, athletic Notre Dame edge rusher, 2026 highlights (Ball Game Productions)](https://www.youtube.com/watch?v=Z6yN2-Mo39w)
+- News: [A to Z Sports: Where things stand for Notre Dame players eligible under the 5-for-5 rule (Dec 14, 2026)](https://atozsports.com/college-football/notre-dame-fighting-irish-news/notre-dame-football-where-things-stand-extra-year-5-for-5-rule-marcus-freeman/)
+- Scouting: [PFN draft profile: Boubacar Traore](https://www.profootballnetwork.com/players/boubacar-traore/draft)
+- Scouting: [Bleacher Report scouting report: Boubacar Traore](https://bleacherreport.com/articles/25504761-nfl-draft-2027-scouting-report-notre-dame-edge-boubacar-traore)
+
+## No. 21: Trey'Dez Green, TE, LSU
+
+**Profile:** 6'7", 242 lbs | Junior | TE1 | Status: Declared (Dec 11, 2026) | Declared for the 2027 NFL Draft on Dec 11, 2026 (SI, On3, PFN declarations tracker).
+
+**Broadcast hook:** LSU's 6-foot-7 mismatch tight end turns jump balls into big plays and red zone scores, with blocking and separation in man coverage the questions.
+
+**Production:** 2026 (8 games): 47 catches, 569 yards, 12.1 yards per catch, 4 TDs (Tankathon, ESPN). Missed four straight games after a lower-leg injury against Ole Miss, avoided surgery and returned against Auburn (SI). 2025 (11 games): 33 catches, 433 yards, 7 TDs. 2024 (13 games): 13 catches, 101 yards, 4 TDs. Career: 93 catches, 1,103 yards, 15 TDs (Tankathon, SI).
+
+**Strengths**
+- Dominant one-on-one mismatch with superior body control and ball skills, turning 50-50 balls into favorable chances for big plays and touchdowns (B/R).
+- Huge red zone target: PFN charted a 34.6% target share on his routes in the red zone in 2025.
+- Explosive long-strider with seam-stretching speed and unusual fluidity changing direction, plus an expansive route tree and strong release work (PFN).
+- Tough after the catch, turning into a battering ram who takes several defenders to bring down (B/R).
+
+**Weaknesses**
+- Hands: PFN charted a 2025 drop rate above 10%, tied largely to clap catches and poor securing technique.
+- Blocking: PFN calls him a poor inline blocker who struggles to gain leverage at his height and lacks ideal play strength, while B/R says he has improved as a capable blocker.
+- Separation in man coverage is limited by trouble sinking his hips quickly out of breaks (B/R).
+- Durability watch after the 2026 lower-leg injury that cost him four games (SI).
+
+**Scheme fit / projection:** Move tight end and big-slot mismatch weapon who can line up anywhere in the formation, best in offenses that feature the tight end as a receiver and red zone target rather than a primary inline blocker (B/R, PFN).
+
+**Draft range:** Round 1 | Avg big board: 26.1 (22 boards) | Avg mock: 26.1 (10 mocks)
+
+**Stock note:** Declared (Dec 11, 2026). Declared for the 2027 NFL Draft on Dec 11, 2026 (SI, On3, PFN declarations tracker). Consensus No. 21 and TE1, average big board 26.1 (22 boards), average mock 26.1 (10 mocks).
+
+**Links**
+- Stats: [ESPN player page: Trey'Dez Green](https://www.espn.com/college-football/player/_/id/5079420)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/trey-dez-green)
+- Highlights: [YouTube: Trey'Dez Green highlights, 2026 season (The Highlight Zone)](https://www.youtube.com/watch?v=7x5knEQu3eE)
+- News: [SI: LSU TE Trey'Dez Green won't return next season, declares for 2027 NFL Draft (Dec 11, 2026)](https://www.si.com/college/lsu/football/lsu-te-treydez-green-wont-return-next-season-declares-for-2027-nfl-draft)
+- Scouting: [PFN draft profile: Trey'Dez Green](https://www.profootballnetwork.com/players/treydez-green/draft)
+- Scouting: [Bleacher Report scouting report: Trey'Dez Green](https://bleacherreport.com/articles/25499920-nfl-draft-2027-scouting-report-lsu-te-treydez-green)
 
 ## No. 22: Trinidad Chambliss, QB, Ole Miss
 
 **Profile:** 6'0", 210 lbs | Redshirt senior | QB5 | Status: Senior, draft eligible
+
+**Broadcast hook:** Ole Miss senior quarterback is a playmaking runner who added 8 rushing touchdowns, though his listed 6-foot height and 9 interceptions draw scrutiny.
 
 **Production:** 2026 (12 games): 3,090 passing yards, 26 TDs, 9 INTs (Tankathon); 63.7% completions (CBS Sports). Reid: 77 carries for 289 yards and 8 TDs.
 
@@ -493,17 +750,18 @@ Profiler Consensus Big Board (Top 300), updated Saturday, Dec 19, 2026. Averages
 - Listed 6-0, shorter for the position
 - 9 INTs in 2026
 
-**Scheme fit / projection:** Mobile QB. Drafttek mock (Dec 17) sends him to Pittsburgh at No. 22.
+**Scheme fit / projection:** Mobile quarterback who adds designed runs and scrambles to the passing game, a fit for offenses that use quarterback movement.
 
 **Draft range:** Round 1 | Avg big board: 30.6 (20 boards) | Avg mock: 24.2 (6 mocks)
 
-**Note:** Drafttek landing spot is one mock, not a consensus.
+**Stock note:** Senior, draft eligible. Drafttek landing spot is one mock, not a consensus. Consensus No. 22 and QB5, average big board 30.6 (20 boards), average mock 24.2 (6 mocks).
 
----
-
-# Ranks 23-60: Full Scouting Reports and Player Card Links
-
-Added Dec 19, 2026. Ranks 27 (Kelley Jones) and 32 (Arch Manning) are expanded from their earlier short reports. Stats are from Tankathon and ESPN; scouting traits are cross-checked against PFN and Bleacher Report (plus WalterFootball, AtoZ Sports and DraftBlaster for Brauntae Johnson) and written fresh.
+**Links**
+- Stats: [ESPN player page: Trinidad Chambliss](https://www.espn.com/college-football/player/_/id/4911529)
+- Stats: [Tankathon player page and game log](https://www.tankathon.com/nfl/players/trinidad-chambliss)
+- Highlights: [YouTube: Trinidad Chambliss 2026 early season highlights (The Highlight Hub)](https://www.youtube.com/watch?v=itPzKQ3b-kI)
+- Scouting: [PFN draft profile: Trinidad Chambliss](https://www.profootballnetwork.com/players/trinidad-chambliss/draft)
+- Scouting: [Bleacher Report scouting report: Trinidad Chambliss](https://bleacherreport.com/articles/25496361-nfl-draft-2027-scouting-report-ole-miss-qb-trinidad-chambliss)
 
 ## No. 23: Trevor Lauck, OT, Iowa
 
@@ -768,7 +1026,7 @@ Added Dec 19, 2026. Ranks 27 (Kelley Jones) and 32 (Arch Manning) are expanded f
 
 ## No. 31: Cam Coleman, WR, Texas
 
-**Profile:** 6'3", 204 lbs | Junior | WR5 | Status: No declaration logged | No declaration logged; Dec 11 report of a possible return is speculation only.
+**Profile:** 6'3", 204 lbs | Junior | WR5 | Status: No declaration logged
 
 **Broadcast hook:** Texas wideout and former five-star who wins at the catch point with body control, even though his 2026 target volume dipped after transferring from Auburn.
 
@@ -1031,7 +1289,7 @@ Added Dec 19, 2026. Ranks 27 (Kelley Jones) and 32 (Arch Manning) are expanded f
 
 ## No. 39: Brauntae Johnson, S, Notre Dame
 
-**Profile:** 6'2", 200 lbs | Redshirt sophomore | S3 | Status: No declaration logged | No declaration logged; redshirt sophomore, no return or declaration announced.
+**Profile:** 6'2", 200 lbs | Redshirt sophomore | S3 | Status: No declaration logged
 
 **Broadcast hook:** Notre Dame safety, listed as Brauntae or Tae Johnson, is a long, rangy ballhawk whose 2026 season was mostly lost to a foot injury.
 
@@ -1130,7 +1388,7 @@ Added Dec 19, 2026. Ranks 27 (Kelley Jones) and 32 (Arch Manning) are expanded f
 
 ## No. 42: Kingston Lopa, S, California
 
-**Profile:** 6'5", 210 lbs | Redshirt sophomore | S5 | Status: No declaration logged | No declaration logged; redshirt sophomore, no return or declaration announced.
+**Profile:** 6'5", 210 lbs | Redshirt sophomore | S5 | Status: No declaration logged
 
 **Broadcast hook:** Cal's 6-5 safety is a ballhawk with rare size who reads the quarterback and drives on throws, with tackling consistency as the main fix.
 
@@ -1424,7 +1682,7 @@ Added Dec 19, 2026. Ranks 27 (Kelley Jones) and 32 (Arch Manning) are expanded f
 
 ## No. 51: Kewan Lacy, RB, Ole Miss
 
-**Profile:** 5'11", 205 lbs | Junior | RB2 | Status: No declaration logged | No declaration logged; possible 2027 return discussed after shoulder injury, not announced.
+**Profile:** 5'11", 205 lbs | Junior | RB2 | Status: No declaration logged
 
 **Broadcast hook:** Ole Miss running back who ran for 1,567 yards and 24 touchdowns in 2025, but a shoulder injury ended an injury-filled 2026 after six games.
 
@@ -1522,7 +1780,7 @@ Added Dec 19, 2026. Ranks 27 (Kelley Jones) and 32 (Arch Manning) are expanded f
 
 ## No. 54: Justin Scott, DT, Miami (FL)
 
-**Profile:** 6'4", 303 lbs | Junior | DT7 | Status: No declaration logged | No declaration logged; PFN notes he could return in 2027, no decision announced.
+**Profile:** 6'4", 303 lbs | Junior | DT7 | Status: No declaration logged
 
 **Broadcast hook:** Miami's five-star defensive tackle is a stout run defender with violent hands, but his pass rush has not developed in 2026.
 
@@ -1716,7 +1974,7 @@ Added Dec 19, 2026. Ranks 27 (Kelley Jones) and 32 (Arch Manning) are expanded f
 
 ## No. 60: Matayo Uiagalelei, EDGE, Oregon
 
-**Profile:** 6'5", 265 lbs | Senior | EDGE9 | Status: Senior, draft eligible | Senior, draft eligible; confirmed intention to enter the 2027 NFL Draft (247Sports Dec 16, SI Dec 17) and will play Alamo Bowl.
+**Profile:** 6'5", 265 lbs | Senior | EDGE9 | Status: Senior, draft eligible
 
 **Broadcast hook:** Oregon senior edge is a plug-and-play defender with 10.5 sacks in 2026 who sets the edge, rushes and drops into coverage.
 

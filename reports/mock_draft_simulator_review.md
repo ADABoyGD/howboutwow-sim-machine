@@ -1,6 +1,6 @@
 # NFL Mock Draft Simulator Teardown and Improvement Blueprint
 
-Prepared for Gavin Dawson by Profiler. Research date: Saturday, December 19, 2026 (CT). Covers the 2027 NFL Draft cycle simulators as they stood on that date.
+Prepared for Gavin Dawson by Draftcaster. Research date: Saturday, December 19, 2026 (CT). Covers the 2027 NFL Draft cycle simulators as they stood on that date.
 
 ## How to read this report
 
@@ -215,7 +215,7 @@ From builder feedback threads:
 - Keep an "Ask Price" style quote so users never have to guess and restart.
 
 ### 5.3 Consensus, custom boards and in-draft scouting cards
-- Default to a transparent consensus board (like the Profiler's 300-deep Consensus Big Board) with the option to switch to any single outlet's board, a user-built board, or an uploaded CSV.
+- Default to a transparent consensus board (like the Draftcaster 300-deep Consensus Big Board) with the option to switch to any single outlet's board, a user-built board, or an uploaded CSV.
 - Stamp every board with its last update date and show risers and fallers since the last update.
 - Let users blend boards with weights (for example, 50 percent consensus, 50 percent own board).
 - Scouting card on every prospect inside the draft: measurables, production, strengths, weaknesses, scheme fit, projected range, average mock and big board ranks, and odds the player is available at your next pick.

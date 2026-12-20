@@ -1,6 +1,6 @@
 # 2027 NFL Draft: GM Personality and Tendency Database (32 Teams)
 
-As of Saturday, December 19, 2026. Built for CPU drafting and trading behavior in the mock draft simulator.
+As of Saturday, December 19, 2026. Built for CPU drafting and trading behavior in Draftcaster. The Ultimate NFL Draft Simulator.
 
 ## How it was built
 
@@ -8,7 +8,7 @@ As of Saturday, December 19, 2026. Built for CPU drafting and trading behavior i
 - GM verification: Deepfield NFL coach and GM tracker (as of Dec 19, 2026, 6:38 PM ET), cross-checked with the NFL.com 2026 hiring tracker, ESPN, Colts Wire, Bleacher Report, and Patriots sources.
 - Athleticism: RAS.football team pages for 2020-2026 (Kent Lee Platte RAS), joined to picks by year and overall pick.
 - Schools: current conference from the Wikipedia FBS programs list. Power 4 = SEC, Big Ten, Big 12, ACC, plus Notre Dame.
-- QB urgency: the four team-need sources in the Profiler team needs tracker (read only).
+- QB urgency: the four team-need sources in the Draftcaster team needs tracker (read only).
 - Window: drafts run by the current GM with the current team. If the GM has run fewer than 2 drafts, the team 5-year baseline (2022-2026) is used and labeled.
 
 ## GM changes and special situations

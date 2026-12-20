@@ -1,4 +1,6 @@
-# NFL Draft Simulator: Product Spec Notes (Gavin Dawson)
+# Draftcaster. The Ultimate NFL Draft Simulator. Product Spec Notes (Gavin Dawson)
+
+Product: **Draftcaster. The Ultimate NFL Draft Simulator.** A How Bout Wow product, hosted on howboutwow.com.
 
 Last updated: December 19, 2026
 
@@ -15,7 +17,7 @@ Last updated: December 19, 2026
    - **Selectable round count:** 1 to 7 rounds.
    - **Full parity with all standard options on competing simulators:**
      - Single-team, multi-team, or full 32-team control (plus multiplayer/creator rooms).
-     - Big board selector (How Bout Wow 300-player Consensus Board, PFF/other public presets, host/creator boards, or custom CSV import).
+     - Big board selector (Draftcaster 300-player Consensus Board, PFF/other public presets, host/creator boards, or custom CSV import).
      - Realism vs. Chaos / Randomness slider (using our Realistic vs. Chaos anti-cheese trade and board-variance rules).
      - Need vs. Best Player Available (BPA) weighting slider.
      - Trade frequency slider, trade value chart selector (Rich Hill, Jimmy Johnson, Fitzgerald-Spielberger/OTC), and toggle for CPU-to-CPU trades and future-pick trades.
