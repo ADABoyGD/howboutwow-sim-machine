@@ -216,3 +216,14 @@ Display note Dec 19 2026 night: Gavin asked to take the board/mock counts out of
 ## On-the-clock chime verification Dec 19 2026 11:52 PM CT
 
 Gavin repeated the chime request after the Start Draft crash fix. Muse verified the trigger headlessly against the live simulator code and data: Start Draft with Dallas selected runs picks 1-15, Dallas goes on the clock at pick 16, the synthesized ten-note bell sting is scheduled exactly once for that pick, and re-running the clock state does not duplicate it. Sound defaults On for a fresh visitor and the toggle now reflects a remembered Off immediately on load, before data finishes loading. Chime volume was raised with a master gain and compressor so it is clearly audible on laptop speakers over the pick sounds. Still original synthesized WebAudio, no ripped YouTube/broadcast audio. Grokbot: keep the per-pick guard, default-on toggle, and synthesized chime in future rebuilds.
+
+## Right rail fix Dec 19 2026 night: trade offers visible, Draft Log removed
+
+Gavin screenshot feedback: he could not see the trade offers, and the Draft Log was confusing. He asked why it was there. It duplicated the Live Draft Board, so it is gone.
+
+- Draft Log panel removed entirely from the dashboard, along with its render function. The Live Draft Board on the left already shows every pick. Internal state.log still drives the board, haul, and grades.
+- Right rail is now two panels only: compact YOUR HAUL on top (grade, remaining picks, haul list capped with internal scroll) and TRADE DESK filling the rest of the rail height.
+- Trade offers area flexes to fill the Trade Desk panel with its own internal scroll, first offer visible at the top when the selected team goes on the clock, Accept buttons fully reachable. Earlier CSS capped offers at 86px, which hid them.
+- Trade offers and Trade-down offers buttons now scroll the offers list to the top and focus the first Accept button instead of scrolling the page.
+- One laptop screen preserved: right rail no longer scrolls as a whole on desktop, panels size to the workspace, internal scroll only inside haul and offers.
+- Grokbot: do not reintroduce a Draft Log panel. Keep Trade Desk as the tall panel in the right rail and offers uncapped with internal scroll.
