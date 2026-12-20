@@ -1,1 +1,295 @@
-# howboutwow-sim-machine
+# How Bout Wow's Ultimate NFL Draft Simulator
+
+Durable 2027 NFL Draft Simulator workspace for How Bout Wow. This repository holds the consensus board, team needs, GM tendencies, trade math, grading calibration, product research, and rebuild scripts that power the simulator on [howboutwow.com](https://howboutwow.com).
+
+Last data refresh: Saturday, December 19, 2026 (CT). Initial repository sync: December 19, 2026.
+
+## Product Vision and Brand
+
+**How Bout Wow's Ultimate NFL Draft Simulator** is a fan-facing product hosted on `howboutwow.com`. The goal is to drive traffic and growth by giving draft fans a simulator that teaches real front-office thinking while they play.
+
+The product educates fans while they simulate by surfacing real front-office intelligence on screen:
+
+- GM tendencies (trade frequency, trade-up vs trade-down lean, trench vs skill build, QB urgency)
+- Real trade chart math (Rich Hill, Jimmy Johnson, Fitzgerald-Spielberger / OTC)
+- Historical NFL trade comps for similar jumps
+- Prospect availability odds at the user's next pick
+- Live team-need shifts as picks and trades land
+
+The brand promise is a clean, broadcast-ready draft room that looks like How Bout Wow coverage, with How Bout Wow in front of every creator audience that streams or recaps a mock.
+
+## Core Product Spec and Differentiators
+
+### Educate while they simulate
+
+Every draft should teach. On-screen intelligence includes:
+
+- Named GM trade and positional tendencies, such as Nick Caserio's 3.17 trade-ups per draft or Dallas's 54% trench share in Rounds 1-3
+- Live chart math on every offer, using the chart the user selected
+- Real historical NFL trade comps for the jump being discussed
+- Prospect availability odds at the next user pick
+- Live team-need updates as the board moves
+
+### Player cards with media, stats, and news
+
+Player cards carry curated film, highlight, and game cutup links, college stats, and relevant news or scouting stories.
+
+| Tier | Coverage |
+|---|---|
+| Top 100 to 150 | Curated, verified film, highlight, cutup, stats, and story links |
+| 151 to 300 | Clean deep links, upgraded as players rise on the board |
+| Refresh cadence | Links refresh alongside board updates |
+
+The current durable board already stores measurables, class year, draft status, consensus ranks, mock averages, projected range, and 22 radio-ready scouting reports. Media and news links are the next product layer on top of that board.
+
+### Creator Mode (16:9 Broadcast / Screen-Share Layout)
+
+Creator Mode is a one-click toggle into a clean, high-contrast 16:9 layout built for YouTube, Twitch, and podcast screen shares.
+
+- Toggleable webcam safe zone (bottom-left or bottom-right) so the host camera never covers player names, grades, or trade buttons
+- Clean broadcast branding: top bar / lower-third "Powered by How Bout Wow" watermark
+- Spotlight prospect and live trade-offer stage, with chart math and NFL comps side by side
+- Persistent team haul and grade sidebar
+- One-click 16:9 YouTube recap export and 9:16 Shorts / TikTok recap export
+
+### Draft Controls and Full Competitor Parity
+
+The simulator matches the standard control set fans already expect, then adds How Bout Wow intelligence on top.
+
+| Control | Spec |
+|---|---|
+| Draft speed | Slow (pick-by-pick), Medium, Fast, Instant Jump to the user's next pick, plus Pause / Resume at any moment |
+| Rounds | 1 to 7 selectable rounds |
+| Team control | Single-team, multi-team, or full 32-team control, plus multiplayer / creator rooms |
+| Board selector | How Bout Wow 300-player Consensus Board, public presets, host / creator boards, or custom CSV import |
+| Realism vs Chaos | Slider using the Realistic vs Chaos anti-cheese trade and board-variance rules |
+| Need vs BPA | Weighting slider from team need to best player available |
+| Trades | Trade frequency slider, trade value chart selector (Rich Hill, Jimmy Johnson, OTC), CPU-to-CPU trade toggle, future-pick trade toggle |
+| Comp picks | Compensatory picks toggle |
+| Draft order | Custom draft order and manual trade-override setup |
+| Pick timer | Off, or customizable seconds for live / creator rooms |
+| Sharing | Shareable draft result links |
+
+### Teardown highlights that shape the build
+
+A December 19, 2026 teardown of current 2027-cycle simulators (PFN, PFF, NFL Draft Buzz, MDDB, Fanspeak, StickToTheModel, Mock Draft Hero, and others) found a consistent gap: fans want transparent, realistic trades, distinct GM personalities, living boards, in-draft scouting, explainable grades, and creator-ready sharing.
+
+Highest-leverage differentiators this product is built to own:
+
+1. Transparent, realistic trade pricing both ways, with Ask Price quotes and a realistic-trades-only mode
+2. Distinct CPU GM personalities drawn from named front-office history
+3. Consensus plus custom boards with a visible last-updated stamp
+4. Explainable grading that respects need and resists late-round BPA gaming
+5. Creator and audience war rooms with broadcast-ready recaps
+6. Full roster context as the product grows (cap, contracts, veterans in trades)
+7. Clean, ad-light experience with link sharing
+
+User complaints that the engine is designed to answer: opaque or overly generous CPU trades, paywalled later rounds, stale boards, CPU teams drafting positions they do not need, and grades that reward best-available picks over need.
+
+Full research lives in `reports/mock_draft_simulator_review.md`. Product notes live in `reports/simulator_product_spec_notes.md`. An interactive canvas version of the teardown lives in `reports/mock_draft_simulator_teardown.canvas.tsx`.
+
+## Verified snapshot (December 19, 2026)
+
+| Dataset | Verified count |
+|---|---|
+| Consensus prospects | 300 |
+| Big boards averaged | 23 |
+| Round 1 mock drafts averaged | 19 |
+| Source records | 52 (42 averaged in) |
+| Returning players excluded | 14 |
+| Radio-ready scouting profiles | 22 |
+| Projected 7-round picks | 257 (224 standard + 33 projected compensatory) |
+| Traded picks in the projected order | 65 |
+| NFL teams | 32 |
+| Weighted needs per team | 6 (192 team-need rows) |
+| Consensus Top 3 Pre-2027 FA needs | 3 per team (96 rows) |
+| GM tendency profiles | 32 |
+| Historical trade rows | 249 (230 draft-day trades from 2020-2026, plus 19 Round 1 supplements from 2017-2019) |
+| Trade value chart slots | 262 (Rich Hill, Jimmy Johnson, OTC) |
+| Historical on-screen trade comps | 21 |
+| Expected-slot calibration rows | 300 |
+| Grading verification checks | 14 of 14 passed |
+
+Pick counts by round in the projected 2027 order: Round 1 = 32, Round 2 = 32, Round 3 = 36, Round 4 = 37, Round 5 = 43, Round 6 = 41, Round 7 = 36.
+
+## Complete Repository Data and Reports Inventory
+
+### `data/`
+
+| File | Purpose | Key counts |
+|---|---|---|
+| `data/consensus_board_2027.json` | Full 2027 Profiler consensus dataset: metadata, methodology, excluded returning players, sources, and every prospect with source ranks, mock picks, averages, consensus score, and scouting reports where profiled | 300 prospects, 52 sources, 23 boards averaged, 19 mocks averaged, 22 scouting reports, 14 excluded returnees |
+| `data/consensus_board_2027.csv` | Flat table of the same 300-player board for spreadsheet and CSV import | 300 rows, 18 columns |
+| `data/sources_2027.json` | Every board, mock, and consensus reference with outlet, author, date, type, depth, URL, access notes, and whether it is averaged in | 52 sources (24 big boards, 24 mock drafts, 4 consensus references); 42 averaged in |
+| `data/team_needs_2027.json` | 32-team needs tracker: consensus Top 3 Pre-2027 FA needs, source lists, by-position index, weighted needs, and offseason move log schema | 32 teams, Top 3 needs each, 6 weighted needs each, 11 position codes, phase Pre-Free Agency |
+| `data/team_needs_2027.csv` | Flat weighted-needs table used by the simulator and grading engine | 192 rows (32 teams x 6 weighted needs), 96 rows flagged as consensus Top 3 |
+| `data/draft_picks_2027.json` | Projected 2027 7-round pick inventory with current owner, original owner, trades, compensatory markers, and chart values | 257 picks, 224 standard, 33 projected comps, 65 traded, 32 team buckets |
+| `data/draft_picks_2027.csv` | Flat pick inventory for the draft order engine | 257 rows, 15 columns |
+| `data/gm_tendencies_2027.json` | 32-team GM personality database: verified GMs, stats windows, simulator sliders, verified tendencies, and draft-day trade logs | 32 teams |
+| `data/gm_tendencies_2027.csv` | Flat GM tendency table for CPU drafting and trading | 32 rows, 45 columns |
+| `data/trade_value_charts.csv` | Pick values for Rich Hill, Jimmy Johnson, and Fitzgerald-Spielberger / OTC | 262 picks, 4 columns |
+| `data/historical_trades_2020_2026.csv` | Priced historical draft trades used for comps, overpay ratios, and anti-cheese benchmarks | 249 rows, 48 columns |
+| `data/trade_pricing_2027.json` | Historical trades and anti-cheese pricing database: charts, market benchmarks, QB trade-up premium, future-pick discount curve, 21 on-screen comps, and engine guardrails | 262 chart rows, 249 trade-log rows, 21 comps |
+| `data/expected_slot_calibration_2027.csv` | Per-prospect expected draft slot, board spread, realistic range, and availability odds | 300 rows, 27 columns |
+| `data/grading_calibration_2027.json` | Expected-slot calibration, positional value, round weights, anti-gaming rules, grading ledger spec, on-screen templates, and verification scenarios | 300 prospects, 7 round weights, 5 anti-gaming rules, 14 of 14 checks passed |
+
+### `reports/`
+
+| File | Purpose | Key counts |
+|---|---|---|
+| `reports/top_prospects_2027.md` | Radio-ready scouting packet: top 25 table plus full profiles | Top 25 table, 22 scouting profiles |
+| `reports/gm_tendencies_summary_2027.md` | Readable GM tendency briefing: most active traders, trade-up and trade-down leaders, trench builders, Cowboys and Steelers profiles, and all 32 slider rows | 32 teams |
+| `reports/simulator_product_spec_notes.md` | Product spec notes for the Ultimate NFL Draft Simulator: education pillar, player cards, Creator Mode, and draft controls | 4 core pillars |
+| `reports/mock_draft_simulator_review.md` | Full competitor teardown and improvement blueprint, with feature table, user feedback, and sources | 9 simulators in the comparison table, plus challenger notes |
+| `reports/mock_draft_simulator_teardown.canvas.tsx` | Interactive canvas version of the teardown for side-by-side review | Core and challenger simulator cards, praise and complaint quotes |
+
+### `scripts/`
+
+These rebuild scripts were written against the original Profiler workspace (`/workspace/profiler/`). Durable outputs now live in this repository. Raw snapshots (`raw/`) are outside this sync.
+
+| File | Purpose |
+|---|---|
+| `scripts/build_consensus.py` | Parses original raw board and mock snapshots into the first consensus compute file |
+| `scripts/build_300.py` | Extends the consensus to 300 prospects using deep boards (Drafttek 600, PFN 340, CBS Renner 200, Tankathon 173) |
+| `scripts/finalize.py` | Builds the earlier top-60 dataset, CSV, sources file, and markdown report |
+| `scripts/finalize_300.py` | Builds the 300-player JSON, CSV, and sources file from the 300-player compute output |
+| `scripts/report_300.py` | Rebuilds `reports/top_prospects_2027.md` from `data/consensus_board_2027.json` |
+| `scripts/build_team_needs.py` | Builds `data/team_needs_2027.json` from parsed needs snapshots |
+| `scripts/build_weighted_needs_2027.py` | Adds 6 weighted needs per team and writes `data/team_needs_2027.csv` |
+| `scripts/build_draft_picks_2027.py` | Builds the 257-pick 2027 inventory JSON and CSV, including trades, comps, and chart values |
+| `scripts/gm_parse_drafts.py` | Parses Wikipedia 2020-2026 draft pages into pick records |
+| `scripts/gm_extract_trades.py` | Extracts draft-day and pre-draft trade text from those draft pages |
+| `scripts/gm_classify_trades.py` | Classifies extracted trades by type, direction, and assets |
+| `scripts/gm_schools.py` | Maps college programs to conferences for Power 4 share stats |
+| `scripts/gm_compute.py` | Computes per-team GM window stats from picks, trades, RAS, and schools |
+| `scripts/gm_build_outputs.py` | Writes `data/gm_tendencies_2027.json` and `.csv`, including simulator sliders |
+| `scripts/gm_report.py` | Rebuilds `reports/gm_tendencies_summary_2027.md` from the GM JSON |
+| `scripts/tp_parse_trades.py` | Parses historical trade text into structured assets for pricing |
+| `scripts/tp_price.py` | Loads and extends Rich Hill, Jimmy Johnson, and OTC charts through pick 262, then prices trades |
+| `scripts/tp_analyze.py` | Computes market benchmarks, QB premiums, and future-pick discount observations |
+| `scripts/tp_build_outputs.py` | Builds priced trade records, future-pick observations, and chart tables |
+| `scripts/tp_write_csv.py` | Writes `data/historical_trades_2020_2026.csv` and `data/trade_value_charts.csv` |
+| `scripts/tp_assemble_json.py` | Assembles comps, guardrails, and the full `data/trade_pricing_2027.json` payload |
+| `scripts/tp_write_json.py` | Writes the trade pricing JSON from assembled analysis outputs |
+| `scripts/grading/calib_lib.py` | Expected-slot, variance, and availability calibration library for the 300-player board |
+| `scripts/grading/grading_engine.py` | Explainable anti-gaming grading ledger: value, need, positional value, and trade surplus |
+| `scripts/grading/build_grading_calibration_2027.py` | Builds `data/grading_calibration_2027.json` and `data/expected_slot_calibration_2027.csv` |
+| `scripts/grading/order.json` | Cached expected-slot order for all 300 prospects, used by grading exploration scripts |
+| `scripts/grading/explore_draft.py` | Exploration helper that writes the expected-slot order cache |
+| `scripts/grading/explore_map.py` | Maps source board ranks onto consensus ranks to inspect calibration fit |
+| `scripts/grading/explore_grade.py` | Prints sample class grades while tuning the ledger |
+| `scripts/grading/explore_cases.py` | Runs named grading case studies against the engine |
+| `scripts/grading/explore_cheese.py` | Tests late BPA cheese scenarios against class-grade caps |
+| `scripts/grading/explore_cheese2.py` | Additional anti-cheese grading checks |
+| `scripts/grading/explore_cheese3.py` | Additional anti-cheese grading checks |
+| `scripts/grading/show_fn.py` | Pretty-prints a graded class and per-pick ledger for manual review |
+
+## Consensus board: schema and methodology
+
+### Prospect schema (`consensus_board_2027.json`, `prospects` list)
+
+| Field | Meaning |
+|---|---|
+| `consensus_rank` | Profiler consensus overall rank, 1 to 300 (by `consensus_score`) |
+| `position_rank` | Rank within position, e.g. QB2 |
+| `name`, `position`, `school` | Player, normalized position (DT used for interior DL, IOL for guards and centers), school |
+| `class_year` | Class from Drafttek codes (redshirt noted), then PFN, then CBS |
+| `draft_status` | Declared with date (PFN declarations tracker), Senior, draft eligible, No declaration logged, or TBD |
+| `height`, `weight` | Listed measurables (CBS first, then Drafttek, PFN, Tankathon); TBD if unverified |
+| `avg_big_board` | Mean rank across boards where the player appears |
+| `big_boards_counted` | Number of boards where the player appears |
+| `consensus_score` | Depth-adjusted score used for ordering; lower is better |
+| `big_board_ranks` | `source_id` to rank |
+| `avg_mock` | Mean Round 1 pick across mocks where the player appears; null if never mocked in Round 1 |
+| `mocks_counted` | Number of mocks where the player appears in Round 1 |
+| `adjusted_avg_mock` | Mean counting missing Round 1 appearances as pick 33 |
+| `mock_picks` | `source_id` to pick |
+| `projected_range` | Top 5, Top 10, Round 1, Round 2, Round 3, Rounds 4-5, Rounds 6-7, Late Day 3 / Priority FA |
+| `previous_top60_rank` | Rank in the initial top 60 edition, if listed there |
+| `note` | Short trend, declaration, or mock landing note |
+| `scouting_report` | production, strengths, weaknesses, scheme_fit, note (profiled players only) |
+
+### Methodology (300 edition)
+
+1. 23 big boards are averaged, latest edition per analyst. Four boards go deep: Drafttek (600), PFN (340), CBS Sports / Mike Renner (200), Tankathon (173).
+2. Consensus score: each board rank is divided by that board's depth. When a board of 50 or more leaves a prospect unranked, it counts as (depth + 1) / depth. Boards shorter than 50 only count where the prospect appears. The score is the mean of those values.
+3. The initial top 60 edition used a rank-based adjusted average. With boards from 25 to 600 deep, that method compressed ranks past 100 and lifted players listed on only one deep board, so the 300 edition uses the depth-adjusted score. `previous_top60_rank` shows how the top moved.
+4. Projected range: Top 5 or Top 10 when the adjusted mock average is 5.5 or less, or 10.5 or less. Otherwise Round 1 for ranks 1 to 32 or players in 3 or more Round 1 mocks; Round 2 for ranks 33 to 64; Round 3 for 65 to 100; Rounds 4-5 for 101 to 170; Rounds 6-7 for 171 to 260; Late Day 3 / Priority FA for 261 to 300.
+5. Players listed as returning to school on the PFN declarations tracker are excluded. The excluded list is in `metadata.excluded_returning`.
+
+## Team needs tracker
+
+`data/team_needs_2027.json` tracks each NFL team's consensus Top 3 needs going into 2027 free agency, plus 6 weighted needs per team for CPU drafting and grading.
+
+| Field | Meaning |
+|---|---|
+| `last_updated` | Date of the last refresh (2026-12-19) |
+| `phase` | Offseason phase, currently "Pre-Free Agency (Late Regular Season / CFP)". Change to "Free Agency", "Post-Draft", and later phases as the offseason moves |
+| `position_codes` | The 11 board position codes |
+| `method` | How the four sources are scored and reconciled, and how positions are mapped to board codes |
+| `sources` | Each needs source and the Tankathon draft order, with outlet, author, date, type, URL, and `used_in_consensus` |
+| `teams` | All 32 teams: team, abbr, current_pick, current_pick_note, top_3_needs, source_needs, offseason_moves_log, source_needs_full, weighted_needs |
+| `by_position` | For each position: team_count and teams (team, abbr, need_rank, current_pick), sorted by need rank then pick |
+| `weighted_needs` | Rank, position, weight (0-100), raw_score, tier, sources_listing, role_note, source_detail |
+
+`offseason_moves_log` entries should record date, move type (signing, trade, cut, re-signing, draft pick), player, position, and the effect on needs, e.g. `{"date": "2027-03-12", "move": "signing", "player": "...", "position": "CB", "effect": "CB need drops out of top 3"}`.
+
+### Refresh guide (free agency and offseason)
+
+1. Re-download the sources: NFL.com Reuter draft order and needs, PFM team needs, MDDB team-needs-2027, the 32 Drafttek team pages, Tankathon mock draft page (draft order), and ESPN needs for context.
+2. Re-parse into the needs snapshot JSON files (same structure as the Dec 19 build).
+3. Run `python3 scripts/build_team_needs.py`, then `python3 scripts/build_weighted_needs_2027.py`, then update `last_updated` and `phase`.
+4. Log every signing, trade, cut, or draft pick that changes a need in that team's `offseason_moves_log`. If a source has not caught up with a move, adjust the team's `top_3_needs` by hand and note why in the need's note.
+5. Keep zero em-dashes. Use N/A or a hyphen for blanks.
+
+## GM tendencies, trade pricing, and grading
+
+### GM tendencies
+
+Each of the 32 teams has a verified decision maker, a stats window, and simulator sliders: trade aggressiveness, trade-up vs trade-down bias, BPA vs need proxy, trench priority, QB urgency for 2027, and athletic threshold weight. Archetype labels are rule-based from those sliders. If a GM has run fewer than 2 drafts with the current team, the team 5-year baseline (2022-2026) is used and labeled.
+
+Notable 2027 situations already encoded: Indianapolis GM seat open after Chris Ballard was fired Oct 19, 2026; Minnesota using the 2022-2026 baseline until Nolan Teasley runs a Vikings draft; Miami and Atlanta using baselines after one draft each.
+
+### Trade pricing
+
+The anti-cheese engine prices offers on the selected chart, compares them with historical paid-over-received ratios, and can show a real NFL comp for a similar jump. Guardrails include symmetric acceptance tests, realistic vs chaos modes, hard caps, and an Ask Price quote so users never have to guess and restart. Future picks use a discount curve grounded in real trades.
+
+### Grading and availability
+
+Each of the 300 prospects has an expected draft slot, board spread, realistic range, and availability odds at picks 16, 22, 32, 50, and 100. The grading ledger scores every pick on value vs expected slot, need fit, positional value, and trade surplus, then applies anti-gaming caps so late non-need BPA steals cannot swing a class grade. Verification on December 19, 2026 passed 14 of 14 checks.
+
+## Board update guide
+
+1. Refresh raw snapshots: Tankathon big board and mock, CBS prospect rankings and Renner top 200 article, Drafttek big board pages 1 to 4 (600 players) and mock, PFN big board and declarations tracker, and the MDDB pages for each analyst board and mock (latest edition per analyst). ESPN pages need a fetch tool; curl gets HTTP 202.
+2. Re-parse into the raw JSON files, then run `python3 scripts/build_consensus.py`, `python3 scripts/build_300.py`, `python3 scripts/finalize_300.py`, and `python3 scripts/report_300.py`.
+3. Update scouting text with newly verified stats only.
+4. Check declaration and return news (PFN and Fox Sports declaration trackers) and remove players who return to school.
+5. Rebuild dependent files: team needs, draft picks, GM tendencies, trade pricing, and grading calibration.
+6. Keep zero em-dashes in every output. Use N/A for missing mock averages.
+
+## Key milestones
+
+CFP and bowls (December to January), declaration deadline (Jan 19, 2027; Jan 28 for title game underclassmen), Senior Bowl, NFL Combine, Pro Days, weekly mock and board waves, draft April 29 to May 1, 2027 in Washington, D.C.
+
+## Repository layout
+
+```
+howboutwow-sim-machine/
+  README.md
+  data/          durable simulator datasets
+  reports/       scouting, GM, product spec, and teardown reports
+  scripts/       rebuild and calibration scripts
+```
+
+This sync includes `data/`, `reports/`, and `scripts/` only. Raw source snapshots, backups, and archives stay out of the repository.
+
+## Session Changelog
+
+### 2026-12-19
+
+Initial sync of the durable Profiler / Simulator workspace into `ADABoyGD/howboutwow-sim-machine`.
+
+- Added `data/` with the 300-player consensus board, 52-source registry, 32-team needs tracker (Top 3 Pre-2027 FA needs plus 6 weighted needs per team), 257-pick 7-round inventory, 32-team GM tendencies, historical trades, trade value charts, anti-cheese trade pricing, and 300-prospect grading plus expected-slot calibration.
+- Added `reports/` with 22 radio-ready scouting profiles, the GM tendencies summary, product spec notes, the mock draft simulator teardown, and the teardown canvas.
+- Added `scripts/` for consensus, needs, picks, GM tendencies, trade pricing, and grading rebuilds.
+- Wrote this master README from the technical inventory, product spec, and teardown highlights so later sessions can append changelog entries below this one.
