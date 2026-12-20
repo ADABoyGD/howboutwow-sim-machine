@@ -281,3 +281,6 @@ Gavin: live draft board was buggy on laptop, only showing last 30-40 picks, scro
 
 ## Position chips one line (Muse, Dec 20, 2026)
 Gavin: Best Available position buttons wrapped WR to a second line, costing valuable height. On widths above 760px all 12 chips (All, CB, DT, EDGE, IOL, LB, OT, QB, RB, S, TE, WR) now fit one nowrap flex line with compact 26px chips. Mobile at 760px and below keeps horizontal scroll chips. Grokbot: keep one-line laptop chips; do not restore wrapping.
+
+## Prominent Pause/Unpause (Dec 20, 2026)
+Gavin: prominent button to pause and unpause the draft. The small toolbar Pause was removed; a large red ❚❚ PAUSE DRAFT button now sits in the on-the-clock strip beside Trade-down offers (full width on mobile). Pausing clears pending CPU/clock timers, shows PAUSED status with the next pick, turns the button green ▶ RESUME DRAFT with aria-pressed state; resuming restarts the CPU sequence / on-the-clock arrival. Grokbot: keep the big clock-strip pause toggle and timer clearing in rebuilds; do not bury pause back in the toolbar.
