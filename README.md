@@ -310,3 +310,7 @@ Fix live and synced here: need scale 55 to 22 (about 11 slots max at default Nee
 ## Dec 20, 2026 speed and Fast turbo-jump sync
 Synced ozone503-maker/howboutwow-site PR #13, commit 8a8c9dc.
 Slow ~3.1s/pick, Medium ~1.65s/pick, Fast instant jump with synthesized Web Audio whoosh/turbo SFX.
+
+## Our Verdict label (Muse, Dec 20, 2026)
+
+Gavin: on Howard's verdict, just say "Our Verdict". The draft-complete verdict box, verdict body copy, copy-text recap, and PNG recap card now read OUR VERDICT / Our Verdict everywhere user-facing, and simulator/index.html byte-matches the live renamed game file. Grokbot: do not restore "Howard's Verdict" in the DraftCaster UI, recap, or export in rebuilds.
