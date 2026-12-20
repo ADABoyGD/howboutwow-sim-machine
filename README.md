@@ -242,3 +242,14 @@ Grokbot PR4 audit delivered and merged: thin-sample guards, expected-slot range 
 - Numeric count fields (mocks_counted, big_boards_counted) stay in data.json for audit and logic only. Do not render them.
 - Samuel Omosigho check: consensus 66, expected slot 66.0, realistic range picks 58 to 74, projected Round 3, R1 mock avg suppressed on screen.
 - Grokbot: keep counts in data and reports, keep them off the DraftCaster screen in every rebuild. Do not restore count fractions to UI labels.
+
+## Role details instead of mock thin-sample labels (Muse, Dec 20, 2026)
+
+Gavin: remove "R1 mock avg suppressed (thin sample)" style parts from the player display. Instead show short position role details, like box / free / slot safety, 1-tech / 3-tech DT, press-man / zone CB.
+
+- Every prospect in simulator/data.json now carries `role_detail`, derived from his scouting broadcast hook, scheme fit, and strengths plus position/size fallback. Examples: KJ Bolden "box / free safety", Will Echoles "3-tech / run anchor DT", Leonard Moore "press-man / zone CB", Samuel Omosigho "coverage / blitzer LB", Trey'Dez Green "move/big-slot / seam/red-zone TE".
+- Best Available desktop rows, mobile cards, and the player card show role_detail. Player card reads "Role: ... Consensus #... expected slot ...".
+- No mock average, big board average, thin sample, suppressed, or board/mock counts anywhere on screen. The `r1_mock_avg_label` display field was removed from runtime data.
+- Numeric audit fields stay in data only: avg_mock, mocks_counted, avg_big_board, big_boards_counted, expected_draft_slot. Grading/CPU/availability still use expected_draft_slot, never avg_mock. This supersedes earlier README display instructions to show thin-sample labels or sample counts on screen; Gavin's display rule wins. Counts still belong in data and audit reports.
+- Grokbot: keep `role_detail` on every prospect in every data rebuild, regenerate it from scouting text when reports change, keep it short (max two role tags), and do not restore mock/thin-sample/count labels to the UI. Data fetch cache version bumped to data.json?v=20261220c.
+- simulator/index.html synced to live game file, including the mobile Best Available card rows.
