@@ -295,3 +295,8 @@ Gavin: take away the Creator mode checkbox and hide Creator totally for now; tak
 Synced ozone503-maker/howboutwow-site PR #10 and PR #11, commit f16f284.
 Desktop Live Draft Board in-place updates and scroll tracking.
 32-team verified pos_affinity data, per-draft CPU scouting variance, and realistic CPU-to-CPU Round 1 trade-ups.
+
+## Dec 20, 2026 Living Weekly Board and Recap Export sync
+Synced ozone503-maker/howboutwow-site PR #12, commit c7469ba.
+Living Weekly Board (#7) and Recap Export + Howard's Verdict (#9) are now in simulator/index.html.
+simulator/data.json matches public/mock-draft/data.json from that same commit.
