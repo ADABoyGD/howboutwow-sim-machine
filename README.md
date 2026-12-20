@@ -137,3 +137,16 @@ Gavin flagged Samuel Omosigho: consensus #66, mock avg 27, Range Round 3. Reconc
 - Grading Ledger expected slot now uses expected_draft_slot, never avg_mock. A thin-sample mock avg must never drive grades, CPU value, or availability.
 
 Grokbot next: keep mocks_counted/big_boards_counted/expected slot in every runtime data rebuild. Consider suppressing or graying avg_mock when mocks_counted is 2 or fewer, and audit other thin-sample divergences (242 of 300 have 0 R1 mocks, 9 have exactly 1).
+
+## Side-by-Side Redesign (Muse, Dec 19, 2026 11:33 PM CT)
+
+Gavin liked a rival simulator's clean side-by-side layout with lots of room to scroll Best Available right next to who's been taken, and asked to emulate that approach:
+
+- Main laptop screen is now two large equal panels side by side: **Best Available** (search/position filter, sticky table header, tall internal scroll) and **WHO'S BEEN TAKEN** (live draft board, tall internal scroll). Both fill the remaining viewport height.
+- Compact control bar on top: team/rounds/speed/sliders/chart, Start/Pause/Jump/Trade Up/Copy, Trade Room and Creator Room hidden behind top buttons, Sound toggle, on-clock status, team intel, trade-down offers.
+- Your Haul and Draft Log are a slim bottom strip, not competing with the two main panels.
+- Pick light-up animation, player-name glow, pick/clock sounds, and on-clock pulse are unchanged.
+- Mobile stacks the two panels with sticky Best Available / Who's Been Taken jump tabs, each panel scrolling internally.
+- Live at https://howboutwow.com/draftcaster/ (legacy /mock-draft/), site commit d2ca853. simulator/index.html in this repo matches the live game file.
+
+Grokbot next: keep the two-panel hierarchy in any layout work. Do not reintroduce page scroll on laptop or shrink either main panel for secondary features; new features go behind top buttons or in the bottom strip.
