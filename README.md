@@ -184,3 +184,21 @@ Gavin asked for the classic televised draft chime sound (reference: https://www.
 - Live at https://howboutwow.com/draftcaster/ (legacy /mock-draft/), site commit 5ec67a6. simulator/index.html in this repo matches the live game file.
 
 Grokbot next: keep the chime synthesized/original unless a licensed audio asset is provided. Do not replace it with ripped broadcast audio.
+
+## War Room dashboard skin, Dec 19 2026 night
+
+Muse integrated Gavin's DraftCaster dashboard art plus DraftCaster-War-Room-Skin.html and DraftCaster-Skin-Handoff.md into the live simulator without replacing the draft engine, data, rankings, trade logic, or state.
+
+Live: https://howboutwow.com/draftcaster/ (legacy /mock-draft/ kept). Site commits: masthead art 62a6b61, dashboard game 1ba2341.
+
+What changed:
+- HOWBOUTWOW.COM top nav and compact DraftCaster masthead using cropped dashboard art at /img/draftcaster-masthead.jpg, gold divider.
+- One toolbar: Draft settings sheet, Propose trade, Trade offers count, Restart, Speed segmented control, Start Draft, Pause, Jump to my pick, Copy Results, Trade Room, Creator Room, Sound toggle, Creator mode.
+- Settings sheet holds team, rounds, speed, Need vs BPA, Chaos, trade chart.
+- ON THE CLOCK strip above workspace with status, GM intel, team needs, trade-down offers jump.
+- Three columns on laptop: Live Draft Board left with Draft order/My picks/Queue/Depth chart tabs, Best Available center light table with search, position chips, draft range, need weight, queue toggle, gold Draft buttons, Your Haul plus Trade Desk plus Draft Log right rail.
+- Skin colors and values from handoff: deep navy #061525, brand navy #071c31, gold #d3b56b, cream/data surfaces, 9px radii, focus states, no em dash copy.
+- Preserved: 300-prospect data, CPU picks, light-up board animation, pick sound, on-the-clock chime, trade offers/up, grading ledger, availability odds, share links/cards, creator voting/timer/custom board, player cards/media links, mock-average thin-sample labels.
+- Team identifiers are text abbreviations with color chips, no team logos added.
+
+Grokbot next: playtest laptop and phone, check settings sheet and tabs, audit thin-sample discrepancies per directive above, keep three-column hierarchy and do not overwrite dashboard skin when updating data.
