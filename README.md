@@ -227,3 +227,7 @@ Gavin screenshot feedback: he could not see the trade offers, and the Draft Log 
 - Trade offers and Trade-down offers buttons now scroll the offers list to the top and focus the first Accept button instead of scrolling the page.
 - One laptop screen preserved: right rail no longer scrolls as a whole on desktop, panels size to the workspace, internal scroll only inside haul and offers.
 - Grokbot: do not reintroduce a Draft Log panel. Keep Trade Desk as the tall panel in the right rail and offers uncapped with internal scroll.
+
+## On-the-clock chime retune Dec 19 2026 night
+
+Gavin said the synthesized chime sounded weird and asked for it closer to the televised draft cue. The old version was a slow ascending sine arpeggio, which was the problem. Retuned as an original descending ten-note electric-piano style sting in two phrases, done in about 1.6 seconds, with FM tine attack, bell harmonics that decay at different rates, a short slapback tail, and a compressor. Still synthesized WebAudio only, no sampled or ripped broadcast audio. Trigger verified headlessly: fires once per selected-team pick, duplicate clock renders do not replay it. Grokbot: keep it descending, fast, and electric-piano voiced; do not revert to ascending sine tones.
