@@ -296,7 +296,7 @@ Synced ozone503-maker/howboutwow-site PR #10 and PR #11, commit f16f284.
 Desktop Live Draft Board in-place updates and scroll tracking.
 32-team verified pos_affinity data, per-draft CPU scouting variance, and realistic CPU-to-CPU Round 1 trade-ups.
 
-## Dec 20, 2026 Living Weekly Board and Recap Export sync
-Synced ozone503-maker/howboutwow-site PR #12, commit c7469ba.
-Living Weekly Board (#7) and Recap Export + Howard's Verdict (#9) are now in simulator/index.html.
-simulator/data.json matches public/mock-draft/data.json from that same commit.
+## Dec 20, 2026 laptop page-scroll layout
+Gavin wants to scroll the page down so the site header, DraftCaster masthead, toolbar, and needs/controls line move out of the way, with Live Draft Board + Best Available at the top of the screen and the workspace filling the rest of the laptop viewport.
+Site wrapper (tools/build-site.js) no longer locks desktop overflow/height; the frame is taller than the viewport and resizes to workspace offset + one full screen via a same-origin postMessage from the game. Game workspace height is calc(100dvh - var(--dc-workspace-offset)) on desktop, panels keep internal scroll. Mobile keeps the locked full-height frame.
+Grokbot: do not restore the desktop overflow:hidden full-height lock or shrink the workspace back under the header/toolbar in rebuilds. Also synced site PR #12 Living Weekly Stock Board + Recap Export/Howard Verdict into simulator/index.html so sim and live byte-match.
