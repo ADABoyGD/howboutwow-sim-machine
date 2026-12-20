@@ -335,3 +335,9 @@ Grokbot: keep the anti-repetition engine, verified GM Need vs BPA scores, and co
 
 ## Dec 20, 2026 Your Haul players clickable
 Gavin asked for Your Haul players to be clickable like the live board. Haul rows now open the existing top-anchored player profile: the name is a real button (keyboard Enter/Space, visible focus ring, aria-label "View profile for ...") and clicking anywhere on the haul row opens it too. Grokbot: keep Your Haul rows clickable to the profile in rebuilds.
+
+## More trade-down offers (Muse, Dec 20, 2026)
+
+Gavin: more trade offers coming in to make DraftCaster more interesting. Competitor check: PFF (CPU-initiated offers in inbox), PFN (simulation-to-you offers you can counter), and NFL Draft Buzz (AI trading incl. CPU-to-CPU) all send CPU offers on the clock, often several early; none publish an exact offer rate. MDDB historically leaned user-initiated. Our old engine only checked teams exactly 3/6/10 picks back with one sweetener in a narrow value band: Rich Hill average 2.56 offers in Round 1, 2.50 in Round 2, then 0.17/0.14 in Rounds 6/7 (85-86% of late picks got none); Dallas got a fixed 2 at pick 16 and 1 at pick 43.
+
+New motivated-buyer engine in buildTradeOffers(): every unique team picking within 12-20 slots can call, probability from buyer need for the top of the board (QB/blue-chip motive), GM trade aggressiveness/bias, round, and distance, seeded per draft so rerenders are stable. Packages are searched across the target pick plus up to two later picks and/or a discounted 2028 future pick, ratio 0.90-1.28 of chart, with distance/package-type diversity and a cap so it is not spam. Simulated after (Rich Hill, 40 drafts): Round 1 avg 4.43 offers, Round 2 3.19, Round 3 2.21, Round 4 2.11, Round 5 1.33, Round 6 1.18, Round 7 1.03; Dallas avg 4.75 at pick 16 and 3.08 at pick 43. Offer cards name the player/need the buyer is eyeing. Grokbot: do not restore the 3/6/10-only offer check.
