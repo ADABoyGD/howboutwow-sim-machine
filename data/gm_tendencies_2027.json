@@ -61,7 +61,7 @@
     "snapshot": "raw/gm/fbs_programs.json"
    },
    {
-    "name": "Profiler team needs tracker (read only)",
+    "name": "Draftcaster team needs tracker (read only)",
     "url": "/workspace/profiler/data/team_needs_2027.json",
     "used_for": "QB need inputs for qb_urgency_2027"
    }

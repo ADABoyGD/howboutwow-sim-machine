@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "title": "Profiler 2027 NFL Draft Grading and Expected-Slot Calibration Database",
+  "title": "Draftcaster. The Ultimate NFL Draft Simulator.: 2027 NFL Draft Grading and Expected-Slot Calibration Database",
   "as_of": "Saturday, Dec 19, 2026 (CT)",
   "last_updated": "2026-12-19",
   "purpose": "Expected draft slot, board variance, availability odds, positional value, and an explainable anti-gaming grading ledger for the next-gen mock draft simulator.",
@@ -20,7 +20,7 @@
   ]
  },
  "sources": {
-  "board_and_mock_inputs": "Profiler consensus_board_2027.json (built Dec 19, 2026 from 23 big boards and 19 Round 1 mocks; source list in data/sources_2027.json).",
+  "board_and_mock_inputs": "Draftcaster consensus_board_2027.json (built Dec 19, 2026 from 23 big boards and 19 Round 1 mocks; source list in data/sources_2027.json).",
   "positional_value": [
    {
     "outlet": "OverTheCap",
@@ -97,7 +97,7 @@
  },
  "methodology": {
   "expected_draft_slot": [
-   "Board anchor = Profiler consensus_rank (1-300). Raw avg_big_board is not used directly as a slot because board depths run from 25 to 600, so late averages mix scales.",
+   "Board anchor = Draftcaster consensus_rank (1-300). Raw avg_big_board is not used directly as a slot because board depths run from 25 to 600, so late averages mix scales.",
    "Mock anchor = adjusted_avg_mock from the 19 Round 1 mocks, where each mock that did not take the player in Round 1 counts as pick 33.",
    "Mock weight = mocks_counted / 19. expected_draft_slot = (1 - mock weight) x board anchor + mock weight x mock anchor. Players never mocked in Round 1 keep the board anchor.",
    "QB positional lift comes straight from the verified mocks: Drew Mestemaker is consensus No. 6 with an average mock slot of 1.9, and his expected slot is 1.9 because he was mocked in all 19 mocks. CJ Carr (No. 12, mock 6.2) and Austin Simmons (No. 18, mock 9.0) move up the same way.",
