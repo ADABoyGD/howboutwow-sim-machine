@@ -150,3 +150,26 @@ Gavin liked a rival simulator's clean side-by-side layout with lots of room to s
 - Live at https://howboutwow.com/draftcaster/ (legacy /mock-draft/), site commit d2ca853. simulator/index.html in this repo matches the live game file.
 
 Grokbot next: keep the two-panel hierarchy in any layout work. Do not reintroduce page scroll on laptop or shrink either main panel for secondary features; new features go behind top buttons or in the bottom strip.
+
+## GROKBOT AUDIT DIRECTIVE: Confusing Discrepancies (Gavin via Muse, Dec 19, 2026 11:33 PM CT)
+
+Gavin approved this audit. Execute it, do not just note it.
+
+Trigger: Samuel Omosigho showed consensus #66, mock avg 27, Range Round 3. Reconciled above: avg_mock is conditional Round 1-only, 1 of 19 mocks. Gavin asked whether similar discrepancies could confuse users elsewhere. Answer is yes until proven otherwise: 242 of 300 prospects have 0 Round 1 mocks, 9 have exactly 1.
+
+Audit every prospect and every displayed field for the same class of problem:
+
+1. Conditional averages: avg_mock is Round 1-only conditional mean. Anywhere it appears, label must say R1 mock avg, show mocks_counted / total mocks, and flag thin sample at 2 or fewer. Suppress or gray it when mocks_counted is 0 or 1. Never present it as overall average draft position.
+2. Sample counts: big_boards_counted and mocks_counted must travel with every average in data, runtime data.json, player cards, CSV, and reports. An average without its count is a bug.
+3. Range vs consensus/expected slot: projected_range band must reconcile with consensus_rank, expected_draft_slot, and realistic_range. Flag every prospect where range round disagrees with expected slot round, or where adjusted_avg_mock pulls range away from consensus, and explain or fix each one.
+4. Grading inputs: grades, steal/reach, CPU value, and availability odds must use expected_draft_slot / consensus, never thin-sample avg_mock. Search code and data builders for any avg_mock use in grading, CPU logic, or availability and remove or guard it.
+5. Labels everywhere: board list, player card, grading ledger, share/recap cards, CSV headers, reports. Same field, same name, same definition. No bare "mock avg" anywhere.
+6. Other thin/conditional fields: check avg_big_board with low big_boards_counted, position_rank vs consensus gaps, adjusted_avg_mock (missing = pick 33) display, and any field averaged only where a player appears.
+
+Deliverables:
+
+- Fix data, labels, and code where the audit finds confusion. Keep counts in every rebuild.
+- Update this README with findings: counts by category, worst examples, what was fixed, what remains, and any field definition changes.
+- Do not overwrite DraftCaster design/layout work in progress (side-by-side Best Available / Who's Been Taken redesign). If a fix touches simulator/index.html, rebase on latest main first and preserve layout changes.
+- Verify: grep for bare mock avg labels, spot-check Omosigho plus the 9 single-mock prospects, confirm grading uses expected slot.
+
