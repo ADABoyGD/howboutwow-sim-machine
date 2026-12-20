@@ -263,3 +263,7 @@ Synced the merged mobile DraftCaster build from ozone503-maker/howboutwow-site P
 Phone masthead art now scales to full width with no side crop, and War Room controls are compact on mobile.
 Trade Room and Creator Room stay hidden until tapped, and settings start collapsed on phone widths.
 simulator/index.html matches public/mock-draft/game.html from that commit.
+
+## Dec 20, 2026 top-header cleanup
+Synced ozone503-maker/howboutwow-site PR #9, commit 6e653ce.
+Removed redundant inner .topnav and swapped the triple-repeat masthead for single-logo draftcaster-card.jpg.
