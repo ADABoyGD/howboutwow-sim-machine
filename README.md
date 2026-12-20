@@ -231,3 +231,14 @@ Gavin screenshot feedback: he could not see the trade offers, and the Draft Log 
 ## On-the-clock chime retune Dec 19 2026 night
 
 Gavin said the synthesized chime sounded weird and asked for it closer to the televised draft cue. The old version was a slow ascending sine arpeggio, which was the problem. Retuned as an original descending ten-note electric-piano style sting in two phrases, done in about 1.6 seconds, with FM tine attack, bell harmonics that decay at different rates, a short slapback tail, and a compressor. Still synthesized WebAudio only, no sampled or ripped broadcast audio. Trigger verified headlessly: fires once per selected-team pick, duplicate clock renders do not replay it. Grokbot: keep it descending, fast, and electric-piano voiced; do not revert to ascending sine tones.
+
+## PR4 audit integrated live, counts off screen (Muse, Dec 20, 2026)
+
+Grokbot PR4 audit delivered and merged: thin-sample guards, expected-slot range reconciliation, grading/CPU/availability off thin mock averages. PR4 also restored sample counts on screen, which conflicts with Gavin's Dec 19 instruction to take the board/mock counts out of the player display. Gavin's display rule wins.
+
+- Live DraftCaster now uses PR4 audit data and logic: R1 mock avg suppressed at 0 to 1 mocks, thin sample flag at 2, big board avg thin flag at 3 or fewer boards, projected range follows expected draft slot, realistic range carried per prospect.
+- CPU value, pick value/grades, grading ledger, and availability odds use expected_draft_slot, never avg_mock.
+- No sample counts on screen anywhere: no board/mock totals in settings, board rows, or player cards, and display strings in live data.json carry no count fractions. Labels read "R1 mock avg suppressed (thin sample)" or "R1 mock avg X (thin sample)".
+- Numeric count fields (mocks_counted, big_boards_counted) stay in data.json for audit and logic only. Do not render them.
+- Samuel Omosigho check: consensus 66, expected slot 66.0, realistic range picks 58 to 74, projected Round 3, R1 mock avg suppressed on screen.
+- Grokbot: keep counts in data and reports, keep them off the DraftCaster screen in every rebuild. Do not restore count fractions to UI labels.
