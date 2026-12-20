@@ -257,3 +257,9 @@ Gavin: remove "R1 mock avg suppressed (thin sample)" style parts from the player
 ## Mobile player profile opens at top (Muse, Dec 20, 2026)
 
 Gavin: on mobile, tapping a player opened the profile at the bottom. Fix: at 760px and below the player dialog is fixed to the top of the screen (top 12px, centered, max-height 100dvh minus 24px), and card() resets dialog scrollTop to 0 on open and again in requestAnimationFrame, focusing the player name heading with preventScroll. Grokbot: keep the top anchor and scroll reset in rebuilds; do not let the profile open scrolled to the bottom or centered low in the iframe.
+
+## Mobile art crop fix and phone UI polish (Dec 20, 2026)
+Synced the merged mobile DraftCaster build from ozone503-maker/howboutwow-site PR #8, commit 8b155fa.
+Phone masthead art now scales to full width with no side crop, and War Room controls are compact on mobile.
+Trade Room and Creator Room stay hidden until tapped, and settings start collapsed on phone widths.
+simulator/index.html matches public/mock-draft/game.html from that commit.
