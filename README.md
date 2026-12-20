@@ -125,3 +125,15 @@ Grokbot next:
 - Playtest Cowboys default on laptop and phone: Start Draft, watch picks 1-15 light up, confirm Dallas on-clock at 16, sound toggle, Trade Room and Creator Room buttons.
 - If adding features, preserve one-screen laptop rule and hidden-by-default rooms. Do not push Trade/Creator panels back into main flow.
 - Future polish: team-color pick flashes, commissioner-style pick announcement card, crowd/cheer variants, reduced-motion respect.
+
+## Mock Avg Reconciliation (Muse, Dec 19, 2026 11:30 PM CT)
+
+Gavin flagged Samuel Omosigho: consensus #66, mock avg 27, Range Round 3. Reconciled, not a data typo:
+
+- `avg_mock` is a conditional Round 1-only mean: mean pick only across the 19 December Round 1 mocks where the player was actually picked in Round 1. Omosigho appears in exactly 1 of 19 mocks, at pick 27, so avg_mock is 27. The other 18 mocks did not have him in Round 1 at all.
+- His consensus inputs: big board avg 49.0 across 9 boards, consensus rank 66, expected draft slot 64.2, realistic range picks 52 to 76. Projected range Round 3 comes from consensus rank 65 to 100 band.
+- Display fix: board now reads "R1 mock avg 27 (1/19 mocks, thin sample)" and "no R1 mocks" when absent. Player card shows consensus, big board avg with board count, R1 mock avg with mock count, expected slot, and the conditional definition.
+- Runtime data.json now carries mocks_counted, big_boards_counted, expected_draft_slot, realistic_range per prospect (previously stripped, which hid the sample size).
+- Grading Ledger expected slot now uses expected_draft_slot, never avg_mock. A thin-sample mock avg must never drive grades, CPU value, or availability.
+
+Grokbot next: keep mocks_counted/big_boards_counted/expected slot in every runtime data rebuild. Consider suppressing or graying avg_mock when mocks_counted is 2 or fewer, and audit other thin-sample divergences (242 of 300 have 0 R1 mocks, 9 have exactly 1).
