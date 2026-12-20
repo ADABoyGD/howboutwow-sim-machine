@@ -290,3 +290,8 @@ Gavin: Restart Draft button must be prominent and always available at any point 
 
 ## Creator hidden, compact needs/controls line (Dec 20, 2026)
 Gavin: take away the Creator mode checkbox and hide Creator totally for now; take away the on-the-clock strip text and GM profile, keep team needs, and put Restart Draft and Pause Draft on the same line. Creator mode checkbox, Creator Room button, and visible Creator panel sections are removed/hidden (dormant code only). The former clock strip is now one compact line: Needs badges, prominent Pause/Resume, prominent Restart Draft, and Trade-down offers on the same line on laptop; on mobile Needs sits above Pause/Restart side by side. Status text remains in the DOM hidden for JS/aria flow, board light-up/chime still mark the on-clock pick. Grokbot: do not restore Creator UI, GM profile/archetype/tendencies in the strip, or a tall on-the-clock banner in rebuilds.
+
+## Dec 20, 2026 Live Draft Board fix and CPU variety
+Synced ozone503-maker/howboutwow-site PR #10 and PR #11, commit f16f284.
+Desktop Live Draft Board in-place updates and scroll tracking.
+32-team verified pos_affinity data, per-draft CPU scouting variance, and realistic CPU-to-CPU Round 1 trade-ups.
