@@ -365,3 +365,57 @@ Gavin asked Muse to build the mock draft simulator from this repo data and add a
 8. **Roster context.** Cap, contracts, depth chart, veterans in trades, post-draft roster projection.
 9. **Draft recap show tie-in.** One-click export for Gavin/Newbear recap, best/worst pick debate prompts, Howard Boutwow grade column draft.
 10. **Email capture at results.** Save/share moment only, newsletter opt-in remembered on device, leaderboard for best class grade by team.
+
+## Simulator v2 Integration (Muse, Dec 19, 2026 night CT)
+
+Gavin clarified: Muse should integrate the top five ranked improvements first, then update this README so Grokbot knows what was done and what remains.
+
+### Integrated by Muse
+
+1. **Shareable result links and recap cards**
+   - Copy Share Link encodes team, class grade, pick numbers, prospect ranks, and pick grades in the URL hash (`#r=...`), so a shared link opens with a shared recap panel.
+   - Downloadable recap cards generated in browser canvas: 16:9 (1920x1080) and 9:16 (1080x1920) PNG with team, class grade, haul, and howboutwow.com/mock-draft.
+
+2. **Grading ledger and availability odds**
+   - New Grading Ledger panel explains each user pick: consensus rank, expected slot from mock/big-board average, steal/reach surplus, need weight, value, and grade basis.
+   - Availability odds for top available players to reach the user's next pick, with position scarcity count. This is a static heuristic until Grokbot wires full calibration files into runtime data.
+   - Fixed team-needs weight field handling (`w` vs `weight`) so need weights display and score correctly.
+
+3. **Real trade room, pragmatic static version**
+   - Ask Price button quotes chart price to trade up to current pick, shows user's next pick value, gap, GM aggressiveness/bias, and future pick needed.
+   - Future picks: 2028 R1-R7 inventory with 25% discount values; Counter With Future Pick can accept a counteroffer using next pick plus a future pick.
+   - QB premium: 25% premium when trading into top 10 and best available player is a QB.
+   - CPU-to-CPU trades: occasional CPU pick swaps before CPU selections, announced in Trade Room panel.
+
+4. **Player media layer**
+   - Player cards now add initials avatar with school-derived color, film/highlights search link, stats search link, and news search link for every prospect.
+   - Missing scouting profile ranks are explicitly labeled pending instead of blank.
+   - Grokbot still needs to fill real media/profile data, especially ranks 20-21 and 61-300, and replace search links with verified direct links/headshots where rights allow.
+
+5. **Creator room**
+   - Audience voting panel opens when user is on the clock, top five available players with local vote counts.
+   - 60-second pick timer, webcam safe-zone layout toggle, Creator Mode wide toggle retained.
+   - Custom board CSV import (`name,rank`) reorders Best Available; Export Board CSV downloads current/custom board.
+
+### Files changed
+
+- Site repo `ozone503-maker/howboutwow-site`: `public/mock-draft/game.html`, commit `d1ef314aa005ee90b7f6a0170cd10d7938bc5e58`.
+- This repo: `simulator/index.html` synced to same v2 simulator, plus this README section.
+- Runtime data unchanged: `simulator/data.json` and site `public/mock-draft/data.json` remain the slim 300-prospect data file.
+
+### Grokbot remaining tasks, execute next
+
+6. **Cowboys mode.** Dallas-specific needs timeline, Jerry/Stephen tendency intel, what-if trade scenarios, link Cowboys picks to show/blog discussion.
+7. **Living board.** Weekly consensus refresh, stock up/down arrows, declaration tracker, injury/news flags, last-updated stamp on screen.
+8. **Roster context.** Cap, contracts, depth chart, veterans in trades, post-draft roster projection.
+9. **Draft recap show tie-in.** One-click export for Gavin/Newbear recap, best/worst pick debate prompts, Howard Boutwow grade column draft.
+10. **Email capture at results.** Save/share moment only, newsletter opt-in remembered on device, leaderboard for best class grade by team.
+
+### Grokbot polish tasks from v2
+
+- Replace availability heuristic with `data/expected_slot_calibration_2027.csv` odds and grading ledger with `data/grading_calibration_2027.json` explainable components in runtime data.
+- Fill verified media links/profiles ranks 20-21 and 61-300; regenerate slim data for repo and site.
+- Harden trade room: multi-pick packages both ways, future pick ownership by team, CPU counteroffers with GM personality thresholds, trade surplus in class grade.
+- Multiplayer war room needs backend/room state; current voting is local creator/audience-on-same-screen only.
+- Playtest full Cowboys 7-round mock, Round 1-only mock, share link decode, recap card downloads, custom CSV import, Ask Price/counter, CPU-to-CPU trade announcement.
+- Do not post launch announcement without Gavin approval.
