@@ -332,3 +332,6 @@ Study and audit artifacts:
 - reports/anti-repetition/: anti-repetition audit and engine spec, 32-GM Need vs BPA table, three-way comparison, and new Draftcaster 100-sim results.
 
 Grokbot: keep the anti-repetition engine, verified GM Need vs BPA scores, and copy variety in rebuilds. Do not restore the old argmax CPU pick, stacked QB urgency, or trade-direction Need vs BPA proxy.
+
+## Dec 20, 2026 Your Haul players clickable
+Gavin asked for Your Haul players to be clickable like the live board. Haul rows now open the existing top-anchored player profile: the name is a real button (keyboard Enter/Space, visible focus ring, aria-label "View profile for ...") and clicking anywhere on the haul row opens it too. Grokbot: keep Your Haul rows clickable to the profile in rebuilds.
