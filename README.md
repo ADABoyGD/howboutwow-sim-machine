@@ -206,3 +206,7 @@ Grokbot next: playtest laptop and phone, check settings sheet and tabs, audit th
 ## Dec 19, 2026 late fix: team dropdown and settings on load
 
 Gavin reported the team dropdown was blank and asked for settings up on load so it is clear where to start. Fixed in live site and simulator/index.html: all 32 teams are hard-coded in the select (alphabetical, Dallas Cowboys selected) so it is never blank before data.json loads, init preserves the chosen team, Draft settings panel is open on load with team/rounds/speed and a prominent Start Draft button inside it, and the panel closes when the draft starts. Grokbot: keep the hard-coded team options and open-on-load settings in future rebuilds.
+
+## Start Draft crash fix Dec 19 2026 night
+
+Gavin reported Start Draft did nothing. Root cause: `lastClockChimePick` was assigned on the first script line but declared with `let` later in the same script, so the browser threw a ReferenceError before initialization, data.json never fetched, and no Start handler was ever attached. Fixed by declaring it once up top. Also: toolbar Start shows Loading and stays disabled until data loads, data load failure now shows a visible status message instead of a silent dead button, team change before data load is guarded. Grokbot: do not reintroduce a second declaration, and run a real click-through to the user team on the clock after any script edit, syntax check alone does not catch this.
