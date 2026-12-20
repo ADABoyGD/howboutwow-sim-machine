@@ -278,3 +278,6 @@ Gavin's laptop Chrome screenshot at 100% showed wasted header/footer height and 
 
 ## Live board sync, all picks, round tabs (Dec 20, 2026)
 Gavin: live draft board was buggy on laptop, only showing last 30-40 picks, scroll ahead of names hitting board, chime/light not synced. Fixed: board renders ALL picks (no window), Live/R1-R7 round tabs to go back through results (manual scroll or round tab pauses follow, Live resumes), each CPU name lights in view as board smooth-scrolls pick by pick toward selected team, board stops centered on user pick and only then clocklit highlight + on-the-clock chime fire. Grokbot: keep all-picks rendering, round tabs, follow/pause behavior, and chime-after-arrival in rebuilds; never window the board or fire chime before scroll arrival.
+
+## Position chips one line (Muse, Dec 20, 2026)
+Gavin: Best Available position buttons wrapped WR to a second line, costing valuable height. On widths above 760px all 12 chips (All, CB, DT, EDGE, IOL, LB, OT, QB, RB, S, TE, WR) now fit one nowrap flex line with compact 26px chips. Mobile at 760px and below keeps horizontal scroll chips. Grokbot: keep one-line laptop chips; do not restore wrapping.
