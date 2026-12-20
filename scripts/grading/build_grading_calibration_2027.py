@@ -5,7 +5,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from calib_lib import (calibrate, load_board, logistic_survival, N_MOCKS, TOTAL_PICKS, Z90, SQRT3_OVER_PI, TIERS)
 from grading_engine import *
 
-ROOT = '/workspace/profiler'
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+if not os.path.isdir(os.path.join(ROOT, 'data')):
+    ROOT = '/workspace/profiler'
 D = os.path.join(ROOT, 'data')
 C = load_board(os.path.join(D, 'consensus_board_2027.json'))
 PICKS = json.load(open(os.path.join(D, 'draft_picks_2027.json')))
@@ -222,7 +224,7 @@ verification = {
 }
 
 metadata = {
-    'title': 'Profiler 2027 NFL Draft Grading and Expected-Slot Calibration Database',
+    'title': 'Draftcaster. The Ultimate NFL Draft Simulator.: 2027 NFL Draft Grading and Expected-Slot Calibration Database',
     'as_of': 'Saturday, Dec 19, 2026 (CT)',
     'last_updated': '2026-12-19',
     'purpose': 'Expected draft slot, board variance, availability odds, positional value, and an explainable anti-gaming grading ledger for the next-gen mock draft simulator.',
@@ -237,7 +239,7 @@ metadata = {
 }
 
 sources = {
-    'board_and_mock_inputs': 'Profiler consensus_board_2027.json (built Dec 19, 2026 from 23 big boards and 19 Round 1 mocks; source list in data/sources_2027.json).',
+    'board_and_mock_inputs': 'Draftcaster consensus_board_2027.json (built Dec 19, 2026 from 23 big boards and 19 Round 1 mocks; source list in data/sources_2027.json).',
     'positional_value': [
         {'outlet': 'OverTheCap', 'title': 'Franchise, Transition and RFA Tenders (2026 official and 2027 projected)', 'url': 'https://overthecap.com/franchise-transition-and-rfa-tenders', 'accessed': '2026-12-19',
          'values_used': {'2026_franchise_tag_m': {'QB': 43.895, 'WR': 27.298, 'DT': 27.127, 'LB': 26.865, 'OL': 25.773, 'DE': 24.434, 'CB': 21.161, 'S': 20.149, 'TE': 15.045, 'RB': 14.293},
@@ -254,10 +256,10 @@ sources = {
 
 methodology = {
     'expected_draft_slot': [
-        'Board anchor = Profiler consensus_rank (1-300). Raw avg_big_board is not used directly as a slot because board depths run from 25 to 600, so late averages mix scales.',
+        'Board anchor = Draftcaster consensus_rank (1-300). Raw avg_big_board is not used directly as a slot because board depths run from 25 to 600, so late averages mix scales.',
         'Mock anchor = adjusted_avg_mock from the 19 Round 1 mocks, where each mock that did not take the player in Round 1 counts as pick 33.',
-        'Mock weight = mocks_counted / 19. expected_draft_slot = (1 - mock weight) x board anchor + mock weight x mock anchor. Players never mocked in Round 1 keep the board anchor.',
-        'QB positional lift comes straight from the verified mocks: Drew Mestemaker is consensus No. 6 with an average mock slot of 1.9, and his expected slot is 1.9 because he was mocked in all 19 mocks. CJ Carr (No. 12, mock 6.2) and Austin Simmons (No. 18, mock 9.0) move up the same way.',
+        'Mock weight = mocks_counted / 19 when mocks_counted is 3 or more. expected_draft_slot = (1 - mock weight) x board anchor + mock weight x mock anchor. Players mocked in 0 to 2 of 19 Round 1 mocks keep the board anchor, so a thin R1 mock avg cannot move expected slot.',
+        'QB positional lift comes straight from the verified mocks: Drew Mestemaker is consensus No. 6 with an R1 mock avg slot of 1.9, and his expected slot is 1.9 because he was mocked in all 19 mocks. CJ Carr (No. 12, R1 mock avg 6.2) and Austin Simmons (No. 18, R1 mock avg 9.0) move up the same way.',
         'Expected slots above 257 mean the prospect is more likely to go undrafted than drafted.',
     ],
     'board_std_dev': [
@@ -266,7 +268,7 @@ methodology = {
         'consensus_equiv_sd puts every board rank on the consensus scale first: each source board rank is mapped to the consensus rank of the players that source placed there, using an isotonic (monotonic) fit per source. This removes the scale distortion from 600-deep boards ranking players past 300.',
     ],
     'slot_sd_and_curve': [
-        f"Board spread is wider than actual draft-slot spread. The conversion ratio ({info['conversion_ratio']:.3f}) is the median of mock SD divided by shrunk consensus-equivalent board SD for {info['conversion_sample']} prospects mocked in at least 10 of 19 mocks with average mock slot 20 or earlier.",
+        f"Board spread is wider than actual draft-slot spread. The conversion ratio ({info['conversion_ratio']:.3f}) is the median of mock SD divided by shrunk consensus-equivalent board SD for {info['conversion_sample']} prospects mocked in at least 10 of 19 mocks with R1 mock avg slot 20 or earlier.",
         'Small samples are shrunk toward the local tier median: shrunk = n/(n+2) x own SD + 2/(n+2) x local median SD (15 nearest prospects by consensus rank with 3 or more boards).',
         'slot_sd from boards = conversion ratio x shrunk consensus-equivalent SD.',
         'When a prospect is mocked in 5 or more mocks, slot_sd blends in the mock SD with weight mocks_counted/19.',
@@ -342,7 +344,7 @@ anti_gaming = [
 templates = {
     'availability': '{name} ({position}, {school}): {pct}% chance still on the board at your next pick, No. {next_pick}. Expected slot {expected_draft_slot}, likely window {realistic_range_label}.',
     'consensus_vs_spread': 'Consensus No. {consensus_rank}. Boards range from No. {board_rank_min} to No. {board_rank_max} across {big_boards_counted} boards (spread {board_std_dev}). Badge: {consensus_agreement_tag}.',
-    'qb_lift': '{name} is No. {consensus_rank} on the consensus board but goes {avg_mock} on average in Round 1 mocks. Draft day QB demand pulls his expected slot to {expected_draft_slot}.',
+    'qb_lift': '{name} is No. {consensus_rank} on the consensus board but has R1 mock avg {avg_mock} across the Round 1 mocks where he was picked. Draft day QB demand pulls his expected slot to {expected_draft_slot}.',
     'positional_value': '{position} positional value weight {positional_value_weight} of 100 (rank {positional_value_rank} of 11). {on_screen_note}',
     'pick_ledger': 'Pick No. {overall}: {player}. Value {value_vs_expected_slot} (40%), Need fit {need_fit_score} (30%), Positional value {positional_value_score} (20%), Trade {trade_surplus_impact} (10%). Pick score {pick_score}, grade {pick_grade}.',
     'value_explain_steal': '{player} was expected around pick {expected_draft_slot} and was still there at No. {overall}: value credit.',
@@ -385,7 +387,7 @@ def clean(o):
 with open(os.path.join(D, 'grading_calibration_2027.json'), 'w') as f:
     json.dump(clean(out), f, indent=1, ensure_ascii=False)
 
-cols = ['consensus_rank', 'name', 'position', 'position_rank', 'school', 'avg_big_board', 'big_boards_counted', 'avg_mock', 'mocks_counted',
+cols = ['consensus_rank', 'name', 'position', 'position_rank', 'school', 'avg_big_board', 'big_boards_counted', 'r1_mock_avg', 'mocks_counted', 'r1_mocks_total',
         'expected_draft_slot', 'board_std_dev', 'board_std_dev_basis', 'consensus_equiv_sd', 'slot_sd', 'realistic_range_low', 'realistic_range_high',
         'realistic_range_label', 'curve_mu', 'curve_scale', 'consensus_agreement_tag', 'spread_index',
         'avail_pick_16_pct', 'avail_pick_22_pct', 'avail_pick_32_pct', 'avail_pick_50_pct', 'avail_pick_100_pct', 'prob_drafted_in_257_pct']
@@ -394,7 +396,7 @@ with open(os.path.join(D, 'expected_slot_calibration_2027.csv'), 'w', newline=''
     w.writerow(cols)
     for p in prospects:
         w.writerow([p['consensus_rank'], p['name'], p['position'], p['position_rank'], p['school'], p['avg_big_board'], p['big_boards_counted'],
-                    'N/A' if p['avg_mock'] is None else p['avg_mock'], p['mocks_counted'], p['expected_draft_slot'], p['board_std_dev'],
+                    'N/A' if p['avg_mock'] is None else p['avg_mock'], p['mocks_counted'], 19, p['expected_draft_slot'], p['board_std_dev'],
                     p['board_std_dev_basis'], p['consensus_equiv_sd'], p['slot_sd'], p['realistic_range_low'], p['realistic_range_high'],
                     p['realistic_range_label'], p['availability_curve_params']['mu'], p['availability_curve_params']['scale'],
                     p['consensus_agreement_tag'], p['spread_index']] +

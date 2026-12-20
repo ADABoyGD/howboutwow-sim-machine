@@ -2,310 +2,310 @@
 
 ## 2027 NFL Draft Scouting Reports: Consensus Ranks 1-300
 
-Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com. Updated Saturday, Dec 19, 2026. 300 prospects in consensus order. Averages from 23 big boards and 19 mock drafts. Avg mock counts Round 1 mock appearances only; N/A means the player was not mocked in Round 1 on the tracked mocks. Scheme fits are written in league-neutral terms. Structured data: data/scouting_reports_2027_300.json.
+Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com. Updated Saturday, Dec 19, 2026. 300 prospects in consensus order. Averages from 23 big boards and 19 Round 1 mocks. R1 mock avg counts Round 1 mock appearances only and is shown with mocks counted / 19; suppressed means the player was mocked in 0 or 1 of 19 Round 1 mocks. Big board avg is shown with boards counted / 23. Scheme fits are written in league-neutral terms. Structured data: data/scouting_reports_2027_300.json.
 
-| Rank | Pos Rank | Player | Pos | School | Status | Avg Board | Avg Mock | Range |
-|---|---|---|---|---|---|---|---|---|
-| 1 | WR1 | Jeremiah Smith | WR | Ohio State | Not declared as of Dec 19 | 1.1 | 1.8 | Top 5 |
-| 2 | CB1 | Leonard Moore | CB | Notre Dame | No declaration logged | 3.3 | 5.2 | Top 5 |
-| 3 | EDGE1 | Colin Simmons | EDGE | Texas | No declaration logged | 3.5 | 2.9 | Top 5 |
-| 4 | WR2 | Charlie Becker | WR | Indiana | No declaration logged | 6.5 | 10.9 | Round 1 |
-| 5 | EDGE2 | Dylan Stewart | EDGE | South Carolina | Declared (Dec 10, 2026) | 5.5 | 7.5 | Top 10 |
-| 6 | QB1 | Drew Mestemaker | QB | Oklahoma State | Declared (Dec 12, 2026) | 8.6 | 1.9 | Top 5 |
-| 7 | LB1 | Chris Cole | LB | Georgia | No declaration logged | 9.4 | 13.1 | Round 1 |
-| 8 | OT1 | Jordan Seaton | OT | LSU | No declaration logged | 12.7 | 7.6 | Top 10 |
-| 9 | CB2 | Ashton Hampton | CB | Clemson | Declared (Dec 15, 2026) | 16.0 | 11.8 | Round 1 |
-| 10 | CB3 | Ellis Robinson IV | CB | Georgia | No declaration logged | 14.4 | 14.5 | Round 1 |
-| 11 | DT1 | Xavier Gilliam | DT | Tennessee | No declaration logged | 17.6 | 11.2 | Round 1 |
-| 12 | QB2 | CJ Carr | QB | Notre Dame | No declaration logged | 18.7 | 6.2 | Top 10 |
-| 13 | DT2 | Will Echoles | DT | Ole Miss | No declaration logged | 17.0 | 16.5 | Round 1 |
-| 14 | RB1 | Jadan Baugh | RB | Florida | No declaration logged | 22.0 | 24.1 | Round 1 |
-| 15 | IOL1 | Greg Johnson | IOL | Minnesota | Declared (Dec 12, 2026) | 21.4 | 24.1 | Round 1 |
-| 16 | WR3 | Nick Marsh | WR | Indiana | No declaration logged | 21.5 | 20.0 | Round 1 |
-| 17 | OT2 | Zereoue Williams | OT | Utah | Senior, draft eligible | 24.7 | 14.8 | Round 1 |
-| 18 | QB3 | Austin Simmons | QB | Missouri | Declared (Dec 7, 2026) | 22.9 | 9.0 | Top 10 |
-| 19 | QB4 | Darian Mensah | QB | Miami (FL) | No declaration logged | 24.1 | 15.9 | Round 1 |
-| 20 | EDGE3 | Boubacar Traore | EDGE | Notre Dame | No declaration logged | 26.5 | 18.1 | Round 1 |
-| 21 | TE1 | Trey'Dez Green | TE | LSU | Declared (Dec 11, 2026) | 26.1 | 26.1 | Round 1 |
-| 22 | QB5 | Trinidad Chambliss | QB | Ole Miss | Senior, draft eligible | 30.6 | 24.2 | Round 1 |
-| 23 | OT3 | Trevor Lauck | OT | Iowa | No declaration logged | 21.8 | 19.3 | Round 1 |
-| 24 | S1 | KJ Bolden | S | Georgia | No declaration logged | 26.0 | 23.0 | Round 1 |
-| 25 | IOL2 | Kade Pieper | IOL | Iowa | No declaration logged | 26.7 | 24.7 | Round 1 |
-| 26 | OT4 | Lance Heard | OT | Kentucky | Senior, draft eligible | 30.7 | 29.1 | Round 1 |
-| 27 | CB4 | Kelley Jones | CB | Mississippi State | Declared (Dec 18, 2026) | 30.8 | 22.2 | Round 1 |
-| 28 | TE2 | Jamari Johnson | TE | Oregon | No declaration logged | 31.5 | 29.6 | Round 1 |
-| 29 | WR4 | Reed Harris | WR | Arizona State | Declared (Dec 18, 2026) | 32.5 | 23.0 | Round 1 |
-| 30 | EDGE4 | Yhonzae Pierre | EDGE | Alabama | Declared (Dec 16, 2026) | 31.6 | 22.3 | Round 1 |
-| 31 | WR5 | Cam Coleman | WR | Texas | No declaration logged | 34.5 | 25.6 | Round 1 |
-| 32 | QB6 | Arch Manning | QB | Texas | No declaration logged | 30.2 | 17.6 | Round 1 |
-| 33 | OT5 | Trevor Goosby | OT | Texas | No declaration logged | 37.2 | 25.5 | Round 1 |
-| 34 | S2 | Jelani McDonald | S | Texas | Senior, draft eligible | 37.7 | 25.0 | Round 1 |
-| 35 | LB2 | Kyngstonn Viliamu-Asa | LB | Notre Dame | No declaration logged | 34.9 | 23.9 | Round 1 |
-| 36 | DT3 | Devan Thompkins | DT | Alabama | Senior, draft eligible | 42.9 | 28.0 | Round 1 |
-| 37 | WR6 | Jackson Harris | WR | LSU | No declaration logged | 30.9 | 21.6 | Round 1 |
-| 38 | DT4 | A.J. Holmes Jr | DT | Texas Tech | Senior, draft eligible | 42.1 | 23.9 | Round 1 |
-| 39 | S3 | Brauntae Johnson | S | Notre Dame | No declaration logged | 41.1 | 28.5 | Round 2 |
-| 40 | DT5 | David Stone | DT | Oklahoma | Declared (Dec 17, 2026) | 42.5 | 23.0 | Round 1 |
-| 41 | S4 | Ty Benefield | S | LSU | Senior, draft eligible | 40.1 | 24.8 | Round 1 |
-| 42 | S5 | Kingston Lopa | S | California | No declaration logged | 46.2 | 18.0 | Round 2 |
-| 43 | WR7 | Ryan Coleman-Williams | WR | Alabama | Declared (Dec 7, 2026) | 43.2 | 23.5 | Round 2 |
-| 44 | WR8 | KJ Duff | WR | Rutgers | No declaration logged | 45.0 | 29.0 | Round 1 |
-| 45 | DT6 | A'Mauri Washington | DT | Oregon | Senior, draft eligible | 43.9 | 30.0 | Round 2 |
-| 46 | OT6 | Cayden Green | OT | Missouri | Declared (Dec 15, 2026) | 37.8 | 31.0 | Round 2 |
-| 47 | IOL3 | Anthonie Knapp | IOL | Notre Dame | No declaration logged | 44.1 | 24.7 | Round 1 |
-| 48 | TE3 | Luke Reynolds | TE | Virginia Tech | No declaration logged | 48.8 | 32.0 | Round 2 |
-| 49 | OT7 | Elijah Paige | OT | USC | Declared (Dec 14, 2026) | 49.6 | 28.0 | Round 1 |
-| 50 | EDGE5 | Will Heldt | EDGE | Clemson | Declared (Dec 14, 2026) | 46.8 | 29.3 | Round 1 |
-| 51 | RB2 | Kewan Lacy | RB | Ole Miss | No declaration logged | 49.6 | N/A | Round 2 |
-| 52 | EDGE6 | Clev Lubin | EDGE | Louisville | Senior, draft eligible | 53.0 | N/A | Round 2 |
-| 53 | WR9 | Deuce Alexander | WR | Ole Miss | No declaration logged | 53.7 | N/A | Round 2 |
-| 54 | DT7 | Justin Scott | DT | Miami (FL) | No declaration logged | 55.0 | N/A | Round 2 |
-| 55 | EDGE7 | Princewill Umanmielen | EDGE | LSU | Senior, draft eligible | 50.4 | N/A | Round 2 |
-| 56 | DT8 | Ahmad Moten Sr. | DT | Miami (FL) | Senior, draft eligible | 49.4 | N/A | Round 2 |
-| 57 | EDGE8 | Jordan Ross | EDGE | LSU | No declaration logged | 52.7 | 27.2 | Round 1 |
-| 58 | OT8 | Carter Smith | OT | Indiana | Senior, draft eligible | 54.6 | N/A | Round 2 |
-| 59 | OT9 | Melvin Siani | OT | Texas | No declaration logged | 58.3 | N/A | Round 2 |
-| 60 | EDGE9 | Matayo Uiagalelei | EDGE | Oregon | Senior, draft eligible | 49.7 | 24.5 | Round 2 |
-| 61 | S6 | Jaylen McClain | S | Ohio State | Declared (Dec 15, 2026) | 68.3 | 27.0 | Round 2 |
-| 62 | CB5 | Vicari Swain | CB | South Carolina | Declared (Dec 15, 2026) | 64.9 | N/A | Round 2 |
-| 63 | CB6 | Zabien Brown | CB | Alabama | Declared (Dec 9, 2026) | 63.6 | 14.0 | Round 2 |
-| 64 | EDGE10 | Kenyatta Jackson | EDGE | Ohio State | Senior, draft eligible | 66.4 | N/A | Round 2 |
-| 65 | QB7 | Jayden Maiava | QB | USC | Senior, draft eligible | 68.0 | N/A | Round 3 |
-| 66 | LB3 | Samuel Omosigho | LB | UCLA | Senior, draft eligible | 49.0 | 27.0 | Round 3 |
-| 67 | DT9 | Bear Alexander | DT | Oregon | Senior, draft eligible | 74.6 | N/A | Round 3 |
-| 68 | WR10 | Ryan Wingo | WR | Texas | No declaration logged | 63.1 | N/A | Round 3 |
-| 69 | EDGE11 | Sebastian Cheeks | EDGE | Wisconsin | Senior, draft eligible | 53.7 | N/A | Round 3 |
-| 70 | LB4 | Sammy Brown | LB | Clemson | No declaration logged | 69.4 | N/A | Round 3 |
-| 71 | IOL4 | Austin Siereveld | IOL | Ohio State | No declaration logged | 60.6 | N/A | Round 3 |
-| 72 | CB7 | Jalen Mayo | CB | Houston | Senior, draft eligible | 77.0 | N/A | Round 3 |
-| 73 | WR11 | Junior Sherrill | WR | Vanderbilt | Declared (Dec 1, 2026) | 68.2 | N/A | Round 3 |
-| 74 | WR12 | Amare Thomas | WR | Houston | Senior, draft eligible | 78.6 | N/A | Round 3 |
-| 75 | CB8 | Ify Obidegwu | CB | Oregon | No declaration logged | 36.6 | N/A | Round 3 |
-| 76 | WR13 | Wyatt Young | WR | Oklahoma State | No declaration logged | 57.3 | N/A | Round 3 |
-| 77 | CB9 | Audavion Collins | CB | Penn State | Declared (Dec 16, 2026) | 54.4 | N/A | Round 3 |
-| 78 | IOL5 | Evan Tengesdahl | IOL | Cincinnati | Declared (around Dec 18, 2026) | 87.9 | N/A | Round 3 |
-| 79 | EDGE12 | Quincy Rhodes Jr. | EDGE | Arkansas | Status conflict: declared Dec 10, 2026, then posted Dec 15, 2026 that he will be in college another year | 64.9 | N/A | Round 3 |
-| 80 | WR14 | Bryant Wesco | WR | Clemson | No declaration logged | 86.8 | N/A | Round 3 |
-| 81 | RB3 | Nate Frazier | RB | Georgia | No declaration logged | 91.3 | N/A | Round 3 |
-| 82 | RB4 | Isaac Brown | RB | Louisville | No declaration logged | 88.6 | N/A | Round 3 |
-| 83 | OT10 | Samson Okunlola | OT | Miami (FL) | No declaration logged | 86.0 | N/A | Round 3 |
-| 84 | LB5 | Rasheem Biles | LB | Texas | Senior, draft eligible | 78.8 | N/A | Round 3 |
-| 85 | CB10 | DJ McKinney | CB | Notre Dame | Senior, draft eligible | 83.9 | N/A | Round 3 |
-| 86 | EDGE13 | Emmanuel Oyebadejo | EDGE | Florida | Senior, draft eligible | 81.0 | 28.0 | Round 3 |
-| 87 | CB11 | Jett Jefferson | CB | Mississippi State | No declaration logged | 103.3 | N/A | Round 3 |
-| 88 | EDGE14 | John Henry Daley | EDGE | Michigan | No declaration logged | 87.2 | N/A | Round 3 |
-| 89 | CB12 | Jyaire Hill | CB | Michigan | No declaration logged | 84.8 | N/A | Round 3 |
-| 90 | DT10 | Jordan Hall | DT | Georgia | Senior, draft eligible | 126.4 | 15.0 | Round 3 |
-| 91 | DT11 | Tavion Gadson | DT | Kentucky | No declaration logged | 79.7 | N/A | Round 3 |
-| 92 | RB5 | Wayshawn Parker | RB | Utah | No declaration logged | 72.5 | N/A | Round 3 |
-| 93 | LB6 | Tony Rojas | LB | Penn State | Declared (Dec 14, 2026) | 75.2 | N/A | Round 3 |
-| 94 | EDGE15 | Damon Wilson Jr. | EDGE | Miami (FL) | Senior, draft eligible | 80.8 | N/A | Round 3 |
-| 95 | OT11 | Earnest Greene | OT | Georgia | Senior, draft eligible | 87.2 | N/A | Round 3 |
-| 96 | OT12 | Niki Prongos | OT | Stanford | Senior, draft eligible | 87.1 | N/A | Round 3 |
-| 97 | S7 | Bray Hubbard | S | Alabama | Senior, draft eligible | 90.6 | N/A | Round 3 |
-| 98 | IOL6 | Iapani Laloulu | IOL | Oregon | Senior, draft eligible | 95.4 | N/A | Round 3 |
-| 99 | OT13 | Jacarrius Peak | OT | South Carolina | Declared (Dec 15, 2026) | 93.8 | N/A | Round 3 |
-| 100 | CB13 | Kayin Lee | CB | Tennessee | Senior, draft eligible | 98.2 | N/A | Round 3 |
-| 101 | IOL7 | Anthony Boswell | IOL | Houston | No declaration logged | 72.1 | N/A | Rounds 4-5 |
-| 102 | S8 | Zach Lutmer | S | Iowa | No declaration logged | 96.9 | N/A | Rounds 4-5 |
-| 103 | CB14 | Jamari Sharpe | CB | Indiana | Senior, draft eligible | 85.4 | N/A | Rounds 4-5 |
-| 104 | CB15 | Andrew Marshall | CB | Nebraska | No declaration logged | 98.3 | N/A | Rounds 4-5 |
-| 105 | RB6 | Ahmad Hardy | RB | Missouri | No declaration logged | 76.2 | N/A | Rounds 4-5 |
-| 106 | EDGE16 | Teitum Tuioti | EDGE | Oregon | Senior, draft eligible | 100.7 | N/A | Rounds 4-5 |
-| 107 | WR15 | Mario Craver | WR | Texas A&M | No declaration logged | 99.4 | N/A | Rounds 4-5 |
-| 108 | DT12 | Jide Abasiri | DT | USC | Declared (Dec 10, 2026) | 78.4 | N/A | Rounds 4-5 |
-| 109 | OT14 | Howard Sampson | OT | Texas Tech | Senior, draft eligible | 98.0 | N/A | Rounds 4-5 |
-| 110 | WR16 | Cooper Barkate | WR | Miami (FL) | Senior, draft eligible | 114.9 | N/A | Rounds 4-5 |
-| 111 | IOL8 | Luke Montgomery | IOL | Ohio State | Senior, draft eligible | 98.8 | 31.0 | Rounds 4-5 |
-| 112 | TE4 | Terrance Carter | TE | Texas Tech | Senior, draft eligible | 109.0 | N/A | Rounds 4-5 |
-| 113 | CB16 | OJ Frederique Jr. | CB | Miami (FL) | No declaration logged | 102.2 | N/A | Rounds 4-5 |
-| 114 | LB7 | Fred Johnson | LB | South Carolina | Declared (Dec 15, 2026) | 86.8 | N/A | Rounds 4-5 |
-| 115 | WR17 | Jordan Faison | WR | Notre Dame | Senior, draft eligible | 103.4 | N/A | Rounds 4-5 |
-| 116 | RB7 | LJ Martin | RB | BYU | Senior, draft eligible | 103.7 | N/A | Rounds 4-5 |
-| 117 | CB17 | Brice Pollock | CB | Texas Tech | Senior, draft eligible | 92.7 | N/A | Rounds 4-5 |
-| 118 | TE5 | Willie Rodriguez | TE | Kentucky | No declaration logged | 126.8 | N/A | Rounds 4-5 |
-| 119 | EDGE17 | Sahir West | EDGE | UCLA | No declaration logged | 75.2 | N/A | Rounds 4-5 |
-| 120 | TE6 | Jelani Thurman | TE | North Carolina | No declaration logged | 126.6 | N/A | Rounds 4-5 |
-| 121 | OT15 | Drew Azzopardi | OT | Washington | Senior, draft eligible | 125.8 | N/A | Rounds 4-5 |
-| 122 | WR18 | Omarion Miller | WR | Arizona State | Senior, draft eligible | 85.8 | N/A | Rounds 4-5 |
-| 123 | S9 | Koi Perich | S | Oregon | No declaration logged | 110.8 | N/A | Rounds 4-5 |
-| 124 | EDGE18 | Koron Hayward | EDGE | TCU | Senior, draft eligible | 122.5 | N/A | Rounds 4-5 |
-| 125 | EDGE19 | Tobi Osunsanmi | EDGE | Indiana | Senior, draft eligible | 117.8 | N/A | Rounds 4-5 |
-| 126 | WR19 | Carlos Hernandez | WR | Wake Forest | Senior, draft eligible | 124.8 | N/A | Rounds 4-5 |
-| 127 | S10 | Peyton Bowen | S | Oklahoma | Senior, draft eligible | 115.0 | N/A | Rounds 4-5 |
-| 128 | LB8 | Ben Roberts | LB | Texas Tech | Declared (Dec 3, 2026) | 124.0 | N/A | Rounds 4-5 |
-| 129 | CB18 | Chris Peal | CB | Syracuse | No declaration logged | 131.6 | N/A | Rounds 4-5 |
-| 130 | RB8 | Dylan Riley | RB | Boise State | No declaration logged | 135.0 | N/A | Rounds 4-5 |
-| 131 | OT16 | Guerby Lambert | OT | Notre Dame | No declaration logged | 95.0 | N/A | Rounds 4-5 |
-| 132 | TE7 | Lawson Luckie | TE | Georgia | Senior, draft eligible | 149.5 | N/A | Rounds 4-5 |
-| 133 | QB8 | Brendan Sorsby | QB | Texas Tech | Senior, draft eligible | 108.6 | N/A | Rounds 4-5 |
-| 134 | DT13 | Mateen Ibirogba | DT | Texas Tech | Senior, draft eligible | 123.2 | N/A | Rounds 4-5 |
-| 135 | RB9 | Mark Fletcher | RB | Miami (FL) | Senior, draft eligible | 128.2 | N/A | Rounds 4-5 |
-| 136 | WR20 | Braden Pegan | WR | Utah | Senior, draft eligible | 161.8 | N/A | Rounds 4-5 |
-| 137 | DT14 | Bryce Hawthorne | DT | Iowa | Senior, draft eligible | 141.2 | N/A | Rounds 4-5 |
-| 138 | S11 | Keon Sabb | S | Alabama | Senior, draft eligible | 135.2 | N/A | Rounds 4-5 |
-| 139 | IOL9 | Coleton Price | IOL | Kentucky | Senior, draft eligible | 160.2 | N/A | Rounds 4-5 |
-| 140 | LB9 | Whit Weeks | LB | LSU | Declared (Dec 6, 2026) | 137.5 | N/A | Rounds 4-5 |
-| 141 | CB19 | John Nestor | CB | Minnesota | Declared (Dec 10, 2026) | 92.7 | N/A | Rounds 4-5 |
-| 142 | QB9 | Sam Leavitt | QB | LSU | No declaration logged | 144.8 | N/A | Rounds 4-5 |
-| 143 | S12 | Luke Talich | S | Notre Dame | Senior, draft eligible | 129.0 | N/A | Rounds 4-5 |
-| 144 | TE8 | Rocky Beers | TE | Oklahoma | Senior, draft eligible | 149.7 | N/A | Rounds 4-5 |
-| 145 | WR21 | Justin Bowick | WR | Oklahoma State | Senior, draft eligible | 168.6 | N/A | Rounds 4-5 |
-| 146 | S13 | CJ Heard | S | Vanderbilt | No declaration logged | 144.5 | N/A | Rounds 4-5 |
-| 147 | TE9 | DJ Vonnahme | TE | Iowa | No declaration logged | 94.0 | N/A | Rounds 4-5 |
-| 148 | S14 | Jackson Bennee | S | Utah | No declaration logged | 92.3 | N/A | Rounds 4-5 |
-| 149 | RB10 | DeSean Bishop | RB | Tennessee | No declaration logged | 137.6 | N/A | Rounds 4-5 |
-| 150 | QB10 | Conner Weigman | QB | Houston | Senior, draft eligible | 146.5 | N/A | Rounds 4-5 |
-| 151 | LB10 | Raylen Wilson | LB | Georgia | Senior, draft eligible | 119.5 | N/A | Rounds 4-5 |
-| 152 | OT17 | PJ Williams | OT | SMU | Senior, draft eligible | 122.0 | N/A | Rounds 4-5 |
-| 153 | DT15 | Jayden Jackson | DT | Oklahoma | No declaration logged | 125.7 | N/A | Rounds 4-5 |
-| 154 | WR22 | Chris Marshall | WR | Arkansas | Senior, draft eligible | 160.5 | N/A | Rounds 4-5 |
-| 155 | WR23 | Duce Robinson | WR | Florida State | Senior, draft eligible | 151.2 | N/A | Rounds 4-5 |
-| 156 | WR24 | TJ Moore | WR | Clemson | No declaration logged | 138.7 | N/A | Rounds 4-5 |
-| 157 | TE10 | Andrew Rappleyea | TE | Penn State | Declared (Dec 7, 2026) | 131.0 | N/A | Rounds 4-5 |
-| 158 | WR25 | Mike Matthews | WR | Tennessee | No declaration logged | 93.2 | N/A | Rounds 4-5 |
-| 159 | RB11 | Wayne Knight | RB | UCLA | Senior, draft eligible | 157.0 | N/A | Rounds 4-5 |
-| 160 | EDGE20 | Marquise Lightfoot | EDGE | Miami (FL) | No declaration logged | 120.0 | N/A | Rounds 4-5 |
-| 161 | RB12 | Justice Haynes | RB | Georgia Tech | Senior, draft eligible | 130.2 | N/A | Rounds 4-5 |
-| 162 | DT16 | Horace Lockett | DT | UCF | Senior, draft eligible | 153.6 | N/A | Rounds 4-5 |
-| 163 | CB20 | Zeke Berry | CB | Michigan | Senior, draft eligible | 157.0 | N/A | Rounds 4-5 |
-| 164 | TE11 | Peter Clarke | TE | Temple | Senior, draft eligible | 151.8 | N/A | Rounds 4-5 |
-| 165 | RB13 | Hollywood Smothers | RB | Texas | No declaration logged | 130.0 | N/A | Rounds 4-5 |
-| 166 | S15 | Amare Ferrell | S | Indiana | Senior, draft eligible | 136.5 | N/A | Rounds 4-5 |
-| 167 | EDGE21 | Anthony Smith | EDGE | Minnesota | Senior, draft eligible | 157.2 | N/A | Rounds 4-5 |
-| 168 | S16 | Robert Fitzgerald | S | Northwestern | Senior, draft eligible | 140.7 | N/A | Rounds 4-5 |
-| 169 | DT17 | Tawfiq Thomas | DT | Georgia Tech | Senior, draft eligible | 157.5 | N/A | Rounds 4-5 |
-| 170 | DT18 | Francis Brewu | DT | Notre Dame | No declaration logged | 121.7 | N/A | Rounds 4-5 |
-| 171 | S17 | Earl Little II | S | Ohio State | Senior, draft eligible | 142.3 | N/A | Rounds 6-7 |
-| 172 | DT19 | Maraad Watson | DT | Texas | No declaration logged | 210.3 | N/A | Rounds 6-7 |
-| 173 | IOL10 | Brandon Baker | IOL | Texas | No declaration logged | 150.3 | N/A | Rounds 6-7 |
-| 174 | LB11 | Christian Alliegro | LB | Ohio State | Senior, draft eligible | 156.7 | N/A | Rounds 6-7 |
-| 175 | WR26 | Isaiah Sategna III | WR | Oklahoma | Senior, draft eligible | 135.0 | N/A | Rounds 6-7 |
-| 176 | S18 | Faletau Satuala | S | BYU | No declaration logged | 153.3 | N/A | Rounds 6-7 |
-| 177 | CB21 | Jermaine Mathews Jr. | CB | Ohio State | Declared (Dec 15, 2026) | 142.5 | N/A | Rounds 6-7 |
-| 178 | LB12 | Arion Carter | LB | Tennessee | Senior, draft eligible | 173.7 | N/A | Rounds 6-7 |
-| 179 | IOL11 | Justin Evans | IOL | Nebraska | Senior, draft eligible | 162.0 | N/A | Rounds 6-7 |
-| 180 | IOL12 | Shadre Hurst | IOL | Houston | Senior, draft eligible | 149.5 | N/A | Rounds 6-7 |
-| 181 | RB14 | Raleek Brown | RB | Texas | Senior, draft eligible | 173.5 | N/A | Rounds 6-7 |
-| 182 | RB15 | Antwan Raymond | RB | Rutgers | No declaration logged | 173.5 | N/A | Rounds 6-7 |
-| 183 | OT18 | Ben Murawski | OT | Michigan State | Declared (Dec 16, 2026) | 186.7 | N/A | Rounds 6-7 |
-| 184 | LB13 | TJ Dottery | LB | LSU | Senior, draft eligible | 131.7 | N/A | Rounds 6-7 |
-| 185 | OT19 | Blake Frazier | OT | Michigan | No declaration logged | 161.7 | N/A | Rounds 6-7 |
-| 186 | EDGE22 | Dom Nichols | EDGE | Michigan | No declaration logged | 141.5 | N/A | Rounds 6-7 |
-| 187 | EDGE23 | Wendell Gregory | EDGE | Kansas State | Entering transfer portal (Dec 15, 2026); not a 2027 declaration | 125.7 | N/A | Rounds 6-7 |
-| 188 | IOL13 | Braelin Moore | IOL | LSU | Senior, draft eligible | 166.3 | N/A | Rounds 6-7 |
-| 189 | EDGE24 | Anto Saka | EDGE | Texas A&M | Senior, draft eligible | 175.2 | N/A | Rounds 6-7 |
-| 190 | EDGE25 | Tyler Thompson | EDGE | Louisville | No declaration logged | 190.3 | N/A | Rounds 6-7 |
-| 191 | OT20 | Xavier Chaplin | OT | Florida State | Senior, draft eligible | 168.3 | N/A | Rounds 6-7 |
-| 192 | WR27 | Collin Dixon | WR | Illinois | Declared (Dec 10, 2026) | 197.7 | N/A | Rounds 6-7 |
-| 193 | DT20 | Taylor Wein | DT | Oklahoma | No declaration logged | 164.5 | N/A | Rounds 6-7 |
-| 194 | QB11 | Gunner Stockton | QB | Georgia | Senior, draft eligible | 159.5 | N/A | Rounds 6-7 |
-| 195 | S19 | Alex McLaughlin | S | Washington | Returning to school (announced Dec 15, 2026) | 142.5 | N/A | Rounds 6-7 |
-| 196 | WR28 | Nyck Harbor | WR | South Carolina | Senior, draft eligible | 173.7 | N/A | Rounds 6-7 |
-| 197 | DT21 | Will Whitson | DT | Mississippi State | Senior, draft eligible | 207.7 | N/A | Rounds 6-7 |
-| 198 | DT22 | Tomiwa Durojaiye | DT | South Carolina | Senior, draft eligible | 182.5 | N/A | Rounds 6-7 |
-| 199 | CB22 | Eli Bowen | CB | Oklahoma | No declaration logged | 174.7 | N/A | Rounds 6-7 |
-| 200 | IOL14 | McKale Boley | IOL | Virginia | Senior, draft eligible | 166.0 | N/A | Rounds 6-7 |
-| 201 | S20 | Adon Shuler | S | Notre Dame | No declaration logged | 171.0 | N/A | Rounds 6-7 |
-| 202 | DT23 | Cody Sigler | DT | Auburn | Senior, draft eligible | 207.3 | N/A | Rounds 6-7 |
-| 203 | OT21 | Ryan Baer | OT | Pitt | Senior, draft eligible | 158.0 | N/A | Rounds 6-7 |
-| 204 | S21 | Rabbit Evans | S | Utah | Senior, draft eligible | 154.3 | N/A | Rounds 6-7 |
-| 205 | OT22 | Rahtrel Perry | OT | Maryland | Senior, draft eligible | 202.0 | N/A | Rounds 6-7 |
-| 206 | CB23 | Elliot Washington II | CB | Clemson | Senior, draft eligible | 174.0 | N/A | Rounds 6-7 |
-| 207 | EDGE26 | J'Mond Tapp | EDGE | Memphis | Senior, draft eligible | 193.5 | N/A | Rounds 6-7 |
-| 208 | OT23 | Desmeal Leigh | OT | Youngstown State | Senior, draft eligible | 194.5 | N/A | Rounds 6-7 |
-| 209 | OT24 | Joe Cotton | OT | Cincinnati | Senior, draft eligible | 225.3 | N/A | Rounds 6-7 |
-| 210 | DT24 | Mi'Quise Humphrey-Grace | DT | Kentucky | Senior, draft eligible | 121.7 | N/A | Rounds 6-7 |
-| 211 | LB14 | Owen Chambliss | LB | Nebraska | No declaration logged | 191.0 | N/A | Rounds 6-7 |
-| 212 | CB24 | Tayon Holloway | CB | Louisville | Senior, draft eligible | 214.5 | N/A | Rounds 6-7 |
-| 213 | IOL15 | Makilan Thomas | IOL | Virginia | Senior, draft eligible | 237.0 | N/A | Rounds 6-7 |
-| 214 | DT25 | Tyrique Tucker | DT | Indiana | Senior, draft eligible | 202.3 | N/A | Rounds 6-7 |
-| 215 | EDGE27 | Langston Hardy | EDGE | Wake Forest | Senior, draft eligible | 190.0 | N/A | Rounds 6-7 |
-| 216 | S22 | Ashlynd Barker | S | Florida State | Declared (Dec 18, 2026) | 218.5 | N/A | Rounds 6-7 |
-| 217 | LB15 | Kip Lewis | LB | Oklahoma | Senior, draft eligible | 206.7 | N/A | Rounds 6-7 |
-| 218 | OT25 | Jesse Perry | OT | Tennessee | No declaration logged | 82.5 | N/A | Rounds 6-7 |
-| 219 | WR29 | Umari Hatcher | WR | Syracuse | Senior, draft eligible | 217.0 | N/A | Rounds 6-7 |
-| 220 | OT26 | Evan Link | OT | Michigan | No declaration logged | 165.0 | N/A | Rounds 6-7 |
-| 221 | EDGE28 | Marlin Dean | EDGE | UAB | Planning to enter the 2027 NFL Draft (reported Dec 18, 2026) | 252.0 | N/A | Rounds 6-7 |
-| 222 | TE12 | Patrick Overmyer | TE | Houston | No declaration logged | 223.3 | N/A | Rounds 6-7 |
-| 223 | RB16 | Jamal Roberts | RB | Missouri | No declaration logged | 202.0 | N/A | Rounds 6-7 |
-| 224 | DT26 | David Oke | DT | Arkansas | Senior, draft eligible | 229.5 | N/A | Rounds 6-7 |
-| 225 | RB17 | Keyjuan Brown | RB | Louisville | No declaration logged | 206.5 | N/A | Rounds 6-7 |
-| 226 | DT27 | Keanu Tanuvasa | DT | BYU | Senior, draft eligible | 231.5 | N/A | Rounds 6-7 |
-| 227 | IOL16 | Drew Bobo | IOL | Georgia | Senior, draft eligible | 187.0 | N/A | Rounds 6-7 |
-| 228 | WR30 | Tre Richardson | WR | Louisville | Declared (Nov 30, 2026) | 235.5 | N/A | Rounds 6-7 |
-| 229 | IOL17 | Sheridan Wilson | IOL | Texas Tech | Senior, draft eligible | 213.0 | N/A | Rounds 6-7 |
-| 230 | IOL18 | Anthony Donkoh | IOL | Penn State | Declared (Dec 16, 2026) | 216.5 | N/A | Rounds 6-7 |
-| 231 | DT28 | Mario Landino | DT | Indiana | No declaration logged | 221.5 | N/A | Rounds 6-7 |
-| 232 | DT29 | Kemari Copeland | DT | Virginia Tech | Senior, draft eligible | 226.7 | N/A | Rounds 6-7 |
-| 233 | WR31 | Kenny Johnson | WR | Texas Tech | Senior, draft eligible | 143.0 | N/A | Rounds 6-7 |
-| 234 | TE13 | Hunter Tipton | TE | Memphis | Senior, draft eligible | 236.0 | N/A | Rounds 6-7 |
-| 235 | RB18 | J'Koby Williams | RB | Texas Tech | No declaration logged | 218.0 | N/A | Rounds 6-7 |
-| 236 | EDGE29 | Adam Trick | EDGE | Texas Tech | Senior, draft eligible | 225.0 | N/A | Rounds 6-7 |
-| 237 | EDGE30 | Toby Anene | EDGE | Colorado | Senior, draft eligible | 258.0 | N/A | Rounds 6-7 |
-| 238 | RB19 | Cam Cook | RB | West Virginia | Declared (Dec 6, 2026) | 241.0 | N/A | Rounds 6-7 |
-| 239 | WR32 | Trell Harris | WR | Oklahoma | Senior, draft eligible | 252.5 | N/A | Rounds 6-7 |
-| 240 | LB16 | Cade Uluave | LB | BYU | Senior, draft eligible | 133.0 | N/A | Rounds 6-7 |
-| 241 | TE14 | Alex Honig | TE | Northwestern | Senior, draft eligible | 271.5 | N/A | Rounds 6-7 |
-| 242 | EDGE31 | Melkart Abou-Jaoude | EDGE | North Carolina | Senior, draft eligible | 266.0 | N/A | Rounds 6-7 |
-| 243 | EDGE32 | Jalen Thompson | EDGE | Arizona State | Senior, draft eligible | 248.0 | N/A | Rounds 6-7 |
-| 244 | S23 | Marcus Neal Jr. | S | Penn State | No declaration logged | 240.0 | N/A | Rounds 6-7 |
-| 245 | CB25 | Jay'Vion Cole | CB | Arizona | Senior, draft eligible | 177.5 | N/A | Rounds 6-7 |
-| 246 | CB26 | Xavier Scott | CB | Illinois | Senior, draft eligible | 269.5 | N/A | Rounds 6-7 |
-| 247 | TE15 | Hayden Hansen | TE | Oklahoma | Senior, draft eligible | 255.0 | N/A | Rounds 6-7 |
-| 248 | LB17 | Austin Romaine | LB | Texas Tech | Senior, draft eligible | 237.5 | N/A | Rounds 6-7 |
-| 249 | CB27 | Jayden Bellamy | CB | UCF | Senior, draft eligible | 290.5 | N/A | Rounds 6-7 |
-| 250 | CB28 | Jontez Williams | CB | USC | Senior, draft eligible | 261.5 | N/A | Rounds 6-7 |
-| 251 | OT27 | Elijah Pritchett | OT | Nebraska | Senior, draft eligible | 302.5 | N/A | Rounds 6-7 |
-| 252 | DT30 | DJ Hicks | DT | Texas A&M | Senior, draft eligible | 245.5 | N/A | Rounds 6-7 |
-| 253 | DT31 | Dominick McKinley | DT | LSU | No declaration logged | 266.7 | N/A | Rounds 6-7 |
-| 254 | DT32 | Jaray Bledsoe | DT | Mississippi State | Senior, draft eligible | 210.0 | N/A | Rounds 6-7 |
-| 255 | S24 | Terry Moore | S | Ohio State | Senior, draft eligible | 274.5 | N/A | Rounds 6-7 |
-| 256 | S25 | Khalil Barnes | S | Georgia | Senior, draft eligible | 297.0 | N/A | Rounds 6-7 |
-| 257 | S26 | Miguel Mitchell | S | Arkansas | Senior, draft eligible | 262.0 | N/A | Rounds 6-7 |
-| 258 | LB18 | Nathaniel Staehling | LB | Michigan | Senior, draft eligible | 271.5 | N/A | Rounds 6-7 |
-| 259 | RB20 | Jalen Buckley | RB | Western Michigan | Senior, draft eligible | 272.0 | N/A | Rounds 6-7 |
-| 260 | LB19 | Amare Campbell | LB | Tennessee | Senior, draft eligible | 260.0 | N/A | Rounds 6-7 |
-| 261 | RB21 | Dwight Phillips Jr. | RB | Georgia | No declaration logged | 239.5 | N/A | Late Day 3 / Priority FA |
-| 262 | CB29 | Jabari Mack | CB | Louisville | Senior, draft eligible | 139.0 | N/A | Late Day 3 / Priority FA |
-| 263 | S27 | Tamarcus Cooley | S | LSU | No declaration logged | 211.5 | N/A | Late Day 3 / Priority FA |
-| 264 | IOL19 | Conner Moore | IOL | Michigan State | Senior, draft eligible | 271.0 | N/A | Late Day 3 / Priority FA |
-| 265 | TE16 | Jeremiah Hasley | TE | Duke | Senior, draft eligible | 159.0 | N/A | Late Day 3 / Priority FA |
-| 266 | DT33 | Hero Kanu | DT | Texas | Senior, draft eligible | 162.0 | N/A | Late Day 3 / Priority FA |
-| 267 | IOL20 | Carson Hinzman | IOL | Ohio State | Senior, draft eligible | 254.0 | N/A | Late Day 3 / Priority FA |
-| 268 | DT34 | Ansel Din-Mbuh | DT | TCU | Returning to school (re-signed with TCU, Dec 19, 2026) | 291.0 | N/A | Late Day 3 / Priority FA |
-| 269 | EDGE33 | Darren Agu | EDGE | New Mexico | Senior, draft eligible | 295.3 | N/A | Late Day 3 / Priority FA |
-| 270 | RB22 | Eli Gillman | RB | Montana | Senior, draft eligible | 331.5 | N/A | Late Day 3 / Priority FA |
-| 271 | CB30 | Prophet Brown | CB | USC | Senior, draft eligible | 277.5 | N/A | Late Day 3 / Priority FA |
-| 272 | LB20 | Drayk Bowen | LB | Notre Dame | Senior, draft eligible | 297.0 | N/A | Late Day 3 / Priority FA |
-| 273 | QB12 | Jaden Craig | QB | TCU | Senior, draft eligible | 325.0 | N/A | Late Day 3 / Priority FA |
-| 274 | CB31 | Bo Mascoe | CB | Texas | No declaration logged | 177.0 | N/A | Late Day 3 / Priority FA |
-| 275 | WR33 | Cayden Lee | WR | Missouri | Senior, draft eligible | 147.5 | N/A | Late Day 3 / Priority FA |
-| 276 | CB32 | Elijah Green | CB | Tulsa | No declaration logged | 291.5 | N/A | Late Day 3 / Priority FA |
-| 277 | LB21 | Jayden Montgomery | LB | Iowa | Senior, draft eligible | 180.0 | N/A | Late Day 3 / Priority FA |
-| 278 | WR34 | Ian Strong | WR | California | Senior, draft eligible | 282.5 | N/A | Late Day 3 / Priority FA |
-| 279 | S28 | Bryce Thornton | S | Florida | Senior, draft eligible | 295.0 | N/A | Late Day 3 / Priority FA |
-| 280 | WR35 | Anthony Evans III | WR | Mississippi State | Senior, draft eligible | 185.0 | N/A | Late Day 3 / Priority FA |
-| 281 | IOL21 | Matthew McCoy | IOL | Miami (FL) | Senior, draft eligible | 284.0 | N/A | Late Day 3 / Priority FA |
-| 282 | WR36 | Chas Nimrod | WR | Auburn | Senior, draft eligible | 295.5 | N/A | Late Day 3 / Priority FA |
-| 283 | WR37 | Evan Stewart | WR | Oregon | Senior, draft eligible | 292.0 | N/A | Late Day 3 / Priority FA |
-| 284 | CB33 | Deshaun Lee | CB | Iowa | Senior, draft eligible | 190.0 | N/A | Late Day 3 / Priority FA |
-| 285 | CB34 | Christian Gray | CB | Notre Dame | Senior, draft eligible | 243.0 | N/A | Late Day 3 / Priority FA |
-| 286 | TE17 | Eli Finley | TE | Louisiana Tech | Declared (Dec 10, 2026) | 193.0 | N/A | Late Day 3 / Priority FA |
-| 287 | DT35 | C.J. Fite | DT | Arizona State | Returning to school (announced Dec 17, 2026) | 171.0 | N/A | Late Day 3 / Priority FA |
-| 288 | IOL22 | Roger Carreon | IOL | Boise State | Senior, draft eligible | 265.2 | N/A | Late Day 3 / Priority FA |
-| 289 | IOL23 | Tegra Tshabola | IOL | Kentucky | Senior, draft eligible | 285.0 | N/A | Late Day 3 / Priority FA |
-| 290 | LB22 | Devon Jackson | LB | Oregon | Senior, draft eligible | 198.0 | N/A | Late Day 3 / Priority FA |
-| 291 | CB35 | Ethan O'Connor | CB | Miami (FL) | No declaration logged | 201.0 | N/A | Late Day 3 / Priority FA |
-| 292 | EDGE34 | Tyree Weathersby | EDGE | Tennessee | No declaration logged | 202.0 | N/A | Late Day 3 / Priority FA |
-| 293 | S29 | Corey Myrick | S | Clemson | No declaration logged | 139.5 | N/A | Late Day 3 / Priority FA |
-| 294 | TE18 | Brett Norfleet | TE | Missouri | Senior, draft eligible | 293.5 | N/A | Late Day 3 / Priority FA |
-| 295 | CB36 | Javan Robinson | CB | Wisconsin | Senior, draft eligible | 250.5 | N/A | Late Day 3 / Priority FA |
-| 296 | TE19 | Chris Corbo | TE | Georgia Tech | Senior, draft eligible | 317.0 | N/A | Late Day 3 / Priority FA |
-| 297 | S30 | Matthew Bailey | S | Illinois | Senior, draft eligible | 207.0 | N/A | Late Day 3 / Priority FA |
-| 298 | IOL24 | Dominick Giudice | IOL | Missouri | Senior, draft eligible | 212.0 | N/A | Late Day 3 / Priority FA |
-| 299 | S31 | Dashawn Spears | S | LSU | No declaration logged | 214.0 | N/A | Late Day 3 / Priority FA |
-| 300 | DT36 | Stephen Daley | DT | Indiana | Senior, draft eligible | 218.0 | N/A | Late Day 3 / Priority FA |
+| Rank | Pos Rank | Player | Pos | School | Status | Big board avg | R1 mock avg | Range | Expected slot |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | WR1 | Jeremiah Smith | WR | Ohio State | Not declared as of Dec 19 | 1.1 (23/23) | 1.8 (19/19) | Top 5 | 1.8 |
+| 2 | CB1 | Leonard Moore | CB | Notre Dame | No declaration logged | 3.3 (23/23) | 5.2 (19/19) | Top 5 | 5.2 |
+| 3 | EDGE1 | Colin Simmons | EDGE | Texas | No declaration logged | 3.5 (23/23) | 2.9 (19/19) | Top 5 | 3.0 |
+| 4 | WR2 | Charlie Becker | WR | Indiana | No declaration logged | 6.5 (22/23) | 10.9 (19/19) | Round 1 | 10.9 |
+| 5 | EDGE2 | Dylan Stewart | EDGE | South Carolina | Declared (Dec 10, 2026) | 5.5 (23/23) | 7.5 (19/19) | Top 10 | 7.5 |
+| 6 | QB1 | Drew Mestemaker | QB | Oklahoma State | Declared (Dec 12, 2026) | 8.6 (22/23) | 1.9 (19/19) | Top 5 | 1.9 |
+| 7 | LB1 | Chris Cole | LB | Georgia | No declaration logged | 9.4 (21/23) | 13.1 (19/19) | Round 1 | 13.1 |
+| 8 | OT1 | Jordan Seaton | OT | LSU | No declaration logged | 12.7 (23/23) | 7.6 (19/19) | Top 10 | 7.6 |
+| 9 | CB2 | Ashton Hampton | CB | Clemson | Declared (Dec 15, 2026) | 16.0 (22/23) | 11.8 (19/19) | Round 1 | 11.8 |
+| 10 | CB3 | Ellis Robinson IV | CB | Georgia | No declaration logged | 14.4 (23/23) | 14.5 (19/19) | Round 1 | 14.5 |
+| 11 | DT1 | Xavier Gilliam | DT | Tennessee | No declaration logged | 17.6 (21/23) | 11.2 (19/19) | Round 1 | 11.2 |
+| 12 | QB2 | CJ Carr | QB | Notre Dame | No declaration logged | 18.7 (23/23) | 6.2 (19/19) | Top 10 | 6.2 |
+| 13 | DT2 | Will Echoles | DT | Ole Miss | No declaration logged | 17.0 (22/23) | 16.5 (19/19) | Round 1 | 16.5 |
+| 14 | RB1 | Jadan Baugh | RB | Florida | No declaration logged | 22.0 (21/23) | 24.1 (16/19) | Round 1 | 23.7 |
+| 15 | IOL1 | Greg Johnson | IOL | Minnesota | Declared (Dec 12, 2026) | 21.4 (21/23) | 24.1 (19/19) | Round 1 | 24.1 |
+| 16 | WR3 | Nick Marsh | WR | Indiana | No declaration logged | 21.5 (21/23) | 20.0 (18/19) | Round 1 | 20.4 |
+| 17 | OT2 | Zereoue Williams | OT | Utah | Senior, draft eligible | 24.7 (21/23) | 14.8 (17/19) | Round 1 | 16.7 |
+| 18 | QB3 | Austin Simmons | QB | Missouri | Declared (Dec 7, 2026) | 22.9 (20/23) | 9.0 (19/19) | Top 10 | 9.0 |
+| 19 | QB4 | Darian Mensah | QB | Miami (FL) | No declaration logged | 24.1 (23/23) | 15.9 (19/19) | Round 1 | 15.9 |
+| 20 | EDGE3 | Boubacar Traore | EDGE | Notre Dame | No declaration logged | 26.5 (21/23) | 18.1 (17/19) | Round 1 | 19.7 |
+| 21 | TE1 | Trey'Dez Green | TE | LSU | Declared (Dec 11, 2026) | 26.1 (22/23) | 26.1 (10/19) | Round 1 | 25.4 |
+| 22 | QB5 | Trinidad Chambliss | QB | Ole Miss | Senior, draft eligible | 30.6 (20/23) | 24.2 (6/19) | Round 1 | 24.6 |
+| 23 | OT3 | Trevor Lauck | OT | Iowa | No declaration logged | 21.8 (22/23) | 19.3 (18/19) | Round 1 | 20.2 |
+| 24 | S1 | KJ Bolden | S | Georgia | No declaration logged | 26.0 (22/23) | 23.0 (16/19) | Round 1 | 24.5 |
+| 25 | IOL2 | Kade Pieper | IOL | Iowa | No declaration logged | 26.7 (20/23) | 24.7 (12/19) | Round 1 | 26.7 |
+| 26 | OT4 | Lance Heard | OT | Kentucky | Senior, draft eligible | 30.7 (19/23) | 29.1 (11/19) | Round 1 | 28.7 |
+| 27 | CB4 | Kelley Jones | CB | Mississippi State | Declared (Dec 18, 2026) | 30.8 (21/23) | 22.2 (17/19) | Round 1 | 23.7 |
+| 28 | TE2 | Jamari Johnson | TE | Oregon | No declaration logged | 31.5 (22/23) | 29.6 (7/19) | Round 1 | 29.4 |
+| 29 | WR4 | Reed Harris | WR | Arizona State | Declared (Dec 18, 2026) | 32.5 (20/23) | 23.0 (13/19) | Round 1 | 27.1 |
+| 30 | EDGE4 | Yhonzae Pierre | EDGE | Alabama | Declared (Dec 16, 2026) | 31.6 (20/23) | 22.3 (6/19) | Round 1 | 29.9 |
+| 31 | WR5 | Cam Coleman | WR | Texas | No declaration logged | 34.5 (20/23) | 25.6 (5/19) | Round 1 | 31.0 |
+| 32 | QB6 | Arch Manning | QB | Texas | No declaration logged | 30.2 (18/23) | 17.6 (8/19) | Round 1 | 29.7 |
+| 33 | OT5 | Trevor Goosby | OT | Texas | No declaration logged | 37.2 (19/23) | 25.5 (6/19) | Round 2 | 32.3 |
+| 34 | S2 | Jelani McDonald | S | Texas | Senior, draft eligible | 37.7 (18/23) | 25.0 (6/19) | Round 2 | 32.9 |
+| 35 | LB2 | Kyngstonn Viliamu-Asa | LB | Notre Dame | No declaration logged | 34.9 (20/23) | 23.9 (15/19) | Round 1 | 27.7 |
+| 36 | DT3 | Devan Thompkins | DT | Alabama | Senior, draft eligible | 42.9 (19/23) | 28.0 (4/19) | Round 2 | 35.1 |
+| 37 | WR6 | Jackson Harris | WR | LSU | No declaration logged | 30.9 (16/23) | 21.6 (15/19) | Round 1 | 26.7 |
+| 38 | DT4 | A.J. Holmes Jr | DT | Texas Tech | Senior, draft eligible | 42.1 (19/23) | 23.9 (11/19) | Round 2 | 32.1 |
+| 39 | S3 | Brauntae Johnson | S | Notre Dame | No declaration logged | 41.1 (18/23) | 28.5 (2/19) thin | Round 2 | 39.0 |
+| 40 | DT5 | David Stone | DT | Oklahoma | Declared (Dec 17, 2026) | 42.5 (20/23) | 23.0 (4/19) | Round 2 | 38.1 |
+| 41 | S4 | Ty Benefield | S | LSU | Senior, draft eligible | 40.1 (18/23) | 24.8 (4/19) | Round 2 | 38.9 |
+| 42 | S5 | Kingston Lopa | S | California | No declaration logged | 46.2 (15/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 42.0 |
+| 43 | WR7 | Ryan Coleman-Williams | WR | Alabama | Declared (Dec 7, 2026) | 43.2 (13/23) | 23.5 (2/19) thin | Round 2 | 43.0 |
+| 44 | WR8 | KJ Duff | WR | Rutgers | No declaration logged | 45.0 (19/23) | 29.0 (3/19) | Round 2 | 42.2 |
+| 45 | DT6 | A'Mauri Washington | DT | Oregon | Senior, draft eligible | 43.9 (17/23) | 30.0 (2/19) thin | Round 2 | 45.0 |
+| 46 | OT6 | Cayden Green | OT | Missouri | Declared (Dec 15, 2026) | 37.8 (16/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 46.0 |
+| 47 | IOL3 | Anthonie Knapp | IOL | Notre Dame | No declaration logged | 44.1 (15/23) | 24.7 (3/19) | Round 2 | 44.6 |
+| 48 | TE3 | Luke Reynolds | TE | Virginia Tech | No declaration logged | 48.8 (17/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 48.0 |
+| 49 | OT7 | Elijah Paige | OT | USC | Declared (Dec 14, 2026) | 49.6 (15/23) | 28.0 (6/19) | Round 2 | 43.4 |
+| 50 | EDGE5 | Will Heldt | EDGE | Clemson | Declared (Dec 14, 2026) | 46.8 (14/23) | 29.3 (3/19) | Round 2 | 47.2 |
+| 51 | RB2 | Kewan Lacy | RB | Ole Miss | No declaration logged | 49.6 (14/23) | no R1 mock avg (0/19 mocks) | Round 2 | 51.0 |
+| 52 | EDGE6 | Clev Lubin | EDGE | Louisville | Senior, draft eligible | 53.0 (16/23) | no R1 mock avg (0/19 mocks) | Round 2 | 52.0 |
+| 53 | WR9 | Deuce Alexander | WR | Ole Miss | No declaration logged | 53.7 (14/23) | no R1 mock avg (0/19 mocks) | Round 2 | 53.0 |
+| 54 | DT7 | Justin Scott | DT | Miami (FL) | No declaration logged | 55.0 (12/23) | no R1 mock avg (0/19 mocks) | Round 2 | 54.0 |
+| 55 | EDGE7 | Princewill Umanmielen | EDGE | LSU | Senior, draft eligible | 50.4 (15/23) | no R1 mock avg (0/19 mocks) | Round 2 | 55.0 |
+| 56 | DT8 | Ahmad Moten Sr. | DT | Miami (FL) | Senior, draft eligible | 49.4 (13/23) | no R1 mock avg (0/19 mocks) | Round 2 | 56.0 |
+| 57 | EDGE8 | Jordan Ross | EDGE | LSU | No declaration logged | 52.7 (10/23) | 27.2 (4/19) | Round 2 | 51.7 |
+| 58 | OT8 | Carter Smith | OT | Indiana | Senior, draft eligible | 54.6 (14/23) | no R1 mock avg (0/19 mocks) | Round 2 | 58.0 |
+| 59 | OT9 | Melvin Siani | OT | Texas | No declaration logged | 58.3 (9/23) | no R1 mock avg (0/19 mocks) | Round 2 | 59.0 |
+| 60 | EDGE9 | Matayo Uiagalelei | EDGE | Oregon | Senior, draft eligible | 49.7 (13/23) | 24.5 (2/19) thin | Round 2 | 60.0 |
+| 61 | S6 | Jaylen McClain | S | Ohio State | Declared (Dec 15, 2026) | 68.3 (12/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 61.0 |
+| 62 | CB5 | Vicari Swain | CB | South Carolina | Declared (Dec 15, 2026) | 64.9 (11/23) | no R1 mock avg (0/19 mocks) | Round 2 | 62.0 |
+| 63 | CB6 | Zabien Brown | CB | Alabama | Declared (Dec 9, 2026) | 63.6 (12/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 63.0 |
+| 64 | EDGE10 | Kenyatta Jackson | EDGE | Ohio State | Senior, draft eligible | 66.4 (11/23) | no R1 mock avg (0/19 mocks) | Round 2 | 64.0 |
+| 65 | QB7 | Jayden Maiava | QB | USC | Senior, draft eligible | 68.0 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 65.0 |
+| 66 | LB3 | Samuel Omosigho | LB | UCLA | Senior, draft eligible | 49.0 (9/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 3 | 66.0 |
+| 67 | DT9 | Bear Alexander | DT | Oregon | Senior, draft eligible | 74.6 (10/23) | no R1 mock avg (0/19 mocks) | Round 3 | 67.0 |
+| 68 | WR10 | Ryan Wingo | WR | Texas | No declaration logged | 63.1 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 68.0 |
+| 69 | EDGE11 | Sebastian Cheeks | EDGE | Wisconsin | Senior, draft eligible | 53.7 (7/23) | no R1 mock avg (0/19 mocks) | Round 3 | 69.0 |
+| 70 | LB4 | Sammy Brown | LB | Clemson | No declaration logged | 69.4 (9/23) | no R1 mock avg (0/19 mocks) | Round 3 | 70.0 |
+| 71 | IOL4 | Austin Siereveld | IOL | Ohio State | No declaration logged | 60.6 (10/23) | no R1 mock avg (0/19 mocks) | Round 3 | 71.0 |
+| 72 | CB7 | Jalen Mayo | CB | Houston | Senior, draft eligible | 77.0 (10/23) | no R1 mock avg (0/19 mocks) | Round 3 | 72.0 |
+| 73 | WR11 | Junior Sherrill | WR | Vanderbilt | Declared (Dec 1, 2026) | 68.2 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 73.0 |
+| 74 | WR12 | Amare Thomas | WR | Houston | Senior, draft eligible | 78.6 (9/23) | no R1 mock avg (0/19 mocks) | Round 3 | 74.0 |
+| 75 | CB8 | Ify Obidegwu | CB | Oregon | No declaration logged | 36.6 (5/23) | no R1 mock avg (0/19 mocks) | Round 3 | 75.0 |
+| 76 | WR13 | Wyatt Young | WR | Oklahoma State | No declaration logged | 57.3 (6/23) | no R1 mock avg (0/19 mocks) | Round 3 | 76.0 |
+| 77 | CB9 | Audavion Collins | CB | Penn State | Declared (Dec 16, 2026) | 54.4 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 77.0 |
+| 78 | IOL5 | Evan Tengesdahl | IOL | Cincinnati | Declared (around Dec 18, 2026) | 87.9 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 78.0 |
+| 79 | EDGE12 | Quincy Rhodes Jr. | EDGE | Arkansas | Status conflict: declared Dec 10, 2026, then posted Dec 15, 2026 that he will be in college another year | 64.9 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 79.0 |
+| 80 | WR14 | Bryant Wesco | WR | Clemson | No declaration logged | 86.8 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 80.0 |
+| 81 | RB3 | Nate Frazier | RB | Georgia | No declaration logged | 91.3 (7/23) | no R1 mock avg (0/19 mocks) | Round 3 | 81.0 |
+| 82 | RB4 | Isaac Brown | RB | Louisville | No declaration logged | 88.6 (7/23) | no R1 mock avg (0/19 mocks) | Round 3 | 82.0 |
+| 83 | OT10 | Samson Okunlola | OT | Miami (FL) | No declaration logged | 86.0 (9/23) | no R1 mock avg (0/19 mocks) | Round 3 | 83.0 |
+| 84 | LB5 | Rasheem Biles | LB | Texas | Senior, draft eligible | 78.8 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 84.0 |
+| 85 | CB10 | DJ McKinney | CB | Notre Dame | Senior, draft eligible | 83.9 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 85.0 |
+| 86 | EDGE13 | Emmanuel Oyebadejo | EDGE | Florida | Senior, draft eligible | 81.0 (7/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 3 | 86.0 |
+| 87 | CB11 | Jett Jefferson | CB | Mississippi State | No declaration logged | 103.3 (6/23) | no R1 mock avg (0/19 mocks) | Round 3 | 87.0 |
+| 88 | EDGE14 | John Henry Daley | EDGE | Michigan | No declaration logged | 87.2 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 88.0 |
+| 89 | CB12 | Jyaire Hill | CB | Michigan | No declaration logged | 84.8 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 89.0 |
+| 90 | DT10 | Jordan Hall | DT | Georgia | Senior, draft eligible | 126.4 (5/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 3 | 90.0 |
+| 91 | DT11 | Tavion Gadson | DT | Kentucky | No declaration logged | 79.7 (7/23) | no R1 mock avg (0/19 mocks) | Round 3 | 91.0 |
+| 92 | RB5 | Wayshawn Parker | RB | Utah | No declaration logged | 72.5 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 92.0 |
+| 93 | LB6 | Tony Rojas | LB | Penn State | Declared (Dec 14, 2026) | 75.2 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 93.0 |
+| 94 | EDGE15 | Damon Wilson Jr. | EDGE | Miami (FL) | Senior, draft eligible | 80.8 (6/23) | no R1 mock avg (0/19 mocks) | Round 3 | 94.0 |
+| 95 | OT11 | Earnest Greene | OT | Georgia | Senior, draft eligible | 87.2 (5/23) | no R1 mock avg (0/19 mocks) | Round 3 | 95.0 |
+| 96 | OT12 | Niki Prongos | OT | Stanford | Senior, draft eligible | 87.1 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 96.0 |
+| 97 | S7 | Bray Hubbard | S | Alabama | Senior, draft eligible | 90.6 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 97.0 |
+| 98 | IOL6 | Iapani Laloulu | IOL | Oregon | Senior, draft eligible | 95.4 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 98.0 |
+| 99 | OT13 | Jacarrius Peak | OT | South Carolina | Declared (Dec 15, 2026) | 93.8 (8/23) | no R1 mock avg (0/19 mocks) | Round 3 | 99.0 |
+| 100 | CB13 | Kayin Lee | CB | Tennessee | Senior, draft eligible | 98.2 (6/23) | no R1 mock avg (0/19 mocks) | Round 3 | 100.0 |
+| 101 | IOL7 | Anthony Boswell | IOL | Houston | No declaration logged | 72.1 (7/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 101.0 |
+| 102 | S8 | Zach Lutmer | S | Iowa | No declaration logged | 96.9 (8/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 102.0 |
+| 103 | CB14 | Jamari Sharpe | CB | Indiana | Senior, draft eligible | 85.4 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 103.0 |
+| 104 | CB15 | Andrew Marshall | CB | Nebraska | No declaration logged | 98.3 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 104.0 |
+| 105 | RB6 | Ahmad Hardy | RB | Missouri | No declaration logged | 76.2 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 105.0 |
+| 106 | EDGE16 | Teitum Tuioti | EDGE | Oregon | Senior, draft eligible | 100.7 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 106.0 |
+| 107 | WR15 | Mario Craver | WR | Texas A&M | No declaration logged | 99.4 (7/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 107.0 |
+| 108 | DT12 | Jide Abasiri | DT | USC | Declared (Dec 10, 2026) | 78.4 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 108.0 |
+| 109 | OT14 | Howard Sampson | OT | Texas Tech | Senior, draft eligible | 98.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 109.0 |
+| 110 | WR16 | Cooper Barkate | WR | Miami (FL) | Senior, draft eligible | 114.9 (7/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 110.0 |
+| 111 | IOL8 | Luke Montgomery | IOL | Ohio State | Senior, draft eligible | 98.8 (5/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Rounds 4-5 | 111.0 |
+| 112 | TE4 | Terrance Carter | TE | Texas Tech | Senior, draft eligible | 109.0 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 112.0 |
+| 113 | CB16 | OJ Frederique Jr. | CB | Miami (FL) | No declaration logged | 102.2 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 113.0 |
+| 114 | LB7 | Fred Johnson | LB | South Carolina | Declared (Dec 15, 2026) | 86.8 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 114.0 |
+| 115 | WR17 | Jordan Faison | WR | Notre Dame | Senior, draft eligible | 103.4 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 115.0 |
+| 116 | RB7 | LJ Martin | RB | BYU | Senior, draft eligible | 103.7 (7/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 116.0 |
+| 117 | CB17 | Brice Pollock | CB | Texas Tech | Senior, draft eligible | 92.7 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 117.0 |
+| 118 | TE5 | Willie Rodriguez | TE | Kentucky | No declaration logged | 126.8 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 118.0 |
+| 119 | EDGE17 | Sahir West | EDGE | UCLA | No declaration logged | 75.2 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 119.0 |
+| 120 | TE6 | Jelani Thurman | TE | North Carolina | No declaration logged | 126.6 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 120.0 |
+| 121 | OT15 | Drew Azzopardi | OT | Washington | Senior, draft eligible | 125.8 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 121.0 |
+| 122 | WR18 | Omarion Miller | WR | Arizona State | Senior, draft eligible | 85.8 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 122.0 |
+| 123 | S9 | Koi Perich | S | Oregon | No declaration logged | 110.8 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 123.0 |
+| 124 | EDGE18 | Koron Hayward | EDGE | TCU | Senior, draft eligible | 122.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 124.0 |
+| 125 | EDGE19 | Tobi Osunsanmi | EDGE | Indiana | Senior, draft eligible | 117.8 (8/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 125.0 |
+| 126 | WR19 | Carlos Hernandez | WR | Wake Forest | Senior, draft eligible | 124.8 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 126.0 |
+| 127 | S10 | Peyton Bowen | S | Oklahoma | Senior, draft eligible | 115.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 127.0 |
+| 128 | LB8 | Ben Roberts | LB | Texas Tech | Declared (Dec 3, 2026) | 124.0 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 128.0 |
+| 129 | CB18 | Chris Peal | CB | Syracuse | No declaration logged | 131.6 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 129.0 |
+| 130 | RB8 | Dylan Riley | RB | Boise State | No declaration logged | 135.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 130.0 |
+| 131 | OT16 | Guerby Lambert | OT | Notre Dame | No declaration logged | 95.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 131.0 |
+| 132 | TE7 | Lawson Luckie | TE | Georgia | Senior, draft eligible | 149.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 132.0 |
+| 133 | QB8 | Brendan Sorsby | QB | Texas Tech | Senior, draft eligible | 108.6 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 133.0 |
+| 134 | DT13 | Mateen Ibirogba | DT | Texas Tech | Senior, draft eligible | 123.2 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 134.0 |
+| 135 | RB9 | Mark Fletcher | RB | Miami (FL) | Senior, draft eligible | 128.2 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 135.0 |
+| 136 | WR20 | Braden Pegan | WR | Utah | Senior, draft eligible | 161.8 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 136.0 |
+| 137 | DT14 | Bryce Hawthorne | DT | Iowa | Senior, draft eligible | 141.2 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 137.0 |
+| 138 | S11 | Keon Sabb | S | Alabama | Senior, draft eligible | 135.2 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 138.0 |
+| 139 | IOL9 | Coleton Price | IOL | Kentucky | Senior, draft eligible | 160.2 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 139.0 |
+| 140 | LB9 | Whit Weeks | LB | LSU | Declared (Dec 6, 2026) | 137.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 140.0 |
+| 141 | CB19 | John Nestor | CB | Minnesota | Declared (Dec 10, 2026) | 92.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 141.0 |
+| 142 | QB9 | Sam Leavitt | QB | LSU | No declaration logged | 144.8 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 142.0 |
+| 143 | S12 | Luke Talich | S | Notre Dame | Senior, draft eligible | 129.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 143.0 |
+| 144 | TE8 | Rocky Beers | TE | Oklahoma | Senior, draft eligible | 149.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 144.0 |
+| 145 | WR21 | Justin Bowick | WR | Oklahoma State | Senior, draft eligible | 168.6 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 145.0 |
+| 146 | S13 | CJ Heard | S | Vanderbilt | No declaration logged | 144.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 146.0 |
+| 147 | TE9 | DJ Vonnahme | TE | Iowa | No declaration logged | 94.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 147.0 |
+| 148 | S14 | Jackson Bennee | S | Utah | No declaration logged | 92.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 148.0 |
+| 149 | RB10 | DeSean Bishop | RB | Tennessee | No declaration logged | 137.6 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 149.0 |
+| 150 | QB10 | Conner Weigman | QB | Houston | Senior, draft eligible | 146.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 150.0 |
+| 151 | LB10 | Raylen Wilson | LB | Georgia | Senior, draft eligible | 119.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 151.0 |
+| 152 | OT17 | PJ Williams | OT | SMU | Senior, draft eligible | 122.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 152.0 |
+| 153 | DT15 | Jayden Jackson | DT | Oklahoma | No declaration logged | 125.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 153.0 |
+| 154 | WR22 | Chris Marshall | WR | Arkansas | Senior, draft eligible | 160.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 154.0 |
+| 155 | WR23 | Duce Robinson | WR | Florida State | Senior, draft eligible | 151.2 (6/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 155.0 |
+| 156 | WR24 | TJ Moore | WR | Clemson | No declaration logged | 138.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 156.0 |
+| 157 | TE10 | Andrew Rappleyea | TE | Penn State | Declared (Dec 7, 2026) | 131.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 157.0 |
+| 158 | WR25 | Mike Matthews | WR | Tennessee | No declaration logged | 93.2 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 158.0 |
+| 159 | RB11 | Wayne Knight | RB | UCLA | Senior, draft eligible | 157.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 159.0 |
+| 160 | EDGE20 | Marquise Lightfoot | EDGE | Miami (FL) | No declaration logged | 120.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 160.0 |
+| 161 | RB12 | Justice Haynes | RB | Georgia Tech | Senior, draft eligible | 130.2 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 161.0 |
+| 162 | DT16 | Horace Lockett | DT | UCF | Senior, draft eligible | 153.6 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 162.0 |
+| 163 | CB20 | Zeke Berry | CB | Michigan | Senior, draft eligible | 157.0 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 163.0 |
+| 164 | TE11 | Peter Clarke | TE | Temple | Senior, draft eligible | 151.8 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 164.0 |
+| 165 | RB13 | Hollywood Smothers | RB | Texas | No declaration logged | 130.0 (5/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 165.0 |
+| 166 | S15 | Amare Ferrell | S | Indiana | Senior, draft eligible | 136.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 166.0 |
+| 167 | EDGE21 | Anthony Smith | EDGE | Minnesota | Senior, draft eligible | 157.2 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 167.0 |
+| 168 | S16 | Robert Fitzgerald | S | Northwestern | Senior, draft eligible | 140.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 168.0 |
+| 169 | DT17 | Tawfiq Thomas | DT | Georgia Tech | Senior, draft eligible | 157.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 169.0 |
+| 170 | DT18 | Francis Brewu | DT | Notre Dame | No declaration logged | 121.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 4-5 | 170.0 |
+| 171 | S17 | Earl Little II | S | Ohio State | Senior, draft eligible | 142.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 171.0 |
+| 172 | DT19 | Maraad Watson | DT | Texas | No declaration logged | 210.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 172.0 |
+| 173 | IOL10 | Brandon Baker | IOL | Texas | No declaration logged | 150.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 173.0 |
+| 174 | LB11 | Christian Alliegro | LB | Ohio State | Senior, draft eligible | 156.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 174.0 |
+| 175 | WR26 | Isaiah Sategna III | WR | Oklahoma | Senior, draft eligible | 135.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 175.0 |
+| 176 | S18 | Faletau Satuala | S | BYU | No declaration logged | 153.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 176.0 |
+| 177 | CB21 | Jermaine Mathews Jr. | CB | Ohio State | Declared (Dec 15, 2026) | 142.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 177.0 |
+| 178 | LB12 | Arion Carter | LB | Tennessee | Senior, draft eligible | 173.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 178.0 |
+| 179 | IOL11 | Justin Evans | IOL | Nebraska | Senior, draft eligible | 162.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 179.0 |
+| 180 | IOL12 | Shadre Hurst | IOL | Houston | Senior, draft eligible | 149.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 180.0 |
+| 181 | RB14 | Raleek Brown | RB | Texas | Senior, draft eligible | 173.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 181.0 |
+| 182 | RB15 | Antwan Raymond | RB | Rutgers | No declaration logged | 173.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 182.0 |
+| 183 | OT18 | Ben Murawski | OT | Michigan State | Declared (Dec 16, 2026) | 186.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 183.0 |
+| 184 | LB13 | TJ Dottery | LB | LSU | Senior, draft eligible | 131.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 184.0 |
+| 185 | OT19 | Blake Frazier | OT | Michigan | No declaration logged | 161.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 185.0 |
+| 186 | EDGE22 | Dom Nichols | EDGE | Michigan | No declaration logged | 141.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 186.0 |
+| 187 | EDGE23 | Wendell Gregory | EDGE | Kansas State | Entering transfer portal (Dec 15, 2026); not a 2027 declaration | 125.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 187.0 |
+| 188 | IOL13 | Braelin Moore | IOL | LSU | Senior, draft eligible | 166.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 188.0 |
+| 189 | EDGE24 | Anto Saka | EDGE | Texas A&M | Senior, draft eligible | 175.2 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 189.0 |
+| 190 | EDGE25 | Tyler Thompson | EDGE | Louisville | No declaration logged | 190.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 190.0 |
+| 191 | OT20 | Xavier Chaplin | OT | Florida State | Senior, draft eligible | 168.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 191.0 |
+| 192 | WR27 | Collin Dixon | WR | Illinois | Declared (Dec 10, 2026) | 197.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 192.0 |
+| 193 | DT20 | Taylor Wein | DT | Oklahoma | No declaration logged | 164.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 193.0 |
+| 194 | QB11 | Gunner Stockton | QB | Georgia | Senior, draft eligible | 159.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 194.0 |
+| 195 | S19 | Alex McLaughlin | S | Washington | Returning to school (announced Dec 15, 2026) | 142.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 195.0 |
+| 196 | WR28 | Nyck Harbor | WR | South Carolina | Senior, draft eligible | 173.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 196.0 |
+| 197 | DT21 | Will Whitson | DT | Mississippi State | Senior, draft eligible | 207.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 197.0 |
+| 198 | DT22 | Tomiwa Durojaiye | DT | South Carolina | Senior, draft eligible | 182.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 198.0 |
+| 199 | CB22 | Eli Bowen | CB | Oklahoma | No declaration logged | 174.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 199.0 |
+| 200 | IOL14 | McKale Boley | IOL | Virginia | Senior, draft eligible | 166.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 200.0 |
+| 201 | S20 | Adon Shuler | S | Notre Dame | No declaration logged | 171.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 201.0 |
+| 202 | DT23 | Cody Sigler | DT | Auburn | Senior, draft eligible | 207.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 202.0 |
+| 203 | OT21 | Ryan Baer | OT | Pitt | Senior, draft eligible | 158.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 203.0 |
+| 204 | S21 | Rabbit Evans | S | Utah | Senior, draft eligible | 154.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 204.0 |
+| 205 | OT22 | Rahtrel Perry | OT | Maryland | Senior, draft eligible | 202.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 205.0 |
+| 206 | CB23 | Elliot Washington II | CB | Clemson | Senior, draft eligible | 174.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 206.0 |
+| 207 | EDGE26 | J'Mond Tapp | EDGE | Memphis | Senior, draft eligible | 193.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 207.0 |
+| 208 | OT23 | Desmeal Leigh | OT | Youngstown State | Senior, draft eligible | 194.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 208.0 |
+| 209 | OT24 | Joe Cotton | OT | Cincinnati | Senior, draft eligible | 225.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 209.0 |
+| 210 | DT24 | Mi'Quise Humphrey-Grace | DT | Kentucky | Senior, draft eligible | 121.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 210.0 |
+| 211 | LB14 | Owen Chambliss | LB | Nebraska | No declaration logged | 191.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 211.0 |
+| 212 | CB24 | Tayon Holloway | CB | Louisville | Senior, draft eligible | 214.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 212.0 |
+| 213 | IOL15 | Makilan Thomas | IOL | Virginia | Senior, draft eligible | 237.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 213.0 |
+| 214 | DT25 | Tyrique Tucker | DT | Indiana | Senior, draft eligible | 202.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 214.0 |
+| 215 | EDGE27 | Langston Hardy | EDGE | Wake Forest | Senior, draft eligible | 190.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 215.0 |
+| 216 | S22 | Ashlynd Barker | S | Florida State | Declared (Dec 18, 2026) | 218.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 216.0 |
+| 217 | LB15 | Kip Lewis | LB | Oklahoma | Senior, draft eligible | 206.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 217.0 |
+| 218 | OT25 | Jesse Perry | OT | Tennessee | No declaration logged | 82.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 218.0 |
+| 219 | WR29 | Umari Hatcher | WR | Syracuse | Senior, draft eligible | 217.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 219.0 |
+| 220 | OT26 | Evan Link | OT | Michigan | No declaration logged | 165.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 220.0 |
+| 221 | EDGE28 | Marlin Dean | EDGE | UAB | Planning to enter the 2027 NFL Draft (reported Dec 18, 2026) | 252.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 221.0 |
+| 222 | TE12 | Patrick Overmyer | TE | Houston | No declaration logged | 223.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 222.0 |
+| 223 | RB16 | Jamal Roberts | RB | Missouri | No declaration logged | 202.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 223.0 |
+| 224 | DT26 | David Oke | DT | Arkansas | Senior, draft eligible | 229.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 224.0 |
+| 225 | RB17 | Keyjuan Brown | RB | Louisville | No declaration logged | 206.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 225.0 |
+| 226 | DT27 | Keanu Tanuvasa | DT | BYU | Senior, draft eligible | 231.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 226.0 |
+| 227 | IOL16 | Drew Bobo | IOL | Georgia | Senior, draft eligible | 187.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 227.0 |
+| 228 | WR30 | Tre Richardson | WR | Louisville | Declared (Nov 30, 2026) | 235.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 228.0 |
+| 229 | IOL17 | Sheridan Wilson | IOL | Texas Tech | Senior, draft eligible | 213.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 229.0 |
+| 230 | IOL18 | Anthony Donkoh | IOL | Penn State | Declared (Dec 16, 2026) | 216.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 230.0 |
+| 231 | DT28 | Mario Landino | DT | Indiana | No declaration logged | 221.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 231.0 |
+| 232 | DT29 | Kemari Copeland | DT | Virginia Tech | Senior, draft eligible | 226.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 232.0 |
+| 233 | WR31 | Kenny Johnson | WR | Texas Tech | Senior, draft eligible | 143.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 233.0 |
+| 234 | TE13 | Hunter Tipton | TE | Memphis | Senior, draft eligible | 236.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 234.0 |
+| 235 | RB18 | J'Koby Williams | RB | Texas Tech | No declaration logged | 218.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 235.0 |
+| 236 | EDGE29 | Adam Trick | EDGE | Texas Tech | Senior, draft eligible | 225.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 236.0 |
+| 237 | EDGE30 | Toby Anene | EDGE | Colorado | Senior, draft eligible | 258.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 237.0 |
+| 238 | RB19 | Cam Cook | RB | West Virginia | Declared (Dec 6, 2026) | 241.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 238.0 |
+| 239 | WR32 | Trell Harris | WR | Oklahoma | Senior, draft eligible | 252.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 239.0 |
+| 240 | LB16 | Cade Uluave | LB | BYU | Senior, draft eligible | 133.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 240.0 |
+| 241 | TE14 | Alex Honig | TE | Northwestern | Senior, draft eligible | 271.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 241.0 |
+| 242 | EDGE31 | Melkart Abou-Jaoude | EDGE | North Carolina | Senior, draft eligible | 266.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 242.0 |
+| 243 | EDGE32 | Jalen Thompson | EDGE | Arizona State | Senior, draft eligible | 248.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 243.0 |
+| 244 | S23 | Marcus Neal Jr. | S | Penn State | No declaration logged | 240.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 244.0 |
+| 245 | CB25 | Jay'Vion Cole | CB | Arizona | Senior, draft eligible | 177.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 245.0 |
+| 246 | CB26 | Xavier Scott | CB | Illinois | Senior, draft eligible | 269.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 246.0 |
+| 247 | TE15 | Hayden Hansen | TE | Oklahoma | Senior, draft eligible | 255.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 247.0 |
+| 248 | LB17 | Austin Romaine | LB | Texas Tech | Senior, draft eligible | 237.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 248.0 |
+| 249 | CB27 | Jayden Bellamy | CB | UCF | Senior, draft eligible | 290.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 249.0 |
+| 250 | CB28 | Jontez Williams | CB | USC | Senior, draft eligible | 261.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 250.0 |
+| 251 | OT27 | Elijah Pritchett | OT | Nebraska | Senior, draft eligible | 302.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 251.0 |
+| 252 | DT30 | DJ Hicks | DT | Texas A&M | Senior, draft eligible | 245.5 (4/23) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 252.0 |
+| 253 | DT31 | Dominick McKinley | DT | LSU | No declaration logged | 266.7 (3/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 253.0 |
+| 254 | DT32 | Jaray Bledsoe | DT | Mississippi State | Senior, draft eligible | 210.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 254.0 |
+| 255 | S24 | Terry Moore | S | Ohio State | Senior, draft eligible | 274.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 255.0 |
+| 256 | S25 | Khalil Barnes | S | Georgia | Senior, draft eligible | 297.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 256.0 |
+| 257 | S26 | Miguel Mitchell | S | Arkansas | Senior, draft eligible | 262.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 257.0 |
+| 258 | LB18 | Nathaniel Staehling | LB | Michigan | Senior, draft eligible | 271.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 258.0 |
+| 259 | RB20 | Jalen Buckley | RB | Western Michigan | Senior, draft eligible | 272.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 259.0 |
+| 260 | LB19 | Amare Campbell | LB | Tennessee | Senior, draft eligible | 260.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Rounds 6-7 | 260.0 |
+| 261 | RB21 | Dwight Phillips Jr. | RB | Georgia | No declaration logged | 239.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 261.0 |
+| 262 | CB29 | Jabari Mack | CB | Louisville | Senior, draft eligible | 139.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 262.0 |
+| 263 | S27 | Tamarcus Cooley | S | LSU | No declaration logged | 211.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 263.0 |
+| 264 | IOL19 | Conner Moore | IOL | Michigan State | Senior, draft eligible | 271.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 264.0 |
+| 265 | TE16 | Jeremiah Hasley | TE | Duke | Senior, draft eligible | 159.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 265.0 |
+| 266 | DT33 | Hero Kanu | DT | Texas | Senior, draft eligible | 162.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 266.0 |
+| 267 | IOL20 | Carson Hinzman | IOL | Ohio State | Senior, draft eligible | 254.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 267.0 |
+| 268 | DT34 | Ansel Din-Mbuh | DT | TCU | Returning to school (re-signed with TCU, Dec 19, 2026) | 291.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 268.0 |
+| 269 | EDGE33 | Darren Agu | EDGE | New Mexico | Senior, draft eligible | 295.3 (3/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 269.0 |
+| 270 | RB22 | Eli Gillman | RB | Montana | Senior, draft eligible | 331.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 270.0 |
+| 271 | CB30 | Prophet Brown | CB | USC | Senior, draft eligible | 277.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 271.0 |
+| 272 | LB20 | Drayk Bowen | LB | Notre Dame | Senior, draft eligible | 297.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 272.0 |
+| 273 | QB12 | Jaden Craig | QB | TCU | Senior, draft eligible | 325.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 273.0 |
+| 274 | CB31 | Bo Mascoe | CB | Texas | No declaration logged | 177.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 274.0 |
+| 275 | WR33 | Cayden Lee | WR | Missouri | Senior, draft eligible | 147.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 275.0 |
+| 276 | CB32 | Elijah Green | CB | Tulsa | No declaration logged | 291.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 276.0 |
+| 277 | LB21 | Jayden Montgomery | LB | Iowa | Senior, draft eligible | 180.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 277.0 |
+| 278 | WR34 | Ian Strong | WR | California | Senior, draft eligible | 282.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 278.0 |
+| 279 | S28 | Bryce Thornton | S | Florida | Senior, draft eligible | 295.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 279.0 |
+| 280 | WR35 | Anthony Evans III | WR | Mississippi State | Senior, draft eligible | 185.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 280.0 |
+| 281 | IOL21 | Matthew McCoy | IOL | Miami (FL) | Senior, draft eligible | 284.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 281.0 |
+| 282 | WR36 | Chas Nimrod | WR | Auburn | Senior, draft eligible | 295.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 282.0 |
+| 283 | WR37 | Evan Stewart | WR | Oregon | Senior, draft eligible | 292.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 283.0 |
+| 284 | CB33 | Deshaun Lee | CB | Iowa | Senior, draft eligible | 190.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 284.0 |
+| 285 | CB34 | Christian Gray | CB | Notre Dame | Senior, draft eligible | 243.0 (3/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 285.0 |
+| 286 | TE17 | Eli Finley | TE | Louisiana Tech | Declared (Dec 10, 2026) | 193.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 286.0 |
+| 287 | DT35 | C.J. Fite | DT | Arizona State | Returning to school (announced Dec 17, 2026) | 171.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 287.0 |
+| 288 | IOL22 | Roger Carreon | IOL | Boise State | Senior, draft eligible | 265.2 (4/23) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 288.0 |
+| 289 | IOL23 | Tegra Tshabola | IOL | Kentucky | Senior, draft eligible | 285.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 289.0 |
+| 290 | LB22 | Devon Jackson | LB | Oregon | Senior, draft eligible | 198.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 290.0 |
+| 291 | CB35 | Ethan O'Connor | CB | Miami (FL) | No declaration logged | 201.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 291.0 |
+| 292 | EDGE34 | Tyree Weathersby | EDGE | Tennessee | No declaration logged | 202.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 292.0 |
+| 293 | S29 | Corey Myrick | S | Clemson | No declaration logged | 139.5 (4/23) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 293.0 |
+| 294 | TE18 | Brett Norfleet | TE | Missouri | Senior, draft eligible | 293.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 294.0 |
+| 295 | CB36 | Javan Robinson | CB | Wisconsin | Senior, draft eligible | 250.5 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 295.0 |
+| 296 | TE19 | Chris Corbo | TE | Georgia Tech | Senior, draft eligible | 317.0 (2/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 296.0 |
+| 297 | S30 | Matthew Bailey | S | Illinois | Senior, draft eligible | 207.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 297.0 |
+| 298 | IOL24 | Dominick Giudice | IOL | Missouri | Senior, draft eligible | 212.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 298.0 |
+| 299 | S31 | Dashawn Spears | S | LSU | No declaration logged | 214.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 299.0 |
+| 300 | DT36 | Stephen Daley | DT | Indiana | Senior, draft eligible | 218.0 (1/23 thin) | no R1 mock avg (0/19 mocks) | Late Day 3 / Priority FA | 300.0 |
 
 
 # Ranks 1-60
@@ -331,9 +331,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Day 1 WR1 in any offense. B/R calls him a physically imposing receiver built like Andre Johnson with Julio Jones traits. Natural headliner for any offense picking early that wants a true alpha No. 1 receiver.
 
-**Draft range:** Top 5 | Avg big board: 1.1 (23 boards) | Avg mock: 1.8 (19 mocks)
+**Draft range:** Top 5 | big board avg 1.1 (23/23 boards) | R1 mock avg 1.8 (19/19 mocks) | expected slot 1.8 | realistic range Picks 1 to 4
 
-**Stock note:** Not declared as of Dec 19. Won the 2026 Heisman Trophy (ESPN). Had not declared as of Dec 19 (Heavy, Columbus Dispatch); said on Dec 8 he 'might come back,' though a return would be a surprise. Consensus No. 1 and WR1, average big board 1.1 (23 boards), average mock 1.8 (19 mocks).
+**Stock note:** Not declared as of Dec 19. Won the 2026 Heisman Trophy (ESPN). Had not declared as of Dec 19 (Heavy, Columbus Dispatch); said on Dec 8 he 'might come back,' though a return would be a surprise. Consensus No. 1 and WR1, big board avg 1.1 (23/23 boards), R1 mock avg 1.8 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720)
@@ -364,9 +364,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Lockdown outside corner for man or zone schemes. Top corner on the board, a premium fit for any defense that wants to travel with a No. 1 receiver.
 
-**Draft range:** Top 5 | Avg big board: 3.3 (23 boards) | Avg mock: 5.2 (19 mocks)
+**Draft range:** Top 5 | big board avg 3.3 (23/23 boards) | R1 mock avg 5.2 (19/19 mocks) | expected slot 5.2 | realistic range Picks 3 to 7
 
-**Stock note:** No declaration logged. No. 2 in the ESPN Kiper/Reid/Yates consensus top 10 (Dec 16). Consensus No. 2 and CB1, average big board 3.3 (23 boards), average mock 5.2 (19 mocks).
+**Stock note:** No declaration logged. No. 2 in the ESPN Kiper/Reid/Yates consensus top 10 (Dec 16). Consensus No. 2 and CB1, big board avg 3.3 (23/23 boards), R1 mock avg 5.2 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Leonard Moore](https://www.espn.com/college-football/player/_/id/5079629)
@@ -395,9 +395,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Closer-type edge rusher for 4-3 or 3-4 fronts. Pass rush help is a premium asset for any contender, and he translates cleanly across both 4-3 and 3-4 defensive fronts.
 
-**Draft range:** Top 5 | Avg big board: 3.5 (23 boards) | Avg mock: 2.9 (19 mocks)
+**Draft range:** Top 5 | big board avg 3.5 (23/23 boards) | R1 mock avg 2.9 (19/19 mocks) | expected slot 3.0 | realistic range Picks 1 to 5
 
-**Stock note:** No declaration logged. Highest average mock slot among non-QBs in the tracked mocks. Consensus No. 3 and EDGE1, average big board 3.5 (23 boards), average mock 2.9 (19 mocks).
+**Stock note:** No declaration logged. Highest R1 mock avg slot among non-QBs in the tracked mocks. Consensus No. 3 and EDGE1, big board avg 3.5 (23/23 boards), R1 mock avg 2.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Colin Simmons](https://www.espn.com/college-football/player/_/id/5079689)
@@ -425,9 +425,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Field-stretching X or Z receiver who also wins contested balls. Pairs well with a QB who likes to push the ball downfield.
 
-**Draft range:** Round 1 | Avg big board: 6.5 (22 boards) | Avg mock: 10.9 (19 mocks)
+**Draft range:** Round 1 | big board avg 6.5 (22/23 boards) | R1 mock avg 10.9 (19/19 mocks) | expected slot 10.9 | realistic range Picks 8 to 14
 
-**Stock note:** No declaration logged. No. 5 in the ESPN consensus top 10, higher than his mock average. Consensus No. 4 and WR2, average big board 6.5 (22 boards), average mock 10.9 (19 mocks).
+**Stock note:** No declaration logged. No. 5 in the ESPN consensus top 10, higher than his R1 mock avg. Consensus No. 4 and WR2, big board avg 6.5 (22/23 boards), R1 mock avg 10.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Charlie Becker](https://www.espn.com/college-football/player/_/id/5146735)
@@ -458,9 +458,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Upside edge rusher for a front that uses games and stunts. Teams will weigh the 2026 suspension in interviews.
 
-**Draft range:** Top 10 | Avg big board: 5.5 (23 boards) | Avg mock: 7.5 (19 mocks)
+**Draft range:** Top 10 | big board avg 5.5 (23/23 boards) | R1 mock avg 7.5 (19/19 mocks) | expected slot 7.5 | realistic range Picks 4 to 11
 
-**Stock note:** Declared (Dec 10, 2026). Declared for the 2027 draft on Dec 10 (ESPN's Pete Thamel via B/R). Consensus No. 5 and EDGE2, average big board 5.5 (23 boards), average mock 7.5 (19 mocks).
+**Stock note:** Declared (Dec 10, 2026). Declared for the 2027 draft on Dec 10 (ESPN's Pete Thamel via B/R). Consensus No. 5 and EDGE2, big board avg 5.5 (23/23 boards), R1 mock avg 7.5 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Dylan Stewart](https://www.espn.com/college-football/player/_/id/5079709)
@@ -492,9 +492,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** High-ceiling developmental starter. Consensus mock QB1 and the No. 1 pick in the MDDB consensus mock (Dolphins).
 
-**Draft range:** Top 5 | Avg big board: 8.6 (22 boards) | Avg mock: 1.9 (19 mocks)
+**Draft range:** Top 5 | big board avg 8.6 (22/23 boards) | R1 mock avg 1.9 (19/19 mocks) | expected slot 1.9 | realistic range Picks 1 to 4
 
-**Stock note:** Declared (Dec 12, 2026). Declared Dec 12 and will skip Oklahoma State's Pop-Tarts Bowl vs Clemson (ESPN via Fox Sports). Former North Texas walk-on who followed coach Eric Morris to Oklahoma State. Consensus No. 6 and QB1, average big board 8.6 (22 boards), average mock 1.9 (19 mocks).
+**Stock note:** Declared (Dec 12, 2026). Declared Dec 12 and will skip Oklahoma State's Pop-Tarts Bowl vs Clemson (ESPN via Fox Sports). Former North Texas walk-on who followed coach Eric Morris to Oklahoma State. Consensus No. 6 and QB1, big board avg 8.6 (22/23 boards), R1 mock avg 1.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Drew Mestemaker](https://www.espn.com/college-football/player/_/id/5219834)
@@ -524,9 +524,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Modern three-down linebacker for a fast, attacking defense. Kiper projects him as a Combine standout.
 
-**Draft range:** Round 1 | Avg big board: 9.4 (21 boards) | Avg mock: 13.1 (19 mocks)
+**Draft range:** Round 1 | big board avg 9.4 (21/23 boards) | R1 mock avg 13.1 (19/19 mocks) | expected slot 13.1 | realistic range Picks 9 to 17
 
-**Stock note:** No declaration logged. No. 7 in the ESPN consensus top 10. MDDB consensus mock has him going to Dallas at No. 16. Consensus No. 7 and LB1, average big board 9.4 (21 boards), average mock 13.1 (19 mocks).
+**Stock note:** No declaration logged. No. 7 in the ESPN consensus top 10. MDDB consensus mock has him going to Dallas at No. 16. Consensus No. 7 and LB1, big board avg 9.4 (21/23 boards), R1 mock avg 13.1 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Chris Cole](https://www.espn.com/college-football/player/_/id/5145410)
@@ -555,9 +555,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Potential franchise left tackle in a zone or gap scheme. Top OT on most boards, a fit for any line looking for a blindside protector.
 
-**Draft range:** Top 10 | Avg big board: 12.7 (23 boards) | Avg mock: 7.6 (19 mocks)
+**Draft range:** Top 10 | big board avg 12.7 (23/23 boards) | R1 mock avg 7.6 (19/19 mocks) | expected slot 7.6 | realistic range Picks 5 to 11
 
-**Stock note:** No declaration logged. Transferred from Colorado to LSU before 2026. Consensus No. 8 and OT1, average big board 12.7 (23 boards), average mock 7.6 (19 mocks).
+**Stock note:** No declaration logged. Transferred from Colorado to LSU before 2026. Consensus No. 8 and OT1, big board avg 12.7 (23/23 boards), R1 mock avg 7.6 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jordan Seaton](https://www.espn.com/college-football/player/_/id/5079682)
@@ -587,9 +587,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Press-man shutdown corner. B/R graded him a first-round talent and CB2 behind Moore.
 
-**Draft range:** Round 1 | Avg big board: 16.0 (22 boards) | Avg mock: 11.8 (19 mocks)
+**Draft range:** Round 1 | big board avg 16.0 (22/23 boards) | R1 mock avg 11.8 (19/19 mocks) | expected slot 11.8 | realistic range Picks 7 to 16
 
-**Stock note:** Declared (Dec 15, 2026). Declared Dec 15 (ESPN's Pete Thamel via B/R). Consensus No. 9 and CB2, average big board 16.0 (22 boards), average mock 11.8 (19 mocks).
+**Stock note:** Declared (Dec 15, 2026). Declared Dec 15 (ESPN's Pete Thamel via B/R). Consensus No. 9 and CB2, big board avg 16.0 (22/23 boards), R1 mock avg 11.8 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Ashton Hampton](https://www.espn.com/college-football/player/_/id/5127738)
@@ -619,9 +619,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-friendly outside corner with ball skills. One of three Georgia or Clemson corners inside the consensus top 10.
 
-**Draft range:** Round 1 | Avg big board: 14.4 (23 boards) | Avg mock: 14.5 (19 mocks)
+**Draft range:** Round 1 | big board avg 14.4 (23/23 boards) | R1 mock avg 14.5 (19/19 mocks) | expected slot 14.5 | realistic range Picks 10 to 19
 
-**Stock note:** No declaration logged. Consensus No. 10 and CB3, average big board 14.4 (23 boards), average mock 14.5 (19 mocks).
+**Stock note:** No declaration logged. Consensus No. 10 and CB3, big board avg 14.4 (23/23 boards), R1 mock avg 14.5 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Ellis Robinson IV](https://www.espn.com/college-football/player/_/id/5079698)
@@ -649,9 +649,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Disruptive interior rusher for a one-gap front.
 
-**Draft range:** Round 1 | Avg big board: 17.6 (21 boards) | Avg mock: 11.2 (19 mocks)
+**Draft range:** Round 1 | big board avg 17.6 (21/23 boards) | R1 mock avg 11.2 (19/19 mocks) | expected slot 11.2 | realistic range Picks 7 to 15
 
-**Stock note:** No declaration logged. Kiper: no player improved his draft stock more since the start of the season. Followed DC Jim Knowles from Penn State to Tennessee. Consensus No. 11 and DT1, average big board 17.6 (21 boards), average mock 11.2 (19 mocks).
+**Stock note:** No declaration logged. Kiper: no player improved his draft stock more since the start of the season. Followed DC Jim Knowles from Penn State to Tennessee. Consensus No. 11 and DT1, big board avg 17.6 (21/23 boards), R1 mock avg 11.2 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Xavier Gilliam](https://www.espn.com/college-football/player/_/id/5146422)
@@ -680,9 +680,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Pro-style game manager with high-level processing. Top-10 pick in most mocks.
 
-**Draft range:** Top 10 | Avg big board: 18.7 (23 boards) | Avg mock: 6.2 (19 mocks)
+**Draft range:** Top 10 | big board avg 18.7 (23/23 boards) | R1 mock avg 6.2 (19/19 mocks) | expected slot 6.2 | realistic range Picks 2 to 10
 
-**Stock note:** No declaration logged. Notre Dame is a CFP contender, so Carr could have up to three more games. Consensus No. 12 and QB2, average big board 18.7 (23 boards), average mock 6.2 (19 mocks).
+**Stock note:** No declaration logged. Notre Dame is a CFP contender, so Carr could have up to three more games. Consensus No. 12 and QB2, big board avg 18.7 (23/23 boards), R1 mock avg 6.2 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: CJ Carr](https://www.espn.com/college-football/player/_/id/5079369)
@@ -711,9 +711,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Penetrating 3-technique for an attacking front.
 
-**Draft range:** Round 1 | Avg big board: 17.0 (22 boards) | Avg mock: 16.5 (19 mocks)
+**Draft range:** Round 1 | big board avg 17.0 (22/23 boards) | R1 mock avg 16.5 (19/19 mocks) | expected slot 16.5 | realistic range Picks 9 to 24
 
-**Stock note:** No declaration logged. Consensus No. 13 and DT2, average big board 17.0 (22 boards), average mock 16.5 (19 mocks).
+**Stock note:** No declaration logged. Consensus No. 13 and DT2, big board avg 17.0 (22/23 boards), R1 mock avg 16.5 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Will Echoles](https://www.espn.com/college-football/player/_/id/5218778)
@@ -741,9 +741,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Between-the-tackles RB1 with 17 rushing TDs.
 
-**Draft range:** Round 1 | Avg big board: 22.0 (21 boards) | Avg mock: 24.1 (16 mocks)
+**Draft range:** Round 1 | big board avg 22.0 (21/23 boards) | R1 mock avg 24.1 (16/19 mocks) | expected slot 23.7 | realistic range Picks 16 to 32
 
-**Stock note:** No declaration logged. Top running back in the class. Consensus No. 14 and RB1, average big board 22.0 (21 boards), average mock 24.1 (16 mocks).
+**Stock note:** No declaration logged. Top running back in the class. Consensus No. 14 and RB1, big board avg 22.0 (21/23 boards), R1 mock avg 24.1 (16/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jadan Baugh](https://www.espn.com/college-football/player/_/id/5079322)
@@ -771,9 +771,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Starting center or guard. Declared Dec 12 (PFN tracker).
 
-**Draft range:** Round 1 | Avg big board: 21.4 (21 boards) | Avg mock: 24.1 (19 mocks)
+**Draft range:** Round 1 | big board avg 21.4 (21/23 boards) | R1 mock avg 24.1 (19/19 mocks) | expected slot 24.1 | realistic range Picks 17 to 31
 
-**Stock note:** Declared (Dec 12, 2026). Top interior lineman on the consensus board. Consensus No. 15 and IOL1, average big board 21.4 (21 boards), average mock 24.1 (19 mocks).
+**Stock note:** Declared (Dec 12, 2026). Top interior lineman on the consensus board. Consensus No. 15 and IOL1, big board avg 21.4 (21/23 boards), R1 mock avg 24.1 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Greg Johnson](https://www.espn.com/college-football/player/_/id/5090565)
@@ -801,9 +801,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Physical possession receiver who doubles as a blocker. Michigan State transfer.
 
-**Draft range:** Round 1 | Avg big board: 21.5 (21 boards) | Avg mock: 20.0 (18 mocks)
+**Draft range:** Round 1 | big board avg 21.5 (21/23 boards) | R1 mock avg 20.0 (18/19 mocks) | expected slot 20.4 | realistic range Picks 14 to 26
 
-**Stock note:** No declaration logged. Consensus No. 16 and WR3, average big board 21.5 (21 boards), average mock 20.0 (18 mocks).
+**Stock note:** No declaration logged. Consensus No. 16 and WR3, big board avg 21.5 (21/23 boards), R1 mock avg 20.0 (18/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Nick Marsh](https://www.espn.com/college-football/player/_/id/5079600)
@@ -832,9 +832,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** High-upside left tackle with rare length.
 
-**Draft range:** Round 1 | Avg big board: 24.7 (21 boards) | Avg mock: 14.8 (17 mocks)
+**Draft range:** Round 1 | big board avg 24.7 (21/23 boards) | R1 mock avg 14.8 (17/19 mocks) | expected slot 16.7 | realistic range Picks 10 to 24
 
-**Stock note:** Senior, draft eligible. Did not play football until his senior year of high school (Kiper). Consensus No. 17 and OT2, average big board 24.7 (21 boards), average mock 14.8 (17 mocks).
+**Stock note:** Senior, draft eligible. Did not play football until his senior year of high school (Kiper). Consensus No. 17 and OT2, big board avg 24.7 (21/23 boards), R1 mock avg 14.8 (17/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Zereoue Williams](https://www.espn.com/college-football/player/_/id/4701308)
@@ -864,9 +864,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Pocket passer with a big arm. B/R comp: left-handed Jordan Love.
 
-**Draft range:** Top 10 | Avg big board: 22.9 (20 boards) | Avg mock: 9.0 (19 mocks)
+**Draft range:** Top 10 | big board avg 22.9 (20/23 boards) | R1 mock avg 9.0 (19/19 mocks) | expected slot 9.0 | realistic range Picks 2 to 16
 
-**Stock note:** Declared (Dec 7, 2026). Declared Dec 7 (ESPN via Fox Sports). Transferred from Ole Miss to Missouri. Consensus No. 18 and QB3, average big board 22.9 (20 boards), average mock 9.0 (19 mocks).
+**Stock note:** Declared (Dec 7, 2026). Declared Dec 7 (ESPN via Fox Sports). Transferred from Ole Miss to Missouri. Consensus No. 18 and QB3, big board avg 22.9 (20/23 boards), R1 mock avg 9.0 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Austin Simmons](https://www.espn.com/college-football/player/_/id/5141684)
@@ -896,9 +896,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Rhythm passer for a timing-based offense. First-round QB in most mocks.
 
-**Draft range:** Round 1 | Avg big board: 24.1 (23 boards) | Avg mock: 15.9 (19 mocks)
+**Draft range:** Round 1 | big board avg 24.1 (23/23 boards) | R1 mock avg 15.9 (19/19 mocks) | expected slot 15.9 | realistic range Picks 6 to 26
 
-**Stock note:** No declaration logged. Third program in three years. Consensus No. 19 and QB4, average big board 24.1 (23 boards), average mock 15.9 (19 mocks).
+**Stock note:** No declaration logged. Third program in three years. Consensus No. 19 and QB4, big board avg 24.1 (23/23 boards), R1 mock avg 15.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169)
@@ -929,9 +929,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Best suited as a stand-up edge in odd and hybrid fronts, with the build to hold up with a hand down in even fronts (PFN). B/R lists him as a pass-rush specialist in the Odafe Oweh to Joseph Ossai mold.
 
-**Draft range:** Round 1 | Avg big board: 26.5 (21 boards) | Avg mock: 18.1 (17 mocks)
+**Draft range:** Round 1 | big board avg 26.5 (21/23 boards) | R1 mock avg 18.1 (17/19 mocks) | expected slot 19.7 | realistic range Picks 15 to 24
 
-**Stock note:** No declaration logged. A to Z Sports (Dec 14) lists him as most likely heading to the NFL Draft rather than using another college season. Consensus No. 20 and EDGE3, average big board 26.5 (21 boards), average mock 18.1 (17 mocks).
+**Stock note:** No declaration logged. A to Z Sports (Dec 14) lists him as most likely heading to the NFL Draft rather than using another college season. Consensus No. 20 and EDGE3, big board avg 26.5 (21/23 boards), R1 mock avg 18.1 (17/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Boubacar Traore](https://www.espn.com/college-football/player/_/id/4871079)
@@ -963,9 +963,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Move tight end and big-slot mismatch weapon who can line up anywhere in the formation, best in offenses that feature the tight end as a receiver and red zone target rather than a primary inline blocker (B/R, PFN).
 
-**Draft range:** Round 1 | Avg big board: 26.1 (22 boards) | Avg mock: 26.1 (10 mocks)
+**Draft range:** Round 1 | big board avg 26.1 (22/23 boards) | R1 mock avg 26.1 (10/19 mocks) | expected slot 25.4 | realistic range Picks 18 to 33
 
-**Stock note:** Declared (Dec 11, 2026). Declared for the 2027 NFL Draft on Dec 11, 2026 (SI, On3, PFN declarations tracker). Consensus No. 21 and TE1, average big board 26.1 (22 boards), average mock 26.1 (10 mocks).
+**Stock note:** Declared (Dec 11, 2026). Declared for the 2027 NFL Draft on Dec 11, 2026 (SI, On3, PFN declarations tracker). Consensus No. 21 and TE1, big board avg 26.1 (22/23 boards), R1 mock avg 26.1 (10/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Trey'Dez Green](https://www.espn.com/college-football/player/_/id/5079420)
@@ -993,9 +993,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Mobile quarterback who adds designed runs and scrambles to the passing game, a fit for offenses that use quarterback movement.
 
-**Draft range:** Round 1 | Avg big board: 30.6 (20 boards) | Avg mock: 24.2 (6 mocks)
+**Draft range:** Round 1 | big board avg 30.6 (20/23 boards) | R1 mock avg 24.2 (6/19 mocks) | expected slot 24.6 | realistic range Picks 17 to 33
 
-**Stock note:** Senior, draft eligible. Drafttek landing spot is one mock, not a consensus. Consensus No. 22 and QB5, average big board 30.6 (20 boards), average mock 24.2 (6 mocks).
+**Stock note:** Senior, draft eligible. Drafttek landing spot is one mock, not a consensus. Consensus No. 22 and QB5, big board avg 30.6 (20/23 boards), R1 mock avg 24.2 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Trinidad Chambliss](https://www.espn.com/college-football/player/_/id/4911529)
@@ -1024,9 +1024,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-scheme left tackle with the power to fit gap and duo runs. Average proportional length and range questions make guard a realistic fallback, but he gets a shot at tackle first (PFN, B/R).
 
-**Draft range:** Round 1 | Avg big board: 21.8 (22 boards) | Avg mock: 19.3 (18 mocks)
+**Draft range:** Round 1 | big board avg 21.8 (22/23 boards) | R1 mock avg 19.3 (18/19 mocks) | expected slot 20.2 | realistic range Picks 13 to 27
 
-**Stock note:** No declaration logged. All-America honors in December (AFCA, AP). Consensus No. 23, average big board 21.8, average mock 19.3.
+**Stock note:** No declaration logged. All-America honors in December (AFCA, AP). Consensus No. 23, big board avg 21.8 (22/23 boards), R1 mock avg 19.3 (18/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Trevor Lauck](https://www.espn.com/college-football/player/_/id/4920139/trevor-lauck)
@@ -1056,9 +1056,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Multiple-safety defenses that move him between deep halves, the robber spot and the box. Day 1 starter traits with the range and tackling to play early on special teams and defense.
 
-**Draft range:** Round 1 | Avg big board: 26.0 (22 boards) | Avg mock: 23.0 (16 mocks)
+**Draft range:** Round 1 | big board avg 26.0 (22/23 boards) | R1 mock avg 23.0 (16/19 mocks) | expected slot 24.5 | realistic range Picks 19 to 30
 
-**Stock note:** No declaration logged. Consensus No. 24 and S1, average big board 26.0, average mock 23.0.
+**Stock note:** No declaration logged. Consensus No. 24 and S1, big board avg 26.0 (22/23 boards), R1 mock avg 23.0 (16/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: KJ Bolden](https://www.espn.com/college-football/player/_/id/5079334/kj-bolden)
@@ -1089,9 +1089,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy offenses that use pullers and climbers. Projects as a starting guard with center as a developmental option (PFN).
 
-**Draft range:** Round 1 | Avg big board: 26.7 (20 boards) | Avg mock: 24.7 (12 mocks)
+**Draft range:** Round 1 | big board avg 26.7 (20/23 boards) | R1 mock avg 24.7 (12/19 mocks) | expected slot 26.7 | realistic range Picks 20 to 33
 
-**Stock note:** No declaration logged. Consensus No. 25 and IOL2, average big board 26.7, average mock 24.7.
+**Stock note:** No declaration logged. Consensus No. 25 and IOL2, big board avg 26.7 (20/23 boards), R1 mock avg 24.7 (12/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kade Pieper](https://www.espn.com/college-football/player/_/id/5112633/kade-pieper)
@@ -1122,9 +1122,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power and gap-scheme offenses that want a people-mover at tackle. Floor is a swing tackle, with starter upside if the leverage and discipline improve (PFN).
 
-**Draft range:** Round 1 | Avg big board: 30.7 (19 boards) | Avg mock: 29.1 (11 mocks)
+**Draft range:** Round 1 | big board avg 30.7 (19/23 boards) | R1 mock avg 29.1 (11/19 mocks) | expected slot 28.7 | realistic range Picks 24 to 34
 
-**Stock note:** Senior, draft eligible. Consensus No. 26, average big board 30.7, average mock 29.1.
+**Stock note:** Senior, draft eligible. Consensus No. 26, big board avg 30.7 (19/23 boards), R1 mock avg 29.1 (11/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Lance Heard](https://www.espn.com/college-football/player/_/id/5150410/lance-heard)
@@ -1155,9 +1155,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want long press or zone corners, in the mold of Joey Porter Jr. (PFN).
 
-**Draft range:** Round 1 | Avg big board: 30.8 (21 boards) | Avg mock: 22.2 (17 mocks)
+**Draft range:** Round 1 | big board avg 30.8 (21/23 boards) | R1 mock avg 22.2 (17/19 mocks) | expected slot 23.7 | realistic range Picks 18 to 29
 
-**Stock note:** Declared Dec 18 (PFN tracker, ESPN). Consensus No. 27 and CB4, average big board 30.8, average mock 22.2.
+**Stock note:** Declared Dec 18 (PFN tracker, ESPN). Consensus No. 27 and CB4, big board avg 30.8 (21/23 boards), R1 mock avg 22.2 (17/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kelley Jones](https://www.espn.com/college-football/player/_/id/5076950/kelley-jones)
@@ -1187,9 +1187,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** 12-personnel offenses that want a tight end who can block in line and threaten the seam. First-round, impact-starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 31.5 (22 boards) | Avg mock: 29.6 (7 mocks)
+**Draft range:** Round 1 | big board avg 31.5 (22/23 boards) | R1 mock avg 29.6 (7/19 mocks) | expected slot 29.4 | realistic range Picks 25 to 34
 
-**Stock note:** No declaration logged. On3 (Dec 16) reported he is still mulling his NFL decision and will play in the Alamo Bowl; a Chat Sports video headline claiming he plans to return is not confirmed elsewhere. Consensus No. 28 and TE2, average big board 31.5.
+**Stock note:** No declaration logged. On3 (Dec 16) reported he is still mulling his NFL decision and will play in the Alamo Bowl; a Chat Sports video headline claiming he plans to return is not confirmed elsewhere. Consensus No. 28 and TE2, big board avg 31.5 (22/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson)
@@ -1220,9 +1220,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical passing game that wants a big outside receiver to win downfield. Can be a deep catalyst early with impact-starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 32.5 (20 boards) | Avg mock: 23.0 (13 mocks)
+**Draft range:** Round 1 | big board avg 32.5 (20/23 boards) | R1 mock avg 23.0 (13/19 mocks) | expected slot 27.1 | realistic range Picks 20 to 34
 
-**Stock note:** Declared Dec 18 (ESPN, PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker (Dec 19). Consensus No. 29 and WR4, average big board 32.5, average mock 23.0.
+**Stock note:** Declared Dec 18 (ESPN, PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker (Dec 19). Consensus No. 29 and WR4, big board avg 32.5 (20/23 boards), R1 mock avg 23.0 (13/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Reed Harris](https://www.espn.com/college-football/player/_/id/5031157/reed-harris)
@@ -1252,9 +1252,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd and hybrid fronts as a wide rusher or weak-side LEO. Impact-starter upside in that role (PFN).
 
-**Draft range:** Round 1 | Avg big board: 31.6 (20 boards) | Avg mock: 22.3 (6 mocks)
+**Draft range:** Round 1 | big board avg 31.6 (20/23 boards) | R1 mock avg 22.3 (6/19 mocks) | expected slot 29.9 | realistic range Picks 25 to 35
 
-**Stock note:** Declared Dec 16 (PFN tracker, On3). Consensus No. 30 and EDGE4, average big board 31.6, average mock 22.3.
+**Stock note:** Declared Dec 16 (PFN tracker, On3). Consensus No. 30 and EDGE4, big board avg 31.6 (20/23 boards), R1 mock avg 22.3 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Yhonzae Pierre](https://www.espn.com/college-football/player/_/id/4870970/yhonzae-pierre)
@@ -1285,9 +1285,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** X receiver in offenses that throw 50-50 balls and red-zone fades. Impact-starter projection as a boundary target (PFN).
 
-**Draft range:** Round 1 | Avg big board: 34.5 (20 boards) | Avg mock: 25.6 (5 mocks)
+**Draft range:** Round 1 | big board avg 34.5 (20/23 boards) | R1 mock avg 25.6 (5/19 mocks) | expected slot 31.0 | realistic range Picks 21 to 41
 
-**Stock note:** No declaration logged. Orangebloods (Dec 11) raised the possibility of a 2027 return, but that is speculation, not an announcement. Texas beat Boise State in the CFP first round on Dec 19. Consensus No. 31 and WR5, average big board 34.5.
+**Stock note:** No declaration logged. Orangebloods (Dec 11) raised the possibility of a 2027 return, but that is speculation, not an announcement. Texas beat Boise State in the CFP first round on Dec 19. Consensus No. 31 and WR5, big board avg 34.5 (20/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Cam Coleman](https://www.espn.com/college-football/player/_/id/5079376/cam-coleman)
@@ -1318,9 +1318,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Tools-based quarterback with development left; best suited for offenses willing to develop his pocket timing around his arm talent and athleticism.
 
-**Draft range:** Round 1 | Avg big board: 30.2 (18 boards) | Avg mock: 17.6 (8 mocks)
+**Draft range:** Round 1 | big board avg 30.2 (18/23 boards) | R1 mock avg 17.6 (8/19 mocks) | expected slot 29.7 | realistic range Picks 19 to 40
 
-**Stock note:** No declaration logged. ESPN (Dec 19): scouts split on Manning as a first-round pick if he leaves Texas. Faller from the preseason No. 1 pick favorite to No. 32 on the consensus board. Consensus average big board 30.2, average mock 17.6.
+**Stock note:** No declaration logged. ESPN (Dec 19): scouts split on Manning as a first-round pick if he leaves Texas. Faller from the preseason No. 1 pick favorite to No. 32 on the consensus board. Consensus big board avg 30.2 (18/23 boards), R1 mock avg 17.6 (8/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning)
@@ -1351,9 +1351,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Left or right tackle with two-phase reliability. Medical checks will matter: season-ending knee injury in October 2026, plus open-heart surgery in high school (PFN, ESPN).
 
-**Draft range:** Round 1 | Avg big board: 37.2 (19 boards) | Avg mock: 25.5 (6 mocks)
+**Draft range:** Round 2 | big board avg 37.2 (19/23 boards) | R1 mock avg 25.5 (6/19 mocks) | expected slot 32.3 | realistic range Picks 21 to 44
 
-**Stock note:** No declaration logged. Season-ending knee injury reported Oct 25; SI, citing ESPN, described a torn patellar tendon repaired in a successful surgery on Oct 27. SI also reported his future with Texas is unclear. Listed injured (out) on the Covers bowl tracker. Consensus No. 33 and OT5, average big board 37.2.
+**Stock note:** No declaration logged. Season-ending knee injury reported Oct 25; SI, citing ESPN, described a torn patellar tendon repaired in a successful surgery on Oct 27. SI also reported his future with Texas is unclear. Listed injured (out) on the Covers bowl tracker. Consensus No. 33 and OT5, big board avg 37.2 (19/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Trevor Goosby](https://www.espn.com/college-football/player/_/id/4918430/trevor-goosby)
@@ -1384,9 +1384,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Split-safety and single-high defenses that want a versatile, physical safety.
 
-**Draft range:** Round 1 | Avg big board: 37.7 (18 boards) | Avg mock: 25.0 (6 mocks)
+**Draft range:** Round 2 | big board avg 37.7 (18/23 boards) | R1 mock avg 25.0 (6/19 mocks) | expected slot 32.9 | realistic range Picks 24 to 42
 
-**Stock note:** Senior, draft eligible. Consensus No. 34 and S2, average big board 37.7, average mock 25.0.
+**Stock note:** Senior, draft eligible. Consensus No. 34 and S2, big board avg 37.7 (18/23 boards), R1 mock avg 25.0 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jelani McDonald](https://www.espn.com/college-football/player/_/id/4922989/jelani-mcdonald)
@@ -1417,9 +1417,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Attacking SAM or box linebacker who can rush the passer. Valuable rotational piece right away with impact-starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 34.9 (20 boards) | Avg mock: 23.9 (15 mocks)
+**Draft range:** Round 1 | big board avg 34.9 (20/23 boards) | R1 mock avg 23.9 (15/19 mocks) | expected slot 27.7 | realistic range Picks 21 to 35
 
-**Stock note:** No declaration logged. AP (Nov 23) reported an injured left knee; Covers bowl tracker (Dec 19) lists him injured and not playing since Week 12. Consensus No. 35 and LB2, average big board 34.9, average mock 23.9.
+**Stock note:** No declaration logged. AP (Nov 23) reported an injured left knee; Covers bowl tracker (Dec 19) lists him injured and not playing since Week 12. Consensus No. 35 and LB2, big board avg 34.9 (20/23 boards), R1 mock avg 23.9 (15/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kyngstonn Viliamu-Asa](https://www.espn.com/college-football/player/_/id/5079748/kyngstonn-viliamu-asa)
@@ -1450,9 +1450,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd and hybrid fronts that move him across the line. Immediate rotational defender with starter upside as a hybrid-front end (PFN).
 
-**Draft range:** Round 1 | Avg big board: 42.9 (19 boards) | Avg mock: 28.0 (4 mocks)
+**Draft range:** Round 2 | big board avg 42.9 (19/23 boards) | R1 mock avg 28.0 (4/19 mocks) | expected slot 35.1 | realistic range Picks 23 to 47
 
-**Stock note:** Senior, draft eligible. Consensus No. 36 and DT3, average big board 42.9, average mock 28.0.
+**Stock note:** Senior, draft eligible. Consensus No. 36 and DT3, big board avg 42.9 (19/23 boards), R1 mock avg 28.0 (4/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Devan Thompkins](https://www.espn.com/college-football/player/_/id/4905925/devan-thompkins)
@@ -1482,9 +1482,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Movement Z receiver and potential high-end WR2 with short, intermediate and vertical usage (PFN).
 
-**Draft range:** Round 1 | Avg big board: 30.9 (16 boards) | Avg mock: 21.6 (15 mocks)
+**Draft range:** Round 1 | big board avg 30.9 (16/23 boards) | R1 mock avg 21.6 (15/19 mocks) | expected slot 26.7 | realistic range Picks 17 to 36
 
-**Stock note:** No declaration logged. Board note: Kiper lists him among the biggest stock risers since August. Consensus No. 37 and WR6, average big board 30.9, average mock 21.6.
+**Stock note:** No declaration logged. Board note: Kiper lists him among the biggest stock risers since August. Consensus No. 37 and WR6, big board avg 30.9 (16/23 boards), R1 mock avg 21.6 (15/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jackson Harris](https://www.espn.com/college-football/player/_/id/5114311/jackson-harris)
@@ -1515,9 +1515,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even-front defensive tackle or odd-front end, best at 3-tech, with alignment range from 2i to situational 7-tech (PFN).
 
-**Draft range:** Round 1 | Avg big board: 42.1 (19 boards) | Avg mock: 23.9 (11 mocks)
+**Draft range:** Round 2 | big board avg 42.1 (19/23 boards) | R1 mock avg 23.9 (11/19 mocks) | expected slot 32.1 | realistic range Picks 20 to 44
 
-**Stock note:** Senior, draft eligible. Consensus No. 38 and DT4, average big board 42.1, average mock 23.9.
+**Stock note:** Senior, draft eligible. Consensus No. 38 and DT4, big board avg 42.1 (19/23 boards), R1 mock avg 23.9 (11/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: A.J. Holmes Jr.](https://www.espn.com/college-football/player/_/id/4702828/aj-holmes-jr)
@@ -1548,9 +1548,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Interchangeable free or strong safety, best in deep zone (WalterFootball).
 
-**Draft range:** Round 2 | Avg big board: 41.1 (18 boards) | Avg mock: 28.5 (2 mocks)
+**Draft range:** Round 2 | big board avg 41.1 (18/23 boards) | R1 mock avg 28.5 (2/19 mocks, thin sample) | expected slot 39.0 | realistic range Picks 29 to 49
 
-**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Foot injury limited him to 2 games in 2026 (Tankathon, ESPN). Consensus No. 39 and S3, average big board 41.1.
+**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Foot injury limited him to 2 games in 2026 (Tankathon, ESPN). Consensus No. 39 and S3, big board avg 41.1 (18/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Brauntae Johnson](https://www.espn.com/college-football/player/_/id/5218506/brauntae-johnson)
@@ -1581,9 +1581,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even-front nose or 3-technique with alignment-diverse power. Blue-chip upside if he grows as an independent pass rusher (PFN); B/R calls a first-round pick a gamble on traits.
 
-**Draft range:** Round 1 | Avg big board: 42.5 (20 boards) | Avg mock: 23.0 (4 mocks)
+**Draft range:** Round 2 | big board avg 42.5 (20/23 boards) | R1 mock avg 23.0 (4/19 mocks) | expected slot 38.1 | realistic range Picks 25 to 51
 
-**Stock note:** Declared Dec 17 (PFN tracker, SI). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 40 and DT5, average big board 42.5, average mock 23.0.
+**Stock note:** Declared Dec 17 (PFN tracker, SI). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 40 and DT5, big board avg 42.5 (20/23 boards), R1 mock avg 23.0 (4/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: David Stone](https://www.espn.com/college-football/player/_/id/5079711/david-stone)
@@ -1614,9 +1614,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Split-field and box safety roles, with big-nickel flexibility (PFN).
 
-**Draft range:** Round 1 | Avg big board: 40.1 (18 boards) | Avg mock: 24.8 (4 mocks)
+**Draft range:** Round 2 | big board avg 40.1 (18/23 boards) | R1 mock avg 24.8 (4/19 mocks) | expected slot 38.9 | realistic range Picks 30 to 48
 
-**Stock note:** Senior, draft eligible. Consensus No. 41 and S4, average big board 40.1, average mock 24.8. Listed 216 pounds on the board; ESPN and Tankathon list 208.
+**Stock note:** Senior, draft eligible. Consensus No. 41 and S4, big board avg 40.1 (18/23 boards), R1 mock avg 24.8 (4/19 mocks). Listed 216 pounds on the board; ESPN and Tankathon list 208.
 
 **Links**
 - Stats: [ESPN player page: Ty Benefield](https://www.espn.com/college-football/player/_/id/5117455/ty-benefield)
@@ -1647,9 +1647,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Cover 3 and two-high defenses where he can fill from depth and take away the middle (B/R).
 
-**Draft range:** Round 2 | Avg big board: 46.2 (15 boards) | Avg mock: 18.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 46.2 (15/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 42.0 | realistic range Picks 31 to 53
 
-**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Consensus No. 42 and S5, average big board 46.2.
+**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Consensus No. 42 and S5, big board avg 46.2 (15/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Kingston Lopa](https://www.espn.com/college-football/player/_/id/5087950/kingston-lopa)
@@ -1680,9 +1680,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Three-level receiver in offenses that scheme touches and use motion. B/R compares his style to Chris Olave.
 
-**Draft range:** Round 2 | Avg big board: 43.2 (13 boards) | Avg mock: 23.5 (2 mocks)
+**Draft range:** Round 2 | big board avg 43.2 (13/23 boards) | R1 mock avg 23.5 (2/19 mocks, thin sample) | expected slot 43.0 | realistic range Picks 29 to 57
 
-**Stock note:** Declared for the 2027 draft (AP, Dec 14; PFN tracker lists Dec 7). Consensus No. 43 and WR7, average big board 43.2.
+**Stock note:** Declared for the 2027 draft (AP, Dec 14; PFN tracker lists Dec 7). Consensus No. 43 and WR7, big board avg 43.2 (13/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Ryan Coleman-Williams](https://www.espn.com/college-football/player/_/id/5141711/ryan-coleman-williams)
@@ -1714,9 +1714,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Boundary receiver and red-zone, catch-point specialist. B/R compares his style to Kenny Golladay.
 
-**Draft range:** Round 1 | Avg big board: 45.0 (19 boards) | Avg mock: 29.0 (3 mocks)
+**Draft range:** Round 2 | big board avg 45.0 (19/23 boards) | R1 mock avg 29.0 (3/19 mocks) | expected slot 42.2 | realistic range Picks 30 to 54
 
-**Stock note:** No declaration logged. Out for the season after surgery to repair a high ankle sprain; expected to resume football activities in early January (AP, citing ESPN, Nov 11). Consensus No. 44 and WR8, average big board 45.0.
+**Stock note:** No declaration logged. Out for the season after surgery to repair a high ankle sprain; expected to resume football activities in early January (AP, citing ESPN, Nov 11). Consensus No. 44 and WR8, big board avg 45.0 (19/23 boards).
 
 **Links**
 - Stats: [ESPN player page: KJ Duff](https://www.espn.com/college-football/player/_/id/5084771/kj-duff)
@@ -1747,9 +1747,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gapping, alignment-versatile nose or 1-tech with impact-starter upside (PFN).
 
-**Draft range:** Round 2 | Avg big board: 43.9 (17 boards) | Avg mock: 30.0 (2 mocks)
+**Draft range:** Round 2 | big board avg 43.9 (17/23 boards) | R1 mock avg 30.0 (2/19 mocks, thin sample) | expected slot 45.0 | realistic range Picks 37 to 53
 
-**Stock note:** Senior, draft eligible. SI (Dec 19) noted a slow start for Oregon's defensive line before Washington showed Day 1 ceiling. Consensus No. 45 and DT6, average big board 43.9. Board lists 6-3, 325; B/R lists 6-6.
+**Stock note:** Senior, draft eligible. SI (Dec 19) noted a slow start for Oregon's defensive line before Washington showed Day 1 ceiling. Consensus No. 45 and DT6, big board avg 43.9 (17/23 boards). Board lists 6-3, 325; B/R lists 6-6.
 
 **Links**
 - Stats: [ESPN player page: A'Mauri Washington](https://www.espn.com/college-football/player/_/id/4899488/amauri-washington)
@@ -1780,9 +1780,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power, inside zone and duo schemes. Tackle experience gives swing value, but guard is likely his best long-term fit (B/R, PFN).
 
-**Draft range:** Round 2 | Avg big board: 37.8 (16 boards) | Avg mock: 31.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 37.8 (16/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 46.0 | realistic range Picks 41 to 51
 
-**Stock note:** Declared for the 2027 draft (SI, citing CBS Sports' Matt Zenitz, Dec 15; PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 46 and OT6, average big board 37.8.
+**Stock note:** Declared for the 2027 draft (SI, citing CBS Sports' Matt Zenitz, Dec 15; PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 46 and OT6, big board avg 37.8 (16/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Cayden Green](https://www.espn.com/college-football/player/_/id/4870727/cayden-green)
@@ -1812,9 +1812,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Starting NFL guard with first-round traits (B/R); cerebral, angle-sound blocker with scheme-diverse starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 44.1 (15 boards) | Avg mock: 24.7 (3 mocks)
+**Draft range:** Round 2 | big board avg 44.1 (15/23 boards) | R1 mock avg 24.7 (3/19 mocks) | expected slot 44.6 | realistic range Picks 36 to 53
 
-**Stock note:** No declaration logged. Junior. Consensus No. 47 and IOL3, average big board 44.1, average mock 24.7. PFN lists 6-4; board and Notre Dame list 6-5, 305.
+**Stock note:** No declaration logged. Junior. Consensus No. 47 and IOL3, big board avg 44.1 (15/23 boards), R1 mock avg 24.7 (3/19 mocks). PFN lists 6-4; board and Notre Dame list 6-5, 305.
 
 **Links**
 - Stats: [ESPN player page: Anthonie Knapp](https://www.espn.com/college-football/player/_/id/5139001/anthonie-knapp)
@@ -1845,9 +1845,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Move tight end in 12 personnel who can work from the slot. B/R compares him to Mark Andrews.
 
-**Draft range:** Round 2 | Avg big board: 48.8 (17 boards) | Avg mock: 32.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 48.8 (17/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 48.0 | realistic range Picks 42 to 54
 
-**Stock note:** No declaration logged. Gobbler Country (Dec 17) reported he will explore his NFL future; no formal declaration found. Consensus No. 48 and TE3, average big board 48.8.
+**Stock note:** No declaration logged. Gobbler Country (Dec 17) reported he will explore his NFL future; no formal declaration found. Consensus No. 48 and TE3, big board avg 48.8 (17/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Luke Reynolds](https://www.espn.com/college-football/player/_/id/5138451/luke-reynolds)
@@ -1877,9 +1877,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Inside zone and duo-heavy offenses. Quality starter potential at left tackle (PFN); B/R projects a rookie starter with above-average upside on the blindside.
 
-**Draft range:** Round 1 | Avg big board: 49.6 (15 boards) | Avg mock: 28.0 (6 mocks)
+**Draft range:** Round 2 | big board avg 49.6 (15/23 boards) | R1 mock avg 28.0 (6/19 mocks) | expected slot 43.4 | realistic range Picks 32 to 55
 
-**Stock note:** Declared Dec 14 (ESPN, PFN tracker). Opted out of the Las Vegas Bowl vs. Ole Miss (Covers bowl tracker). Consensus No. 49 and OT7, average big board 49.6, average mock 28.0.
+**Stock note:** Declared Dec 14 (ESPN, PFN tracker). Opted out of the Las Vegas Bowl vs. Ole Miss (Covers bowl tracker). Consensus No. 49 and OT7, big board avg 49.6 (15/23 boards), R1 mock avg 28.0 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Elijah Paige](https://www.espn.com/college-football/player/_/id/4918438/elijah-paige)
@@ -1909,9 +1909,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd or hybrid fronts as a big edge who sets the edge and pushes the pocket (PFN, B/R).
 
-**Draft range:** Round 1 | Avg big board: 46.8 (14 boards) | Avg mock: 29.3 (3 mocks)
+**Draft range:** Round 2 | big board avg 46.8 (14/23 boards) | R1 mock avg 29.3 (3/19 mocks) | expected slot 47.2 | realistic range Picks 34 to 60
 
-**Stock note:** Declared Dec 14 (PFN tracker, TigerNet). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 50 and EDGE5, average big board 46.8, average mock 29.3.
+**Stock note:** Declared Dec 14 (PFN tracker, TigerNet). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 50 and EDGE5, big board avg 46.8 (14/23 boards), R1 mock avg 29.3 (3/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Will Heldt](https://www.espn.com/college-football/player/_/id/5077977/will-heldt)
@@ -1941,9 +1941,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap and zone runner who creates on his own. Impact-starter upside if healthy, but needs to grow as a three-down back (PFN).
 
-**Draft range:** Round 2 | Avg big board: 49.6 (14 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 49.6 (14/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 51.0 | realistic range Picks 38 to 64
 
-**Stock note:** No declaration logged. Out for the rest of the season after a shoulder injury (ESPN, Nov 12); CBS Sports weighed whether a return to college in 2027 makes sense, but no return has been announced. Consensus No. 51 and RB2, average big board 49.6.
+**Stock note:** No declaration logged. Out for the rest of the season after a shoulder injury (ESPN, Nov 12); CBS Sports weighed whether a return to college in 2027 makes sense, but no return has been announced. Consensus No. 51 and RB2, big board avg 49.6 (14/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Kewan Lacy](https://www.espn.com/college-football/player/_/id/5086388/kewan-lacy)
@@ -1974,9 +1974,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Designated pass rusher in a rotation, similar to Nick Herbig or Donovan Ezeiruaku (B/R).
 
-**Draft range:** Round 2 | Avg big board: 53.0 (16 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 53.0 (16/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 52.0 | realistic range Picks 43 to 61
 
-**Stock note:** Senior, draft eligible. Opted out of the Gator Bowl vs. Auburn for the NFL draft (Covers bowl tracker, Dec 19). Consensus No. 52 and EDGE6, average big board 53.0.
+**Stock note:** Senior, draft eligible. Opted out of the Gator Bowl vs. Auburn for the NFL draft (Covers bowl tracker, Dec 19). Consensus No. 52 and EDGE6, big board avg 53.0 (16/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Clev Lubin](https://www.espn.com/college-football/player/_/id/5082149/clev-lubin)
@@ -2006,9 +2006,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical receiver who can also separate underneath. B/R compares his speed to Jameson Williams.
 
-**Draft range:** Round 2 | Avg big board: 53.7 (14 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 53.7 (14/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 53.0 | realistic range Picks 45 to 61
 
-**Stock note:** No declaration logged. Said in November he plans to play in a bowl game (Heavy, Nov 23). Consensus No. 53 and WR9, average big board 53.7.
+**Stock note:** No declaration logged. Said in November he plans to play in a bowl game (Heavy, Nov 23). Consensus No. 53 and WR9, big board avg 53.7 (14/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Deuce Alexander](https://www.espn.com/college-football/player/_/id/5152158/deuce-alexander)
@@ -2039,9 +2039,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-stuffing defensive tackle in even or hybrid fronts, from shade nose to 3-tech (B/R, PFN). Early rotational piece or lower-tier starter short term (PFN).
 
-**Draft range:** Round 2 | Avg big board: 55.0 (12 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 55.0 (12/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 54.0 | realistic range Picks 45 to 63
 
-**Stock note:** No declaration logged. Junior; PFN notes he could return to school in 2027 to build his stock, but no decision has been announced. Consensus No. 54 and DT7, average big board 55.0.
+**Stock note:** No declaration logged. Junior; PFN notes he could return to school in 2027 to build his stock, but no decision has been announced. Consensus No. 54 and DT7, big board avg 55.0 (12/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Justin Scott](https://www.espn.com/college-football/player/_/id/5079678/justin-scott)
@@ -2071,9 +2071,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Hybrid fronts and wide alignments as a dynamic passing-down rusher, with three-down upside if he adds strength (PFN, B/R).
 
-**Draft range:** Round 2 | Avg big board: 50.4 (15 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 50.4 (15/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 55.0 | realistic range Picks 48 to 62
 
-**Stock note:** Senior, draft eligible. Named in an Ole Miss breach-of-contract lawsuit tied to his transfer (ESPN, July and Sept 2026). Consensus No. 55 and EDGE7, average big board 50.4. ESPN lists 244 pounds; board lists 256.
+**Stock note:** Senior, draft eligible. Named in an Ole Miss breach-of-contract lawsuit tied to his transfer (ESPN, July and Sept 2026). Consensus No. 55 and EDGE7, big board avg 50.4 (15/23 boards). ESPN lists 244 pounds; board lists 256.
 
 **Links**
 - Stats: [ESPN player page: Princewill Umanmielen](https://www.espn.com/college-football/player/_/id/4917971/princewill-umanmielen)
@@ -2104,9 +2104,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Hybrid-front gap penetrator. PFN compares him to David Onyemata.
 
-**Draft range:** Round 2 | Avg big board: 49.4 (13 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 49.4 (13/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 56.0 | realistic range Picks 45 to 67
 
-**Stock note:** Senior, draft eligible. B/R says his stock took a hit with a disappointing 2026. Consensus No. 56 and DT8, average big board 49.4.
+**Stock note:** Senior, draft eligible. B/R says his stock took a hit with a disappointing 2026. Consensus No. 56 and DT8, big board avg 49.4 (13/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Ahmad Moten Sr.](https://www.espn.com/college-football/player/_/id/4916996/ahmad-moten-sr)
@@ -2136,9 +2136,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Stand-up rusher in odd and hybrid fronts. Pass-rush specialist with impact-starter upside if he adds mass (PFN).
 
-**Draft range:** Round 1 | Avg big board: 52.7 (10 boards) | Avg mock: 27.2 (4 mocks)
+**Draft range:** Round 2 | big board avg 52.7 (10/23 boards) | R1 mock avg 27.2 (4/19 mocks) | expected slot 51.7 | realistic range Picks 37 to 66
 
-**Stock note:** No declaration logged. A fan site, LSU Odyssey (about Dec 15), reported he finished contract talks to return for 2027; that is not corroborated by the PFN declarations tracker, and a Yahoo/Roundtable Sports piece (Dec 16) predicted he declares. Treat as unconfirmed. Consensus No. 57 and EDGE8, average big board 52.7, average mock 27.2. ESPN lists 246 pounds; board lists 254.
+**Stock note:** No declaration logged. A fan site, LSU Odyssey (about Dec 15), reported he finished contract talks to return for 2027; that is not corroborated by the PFN declarations tracker, and a Yahoo/Roundtable Sports piece (Dec 16) predicted he declares. Treat as unconfirmed. Consensus No. 57 and EDGE8, big board avg 52.7 (10/23 boards), R1 mock avg 27.2 (4/19 mocks). ESPN lists 246 pounds; board lists 254.
 
 **Links**
 - Stats: [ESPN player page: Jordan Ross](https://www.espn.com/college-football/player/_/id/5112647/jordan-ross)
@@ -2169,9 +2169,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Guard or center projection, with center potentially the cleanest long-term fit (B/R). PFN compares him to Peter Skoronski.
 
-**Draft range:** Round 2 | Avg big board: 54.6 (14 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 54.6 (14/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 58.0 | realistic range Picks 43 to 73
 
-**Stock note:** Senior, draft eligible. Consensus No. 58 and OT8, average big board 54.6.
+**Stock note:** Senior, draft eligible. Consensus No. 58 and OT8, big board avg 54.6 (14/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Carter Smith](https://www.espn.com/college-football/player/_/id/4819239/carter-smith)
@@ -2201,9 +2201,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Developmental tackle on either side, with swing-tackle value now and starter upside if footwork improves (PFN).
 
-**Draft range:** Round 2 | Avg big board: 58.3 (9 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 58.3 (9/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 59.0 | realistic range Picks 46 to 72
 
-**Stock note:** Senior, draft eligible per the board (Texas lists him as a senior). Consensus No. 59 and OT9, average big board 58.3 across 9 boards.
+**Stock note:** Senior, draft eligible per the board (Texas lists him as a senior). Consensus No. 59 and OT9, big board avg 58.3 (9/23 boards) across 9 boards.
 
 **Links**
 - Stats: [ESPN player page: Melvin Siani](https://www.espn.com/college-football/player/_/id/5121994/melvin-siani)
@@ -2233,9 +2233,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Versatile edge in multiple fronts, a complementary rusher and strong run defender. B/R compares him to Kwity Paye or Keion White.
 
-**Draft range:** Round 2 | Avg big board: 49.7 (13 boards) | Avg mock: 24.5 (2 mocks)
+**Draft range:** Round 2 | big board avg 49.7 (13/23 boards) | R1 mock avg 24.5 (2/19 mocks, thin sample) | expected slot 60.0 | realistic range Picks 50 to 70
 
-**Stock note:** Senior, draft eligible. Confirmed his intention to enter the 2027 NFL Draft and will play in the Alamo Bowl (247Sports, Dec 16; SI, Dec 17). Consensus No. 60 and EDGE9, average big board 49.7, average mock 24.5.
+**Stock note:** Senior, draft eligible. Confirmed his intention to enter the 2027 NFL Draft and will play in the Alamo Bowl (247Sports, Dec 16; SI, Dec 17). Consensus No. 60 and EDGE9, big board avg 49.7 (13/23 boards), R1 mock avg 24.5 (2/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Matayo Uiagalelei](https://www.espn.com/college-football/player/_/id/4871052/matayo-uiagalelei)
@@ -2268,9 +2268,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that play single-high or Cover 3 as a center-field safety, with the versatility to play two-high, in the box or in the slot (B/R, NDB).
 
-**Draft range:** Round 2 | Avg big board: 68.3 (12 boards) | Avg mock: 27.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 68.3 (12/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 61.0 | realistic range Picks 44 to 78
 
-**Stock note:** Declared Dec 15, 2026 (PFN tracker; On3). Consensus No. 61 and S6, average big board 68.3, average mock 27.0.
+**Stock note:** Declared Dec 15, 2026 (PFN tracker; On3). Consensus No. 61 and S6, big board avg 68.3 (12/23 boards), R1 mock avg suppressed (1/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Jaylen McClain](https://www.espn.com/college-football/player/_/id/5079518)
@@ -2301,9 +2301,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want an athletic outside corner in Cover 3 or zone-match schemes, with immediate punt return value (B/R).
 
-**Draft range:** Round 2 | Avg big board: 64.9 (11 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 64.9 (11/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 62.0 | realistic range Picks 52 to 72
 
-**Stock note:** Declared Dec 15, 2026, opting out of the bowl game (On3; PFN tracker). Consensus No. 62 and CB5, average big board 64.9, no Round 1 mock average.
+**Stock note:** Declared Dec 15, 2026, opting out of the bowl game (On3; PFN tracker). Consensus No. 62 and CB5, big board avg 64.9 (11/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Vicari Swain](https://www.espn.com/college-football/player/_/id/4921117)
@@ -2334,9 +2334,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that value physicality, intelligence and zone-match instincts in a boundary corner, with some slot flexibility (PFN, B/R).
 
-**Draft range:** Round 2 | Avg big board: 63.6 (12 boards) | Avg mock: 14.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 63.6 (12/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 63.0 | realistic range Picks 46 to 80
 
-**Stock note:** Declared Dec 9, 2026 (PFN tracker). Consensus No. 63 and CB6, average big board 63.6, average mock 14.0.
+**Stock note:** Declared Dec 9, 2026 (PFN tracker). Consensus No. 63 and CB6, big board avg 63.6 (12/23 boards), R1 mock avg suppressed (1/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Zabien Brown](https://www.espn.com/college-football/player/_/id/5079344)
@@ -2367,9 +2367,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want a long, powerful edge who can set the edge and kick inside on passing downs in multiple fronts (PFN).
 
-**Draft range:** Round 2 | Avg big board: 66.4 (11 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 66.4 (11/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 64.0 | realistic range Picks 54 to 74
 
-**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 64 and EDGE10, average big board 66.4, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 64 and EDGE10, big board avg 66.4 (11/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kenyatta Jackson](https://www.espn.com/college-football/player/_/id/5081821)
@@ -2399,9 +2399,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical, play-action passing offenses that use his arm on intermediate and deep throws (NDB); more likely a middle-round pick who develops into a quality backup or spot starter (PFN).
 
-**Draft range:** Round 3 | Avg big board: 68.0 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 68.0 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 65.0 | realistic range Picks 51 to 79
 
-**Stock note:** Senior, draft eligible. Said he will play in the Las Vegas Bowl on Dec 31 before entering the NFL draft (Los Angeles Times, Dec 18, 2026). Listed as a Senior Bowl invitee on the MockPro tracker. Consensus No. 65 and QB7, average big board 68.0, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Said he will play in the Las Vegas Bowl on Dec 31 before entering the NFL draft (Los Angeles Times, Dec 18, 2026). Listed as a Senior Bowl invitee on the MockPro tracker. Consensus No. 65 and QB7, big board avg 68.0 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jayden Maiava](https://www.espn.com/college-football/player/_/id/4685454)
@@ -2431,9 +2431,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want a three-down off-ball linebacker who can blitz from multiple alignments and hold up in zone coverage (PFN, NDB). PFN notes he will turn 23 in September of his rookie season.
 
-**Draft range:** Round 3 | Avg big board: 49.0 (9 boards) | Avg mock: 27.0 (1 mocks)
+**Draft range:** Round 3 | big board avg 49.0 (9/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 66.0 | realistic range Picks 58 to 74
 
-**Stock note:** Senior, draft eligible. Consensus No. 66 and LB3, average big board 49.0, average mock 27.0.
+**Stock note:** Senior, draft eligible. Consensus No. 66 and LB3, big board avg 49.0 (9/23 boards), R1 mock avg suppressed (1/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Samuel Omosigho](https://www.espn.com/college-football/player/_/id/4899483)
@@ -2463,9 +2463,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-first fronts that want a stout tackle who can one-gap or absorb doubles, including nose or shade roles in odd fronts (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 74.6 (10 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 74.6 (10/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 67.0 | realistic range Picks 54 to 80
 
-**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 67 and DT9, average big board 74.6, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 67 and DT9, big board avg 74.6 (10/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Bear Alexander](https://www.espn.com/college-football/player/_/id/4685244)
@@ -2495,9 +2495,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that scheme touches for a big, fast receiver on screens, motion and vertical shots; projects as a dynamic WR2 or WR3 with early-round appeal (PFN, B/R).
 
-**Draft range:** Round 3 | Avg big board: 63.1 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 63.1 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 68.0 | realistic range Picks 56 to 80
 
-**Stock note:** No declaration logged. In mid-December he said he was not ready to turn his attention to the next stage, without indicating a decision (Athlon Sports, Dec 2026). Consensus No. 68 and WR10, average big board 63.1, no Round 1 mock average.
+**Stock note:** No declaration logged. In mid-December he said he was not ready to turn his attention to the next stage, without indicating a decision (Athlon Sports, Dec 2026). Consensus No. 68 and WR10, big board avg 63.1 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Ryan Wingo](https://www.espn.com/college-football/player/_/id/5218633)
@@ -2528,9 +2528,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd and hybrid fronts that want a stand-up pass rusher off the edge (PFN). PFN notes he will be a 23-year-old rookie.
 
-**Draft range:** Round 3 | Avg big board: 53.7 (7 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 53.7 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 69.0 | realistic range Picks 60 to 78
 
-**Stock note:** Senior, draft eligible. Opted out of the Citrus Bowl (On3, Dec 16, 2026) and accepted a Senior Bowl invite (Badgers Wire, Dec 17, 2026). Consensus No. 69 and EDGE11, average big board 53.7, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Opted out of the Citrus Bowl (On3, Dec 16, 2026) and accepted a Senior Bowl invite (Badgers Wire, Dec 17, 2026). Consensus No. 69 and EDGE11, big board avg 53.7 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Sebastian Cheeks](https://www.espn.com/college-football/player/_/id/4685314)
@@ -2561,9 +2561,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want a downhill, run-and-chase linebacker or attacking SAM in a physical front (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 69.4 (9 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 69.4 (9/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 70.0 | realistic range Picks 60 to 80
 
-**Stock note:** No declaration logged. After the regular season he said he would pray on his future and left both options open (Sports Illustrated). Consensus No. 70 and LB4, average big board 69.4, no Round 1 mock average.
+**Stock note:** No declaration logged. After the regular season he said he would pray on his future and left both options open (Sports Illustrated). Consensus No. 70 and LB4, big board avg 69.4 (9/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Sammy Brown](https://www.espn.com/college-football/player/_/id/5079342)
@@ -2594,9 +2594,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power, gap and inside-zone offenses looking for a starting guard, with tackle experience as a backup option (PFN, B/R, NDB).
 
-**Draft range:** Round 3 | Avg big board: 60.6 (10 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 60.6 (10/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 71.0 | realistic range Picks 63 to 79
 
-**Stock note:** No declaration logged. Consensus No. 71 and IOL4, average big board 60.6, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 71 and IOL4, big board avg 60.6 (10/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Austin Siereveld](https://www.espn.com/college-football/player/_/id/4917984)
@@ -2626,9 +2626,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Single-high and quarters zone schemes that ask corners to read the passer from depth (NDB). Public scouting is thinner than for most of this range: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Round 3 | Avg big board: 77.0 (10 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 77.0 (10/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 72.0 | realistic range Picks 59 to 85
 
-**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 72 and CB7, average big board 77.0, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 72 and CB7, big board avg 77.0 (10/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jalen Mayo](https://www.espn.com/college-football/player/_/id/5232344)
@@ -2658,9 +2658,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses looking for an alignment-versatile movement receiver who can play outside or inside and contribute on returns (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 68.2 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 68.2 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 73.0 | realistic range Picks 55 to 91
 
-**Stock note:** Declared Dec 1, 2026, forgoing his final year (Sports Illustrated; PFN tracker). Consensus No. 73 and WR11, average big board 68.2, no Round 1 mock average.
+**Stock note:** Declared Dec 1, 2026, forgoing his final year (Sports Illustrated; PFN tracker). Consensus No. 73 and WR11, big board avg 68.2 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Junior Sherrill](https://www.espn.com/college-football/player/_/id/5078165)
@@ -2690,9 +2690,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread and timing offenses that want a compact slot receiver who creates after the catch, with enough versatility to move around (B/R, NDB).
 
-**Draft range:** Round 3 | Avg big board: 78.6 (9 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 78.6 (9/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 74.0 | realistic range Picks 63 to 85
 
-**Stock note:** Senior, draft eligible. Consensus No. 74 and WR12, average big board 78.6, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 74 and WR12, big board avg 78.6 (9/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Amare Thomas](https://www.espn.com/college-football/player/_/id/5077060)
@@ -2722,9 +2722,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Press-heavy and physical defenses that want a big outside corner who supports the run (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 36.6 (5 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 36.6 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 75.0 | realistic range Picks 67 to 83
 
-**Stock note:** No declaration logged. Consensus No. 75 and CB8, average big board 36.6, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 75 and CB8, big board avg 36.6 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Ify Obidegwu](https://www.espn.com/college-football/player/_/id/5079551)
@@ -2753,9 +2753,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread and motion-heavy passing offenses looking for a movement slot receiver who creates after the catch (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 57.3 (6 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 57.3 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 76.0 | realistic range Picks 71 to 81
 
-**Stock note:** No declaration logged. Reports after the regular-season finale said he was weighing his NFL draft decision (BVM Sports, Nov 29, 2026). Consensus No. 76 and WR13, average big board 57.3, no Round 1 mock average.
+**Stock note:** No declaration logged. Reports after the regular-season finale said he was weighing his NFL draft decision (BVM Sports, Nov 29, 2026). Consensus No. 76 and WR13, big board avg 57.3 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Wyatt Young](https://www.espn.com/college-football/player/_/id/5148787)
@@ -2784,9 +2784,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want a fast, mirroring boundary corner in soft press or off coverage, with some nickel flexibility (B/R).
 
-**Draft range:** Round 3 | Avg big board: 54.4 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 54.4 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 77.0 | realistic range Picks 67 to 87
 
-**Stock note:** Declared Dec 16, 2026 (On3; Onward State). Listed with a Senior Bowl tag on the MockPro tracker. Consensus No. 77 and CB9, average big board 54.4, no Round 1 mock average.
+**Stock note:** Declared Dec 16, 2026 (On3; Onward State). Listed with a Senior Bowl tag on the MockPro tracker. Consensus No. 77 and CB9, big board avg 54.4 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Audavion Collins](https://www.espn.com/college-football/player/_/id/4837460)
@@ -2817,9 +2817,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap, power and inside-zone run schemes that let a guard work square and move people, with some center potential (PFN, B/R).
 
-**Draft range:** Round 3 | Avg big board: 87.9 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 87.9 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 78.0 | realistic range Picks 64 to 92
 
-**Stock note:** Declared for the 2027 NFL draft, announced on social media around Dec 18, 2026 (247Sports). Consensus No. 78 and IOL5, average big board 87.9, no Round 1 mock average.
+**Stock note:** Declared for the 2027 NFL draft, announced on social media around Dec 18, 2026 (247Sports). Consensus No. 78 and IOL5, big board avg 87.9 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Evan Tengesdahl](https://www.espn.com/college-football/player/_/id/4910957)
@@ -2850,9 +2850,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Four-man fronts that want a long edge who can set the edge, with alignment flexibility across the front (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 64.9 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 64.9 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 79.0 | realistic range Picks 69 to 89
 
-**Stock note:** Status conflict: the consensus board lists Declared (Dec 10, 2026), but on Dec 15, 2026 Rhodes posted that he had decided to be in college for another year, without saying where (SI, Best of Arkansas Sports). MockPro lists him as returning to school. Consensus No. 79 and EDGE12, average big board 64.9, no Round 1 mock average.
+**Stock note:** Status conflict: the consensus board lists Declared (Dec 10, 2026), but on Dec 15, 2026 Rhodes posted that he had decided to be in college for another year, without saying where (SI, Best of Arkansas Sports). MockPro lists him as returning to school. Consensus No. 79 and EDGE12, big board avg 64.9 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Quincy Rhodes Jr.](https://www.espn.com/college-football/player/_/id/4918136)
@@ -2883,9 +2883,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses looking for a dynamic movement receiver who can threaten all three levels once his hands and strength catch up (PFN).
 
-**Draft range:** Round 3 | Avg big board: 86.8 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 86.8 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 80.0 | realistic range Picks 64 to 96
 
-**Stock note:** No declaration logged. The Clemson Insider reported Wesco is expected to return to Clemson next season (via Roundtable, Nov 2026); no player announcement was found. Consensus No. 80 and WR14, average big board 86.8, no Round 1 mock average.
+**Stock note:** No declaration logged. The Clemson Insider reported Wesco is expected to return to Clemson next season (via Roundtable, Nov 2026); no player announcement was found. Consensus No. 80 and WR14, big board avg 86.8 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Bryant Wesco](https://www.espn.com/college-football/player/_/id/5112674)
@@ -2915,9 +2915,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy rushing offenses that want an explosive one-cut runner, with gap-scheme production too (B/R, NDB).
 
-**Draft range:** Round 3 | Avg big board: 91.3 (7 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 91.3 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 81.0 | realistic range Picks 63 to 99
 
-**Stock note:** No declaration logged. Consensus No. 81 and RB3, average big board 91.3, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 81 and RB3, big board avg 91.3 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Nate Frazier](https://www.espn.com/college-football/player/_/id/5084047)
@@ -2948,9 +2948,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want an explosive space player, often as the big-play half of a two-back rotation (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 88.6 (7 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 88.6 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 82.0 | realistic range Picks 64 to 100
 
-**Stock note:** No declaration logged. Underwent successful ACL surgery and will decide on Jan 3, 2027 whether to return or declare; projected recovery is six to eight months (247Sports, Dec 19, 2026, citing ESPN). Consensus No. 82 and RB4, average big board 88.6, no Round 1 mock average.
+**Stock note:** No declaration logged. Underwent successful ACL surgery and will decide on Jan 3, 2027 whether to return or declare; projected recovery is six to eight months (247Sports, Dec 19, 2026, citing ESPN). Consensus No. 82 and RB4, big board avg 88.6 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Isaac Brown](https://www.espn.com/college-football/player/_/id/5079349)
@@ -2980,9 +2980,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone and power run schemes that want a road-grading blocker; if pass-set angles and hand use do not improve, guard may be the better long-term spot (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 86.0 (9 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 86.0 (9/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 83.0 | realistic range Picks 67 to 99
 
-**Stock note:** No declaration logged. Consensus No. 83 and OT10, average big board 86.0, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 83 and OT10, big board avg 86.0 (9/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Samson Okunlola](https://www.espn.com/college-football/player/_/id/4870875)
@@ -3012,9 +3012,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want a dynamic WILL linebacker or overhang defender who can cover, blitz and chase in space (PFN).
 
-**Draft range:** Round 3 | Avg big board: 78.8 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 78.8 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 84.0 | realistic range Picks 72 to 96
 
-**Stock note:** Senior, draft eligible. Consensus No. 84 and LB5, average big board 78.8, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 84 and LB5, big board avg 78.8 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Rasheem Biles](https://www.espn.com/college-football/player/_/id/4922981)
@@ -3045,9 +3045,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that bet on athletic traits in a long corner who can play press, off-man or zone (PFN). Public scouting is limited: NFL Draft Buzz had no profile, so traits come from PFN.
 
-**Draft range:** Round 3 | Avg big board: 83.9 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 83.9 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 85.0 | realistic range Picks 72 to 98
 
-**Stock note:** Senior, draft eligible. Consensus No. 85 and CB10, average big board 83.9, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 85 and CB10, big board avg 83.9 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: DJ McKinney](https://www.espn.com/college-football/player/_/id/4707184)
@@ -3076,9 +3076,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Multiple fronts that can move a long, powerful lineman between end and interior alignments (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 81.0 (7 boards) | Avg mock: 28.0 (1 mocks)
+**Draft range:** Round 3 | big board avg 81.0 (7/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 86.0 | realistic range Picks 76 to 96
 
-**Stock note:** Senior, draft eligible. Accepted a Senior Bowl invitation (On3, Dec 11, 2026). Consensus No. 86 and EDGE13, average big board 81.0, average mock 28.0.
+**Stock note:** Senior, draft eligible. Accepted a Senior Bowl invitation (On3, Dec 11, 2026). Consensus No. 86 and EDGE13, big board avg 81.0 (7/23 boards), R1 mock avg suppressed (1/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Emmanuel Oyebadejo](https://www.espn.com/college-football/player/_/id/5226569)
@@ -3108,9 +3108,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy defenses looking for a fast, physical outside corner (PFN). Public scouting is limited: NFL Draft Buzz had no profile, so traits come from PFN.
 
-**Draft range:** Round 3 | Avg big board: 103.3 (6 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 103.3 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 87.0 | realistic range Picks 61 to 113
 
-**Stock note:** No declaration logged. Consensus No. 87 and CB11, average big board 103.3, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 87 and CB11, big board avg 103.3 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jett Jefferson](https://www.espn.com/college-football/player/_/id/5294647)
@@ -3137,9 +3137,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Stand-up, odd-front looks and attacking fronts that let him rush from width as a pass-rush specialist (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 87.2 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 87.2 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 88.0 | realistic range Picks 69 to 107
 
-**Stock note:** No declaration logged. Consensus No. 88 and EDGE14, average big board 87.2, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 88 and EDGE14, big board avg 87.2 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: John Henry Daley](https://www.espn.com/college-football/player/_/id/5160962)
@@ -3168,9 +3168,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy defenses, especially Cover 3, that want a long outside corner, with some nickel flexibility (B/R).
 
-**Draft range:** Round 3 | Avg big board: 84.8 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 84.8 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 89.0 | realistic range Picks 78 to 100
 
-**Stock note:** No declaration logged. Consensus No. 89 and CB12, average big board 84.8, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 89 and CB12, big board avg 84.8 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jyaire Hill](https://www.espn.com/college-football/player/_/id/4918449)
@@ -3200,9 +3200,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-stopping defensive lines that want a space-eating tackle in the A or B gap (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz. Pending Senior Bowl/Combine evaluation for athletic testing.
 
-**Draft range:** Round 3 | Avg big board: 126.4 (5 boards) | Avg mock: 15.0 (1 mocks)
+**Draft range:** Round 3 | big board avg 126.4 (5/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 90.0 | realistic range Picks 56 to 124
 
-**Stock note:** Senior, draft eligible. Consensus No. 90 and DT10, average big board 126.4, average mock 15.0.
+**Stock note:** Senior, draft eligible. Consensus No. 90 and DT10, big board avg 126.4 (5/23 boards), R1 mock avg suppressed (1/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Jordan Hall](https://www.espn.com/college-football/player/_/id/4870779)
@@ -3231,9 +3231,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Scheme-versatile fronts looking for a long, powerful interior lineman who can rush from inside alignments (PFN).
 
-**Draft range:** Round 3 | Avg big board: 79.7 (7 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 79.7 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 91.0 | realistic range Picks 82 to 100
 
-**Stock note:** No declaration logged. Consensus No. 91 and DT11, average big board 79.7, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 91 and DT11, big board avg 79.7 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Tavion Gadson](https://www.espn.com/college-football/player/_/id/5065596)
@@ -3262,9 +3262,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy offenses that lean on a press-and-go runner and second-level creator, with three-down value as a receiver (PFN).
 
-**Draft range:** Round 3 | Avg big board: 72.5 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 72.5 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 92.0 | realistic range Picks 84 to 100
 
-**Stock note:** No declaration logged. The Athletic's Nick Baumgardner noted Parker is now on the early-decision radar after a strong junior year (via Heavy.com, Dec 2026). Reported fully healthy heading into the playoff (Salt Lake Tribune, Dec 19, 2026). Consensus No. 92 and RB5, average big board 72.5, no Round 1 mock average.
+**Stock note:** No declaration logged. The Athletic's Nick Baumgardner noted Parker is now on the early-decision radar after a strong junior year (via Heavy.com, Dec 2026). Reported fully healthy heading into the playoff (Salt Lake Tribune, Dec 19, 2026). Consensus No. 92 and RB5, big board avg 72.5 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Wayshawn Parker](https://www.espn.com/college-football/player/_/id/5173431)
@@ -3294,9 +3294,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want a weakside linebacker who can blitz, cover and run sideline to sideline (NDB).
 
-**Draft range:** Round 3 | Avg big board: 75.2 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 75.2 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 93.0 | realistic range Picks 84 to 102
 
-**Stock note:** Declared Dec 14, 2026 (Onward State; PFN tracker). Consensus No. 93 and LB6, average big board 75.2, no Round 1 mock average.
+**Stock note:** Declared Dec 14, 2026 (Onward State; PFN tracker). Consensus No. 93 and LB6, big board avg 75.2 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Tony Rojas](https://www.espn.com/college-football/player/_/id/4918098)
@@ -3326,9 +3326,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd and hybrid fronts that want a stand-up, wide-alignment pass rusher in a rotational role (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 80.8 (6 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 80.8 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 94.0 | realistic range Picks 80 to 108
 
-**Stock note:** Senior, draft eligible. PFN notes he has eligibility to return for one more season; no decision found. Consensus No. 94 and EDGE15, average big board 80.8, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. PFN notes he has eligibility to return for one more season; no decision found. Consensus No. 94 and EDGE15, big board avg 80.8 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Damon Wilson Jr.](https://www.espn.com/college-football/player/_/id/4871089)
@@ -3358,9 +3358,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Guard with tackle versatility, better in condensed space; zone run schemes suit his ability to win position and seal the backside (B/R, NDB).
 
-**Draft range:** Round 3 | Avg big board: 87.2 (5 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 87.2 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 95.0 | realistic range Picks 76 to 114
 
-**Stock note:** Senior, draft eligible. Consensus No. 95 and OT11, average big board 87.2, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 95 and OT11, big board avg 87.2 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Earnest Greene](https://www.espn.com/college-football/player/_/id/4685360)
@@ -3390,9 +3390,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Pass-heavy offenses looking for an athletic developmental tackle, with experience at both tackle spots and guard (PFN, NDB).
 
-**Draft range:** Round 3 | Avg big board: 87.1 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 87.1 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 96.0 | realistic range Picks 85 to 107
 
-**Stock note:** Senior, draft eligible. Consensus No. 96 and OT12, average big board 87.1, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 96 and OT12, big board avg 87.1 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Niki Prongos](https://www.espn.com/college-football/player/_/id/5086031)
@@ -3422,9 +3422,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Split-safety defenses that want a strong safety, or Cover 1 and Cover 3 teams that want a box defender (PFN).
 
-**Draft range:** Round 3 | Avg big board: 90.6 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 90.6 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 97.0 | realistic range Picks 81 to 113
 
-**Stock note:** Senior, draft eligible. Decision not formally announced: after Alabama's Gasparilla Bowl win on Dec 18, 2026, coverage described him as playing his final game at Alabama and said he is widely expected to declare for the 2027 NFL Draft (Saturday Down South, SI). Earlier reports had floated a fifth-season return. Consensus No. 97 and S7, average big board 90.6, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Decision not formally announced: after Alabama's Gasparilla Bowl win on Dec 18, 2026, coverage described him as playing his final game at Alabama and said he is widely expected to declare for the 2027 NFL Draft (Saturday Down South, SI). Earlier reports had floated a fifth-season return. Consensus No. 97 and S7, big board avg 90.6 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Bray Hubbard](https://www.espn.com/college-football/player/_/id/5077638)
@@ -3455,9 +3455,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap, duo and power-heavy offenses looking for a physical starting center (PFN).
 
-**Draft range:** Round 3 | Avg big board: 95.4 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 95.4 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 98.0 | realistic range Picks 89 to 107
 
-**Stock note:** Senior, draft eligible. Consensus No. 98 and IOL6, average big board 95.4, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 98 and IOL6, big board avg 95.4 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Iapani Laloulu](https://www.espn.com/college-football/player/_/id/4870845)
@@ -3486,9 +3486,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power and gap schemes that let him play square in tight space; guard is a cleaner projection for some evaluators, though he has the athleticism to compete at tackle (B/R, PFN).
 
-**Draft range:** Round 3 | Avg big board: 93.8 (8 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 93.8 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 99.0 | realistic range Picks 86 to 112
 
-**Stock note:** Declared Dec 15, 2026, opting out of the bowl game and out of eligibility (On3; PFN tracker). Consensus No. 99 and OT13, average big board 93.8, no Round 1 mock average.
+**Stock note:** Declared Dec 15, 2026, opting out of the bowl game and out of eligibility (On3; PFN tracker). Consensus No. 99 and OT13, big board avg 93.8 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jacarrius Peak](https://www.espn.com/college-football/player/_/id/4911915)
@@ -3519,9 +3519,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Boundary-first but scheme-versatile cover corner who can play press-man, off-man and zone (PFN).
 
-**Draft range:** Round 3 | Avg big board: 98.2 (6 boards) | Avg mock: N/A
+**Draft range:** Round 3 | big board avg 98.2 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 100.0 | realistic range Picks 84 to 116
 
-**Stock note:** Senior, draft eligible. Consensus No. 100 and CB13, average big board 98.2, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 100 and CB13, big board avg 98.2 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kayin Lee](https://www.espn.com/college-football/player/_/id/4870855)
@@ -3550,9 +3550,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-based offenses that ask centers to reach and climb (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 72.1 (7 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 72.1 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 101.0 | realistic range Picks 85 to 117
 
-**Stock note:** No declaration logged. Consensus No. 101 and IOL7, average big board 72.1, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 101 and IOL7, big board avg 72.1 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Anthony Boswell](https://www.espn.com/college-football/player/_/id/5219097)
@@ -3582,9 +3582,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams that want a hybrid nickel or dime defender with man and zone versatility and box toughness (PFN, NDB).
 
-**Draft range:** Rounds 4-5 | Avg big board: 96.9 (8 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 96.9 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 102.0 | realistic range Picks 90 to 114
 
-**Stock note:** No declaration logged. Consensus No. 102 and S8, average big board 96.9, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 102 and S8, big board avg 96.9 (8/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Zach Lutmer](https://www.espn.com/college-football/player/_/id/5067875)
@@ -3613,9 +3613,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy schemes looking for a high-floor outside corner with two-phase value (PFN).
 
-**Draft range:** Rounds 4-5 | Avg big board: 85.4 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 85.4 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 103.0 | realistic range Picks 88 to 118
 
-**Stock note:** Senior, draft eligible. Consensus No. 103 and CB14, average big board 85.4, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 103 and CB14, big board avg 85.4 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jamari Sharpe](https://www.espn.com/college-football/player/_/id/4881031)
@@ -3644,9 +3644,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Off-man and zone-heavy schemes looking for a corner who can play outside or in the nickel (PFN).
 
-**Draft range:** Rounds 4-5 | Avg big board: 98.3 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 98.3 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 104.0 | realistic range Picks 89 to 119
 
-**Stock note:** No declaration logged. Out for the remainder of the 2026 season (WOWT, Nov 16, 2026). Consensus No. 104 and CB15, average big board 98.3, no Round 1 mock average.
+**Stock note:** No declaration logged. Out for the remainder of the 2026 season (WOWT, Nov 16, 2026). Consensus No. 104 and CB15, big board avg 98.3 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Andrew Marshall](https://www.espn.com/college-football/player/_/id/5165110)
@@ -3676,9 +3676,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap, power and inside-zone offenses looking for an early-down volume back (PFN, NDB).
 
-**Draft range:** Rounds 4-5 | Avg big board: 76.2 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 76.2 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 105.0 | realistic range Picks 84 to 126
 
-**Stock note:** No declaration logged. Consensus No. 105 and RB6, average big board 76.2, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 105 and RB6, big board avg 76.2 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Ahmad Hardy](https://www.espn.com/college-football/player/_/id/5197065)
@@ -3708,9 +3708,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd and hybrid fronts that want a powerful edge who sets the edge and pushes the pocket (PFN).
 
-**Draft range:** Rounds 4-5 | Avg big board: 100.7 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 100.7 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 106.0 | realistic range Picks 87 to 125
 
-**Stock note:** Senior, draft eligible. Season-ending knee injury in November 2026 (On3). Consensus No. 106 and EDGE16, average big board 100.7, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Season-ending knee injury in November 2026 (On3). Consensus No. 106 and EDGE16, big board avg 100.7 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Teitum Tuioti](https://www.espn.com/college-football/player/_/id/4871005)
@@ -3740,9 +3740,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Motion-heavy spread offenses that want a movement slot receiver who stresses defenses horizontally and vertically (PFN, NDB).
 
-**Draft range:** Rounds 4-5 | Avg big board: 99.4 (7 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 99.4 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 107.0 | realistic range Picks 92 to 122
 
-**Stock note:** No declaration logged. A Dec 17 story asked whether an Instagram post of the 2027 schedule hinted at a return, without confirmation (Aggies Wire). Consensus No. 107 and WR15, average big board 99.4, no Round 1 mock average.
+**Stock note:** No declaration logged. A Dec 17 story asked whether an Instagram post of the 2027 schedule hinted at a return, without confirmation (Aggies Wire). Consensus No. 107 and WR15, big board avg 99.4 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Mario Craver](https://www.espn.com/college-football/player/_/id/5079345)
@@ -3772,9 +3772,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd and hybrid fronts that can use an alignment-diverse lineman to set the edge early and rush inside on passing downs (PFN).
 
-**Draft range:** Rounds 4-5 | Avg big board: 78.4 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 78.4 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 108.0 | realistic range Picks 96 to 120
 
-**Stock note:** Declared Dec 10, 2026 (PFN tracker; Annenberg Media). Consensus No. 108 and DT12, average big board 78.4, no Round 1 mock average.
+**Stock note:** Declared Dec 10, 2026 (PFN tracker; Annenberg Media). Consensus No. 108 and DT12, big board avg 78.4 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jide Abasiri](https://www.espn.com/college-football/player/_/id/5138455)
@@ -3804,9 +3804,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Pass-first offenses looking for a long left tackle who protects the blind side (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 98.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 98.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 109.0 | realistic range Picks 89 to 129
 
-**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 109 and OT14, average big board 98.0, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 109 and OT14, big board avg 98.0 (4/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Howard Sampson](https://www.espn.com/college-football/player/_/id/4917335)
@@ -3835,9 +3835,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Timing-based and West Coast style offenses that reward precise route depth and spacing (NDB, B/R).
 
-**Draft range:** Rounds 4-5 | Avg big board: 114.9 (7 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 114.9 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 110.0 | realistic range Picks 92 to 128
 
-**Stock note:** Senior, draft eligible. Consensus No. 110 and WR16, average big board 114.9, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 110 and WR16, big board avg 114.9 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Cooper Barkate](https://www.espn.com/college-football/player/_/id/4804878)
@@ -3867,9 +3867,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap and downhill run schemes that ask guards to down-block and drive (NDB, B/R).
 
-**Draft range:** Rounds 4-5 | Avg big board: 98.8 (5 boards) | Avg mock: 31.0 (1 mocks)
+**Draft range:** Rounds 4-5 | big board avg 98.8 (5/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 111.0 | realistic range Picks 97 to 125
 
-**Stock note:** Senior, draft eligible. Consensus No. 111 and IOL8, average big board 98.8, average mock 31.0.
+**Stock note:** Senior, draft eligible. Consensus No. 111 and IOL8, big board avg 98.8 (5/23 boards), R1 mock avg suppressed (1/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Luke Montgomery](https://www.espn.com/college-football/player/_/id/4870946)
@@ -3899,9 +3899,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that scheme touches for a move tight end and ask him to create after the catch (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 109.0 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 109.0 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 112.0 | realistic range Picks 93 to 131
 
-**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 112 and TE4, average big board 109.0, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Listed as a Senior Bowl invitee on the MockPro declarations tracker. Consensus No. 112 and TE4, big board avg 109.0 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Terrance Carter](https://www.espn.com/college-football/player/_/id/4867887)
@@ -3930,9 +3930,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Press-man defenses looking for a young, fast boundary corner with developmental upside (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 102.2 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 102.2 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 113.0 | realistic range Picks 94 to 132
 
-**Stock note:** No declaration logged. Consensus No. 113 and CB16, average big board 102.2, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 113 and CB16, big board avg 102.2 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: OJ Frederique Jr.](https://www.espn.com/college-football/player/_/id/5226976)
@@ -3962,9 +3962,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Multiple fronts that ask linebackers to read keys and come downhill against the run (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 86.8 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 86.8 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 114.0 | realistic range Picks 96 to 132
 
-**Stock note:** Declared Dec 15, 2026, opting out of the bowl game with two years of eligibility left (On3; PFN tracker). Consensus No. 114 and LB7, average big board 86.8, no Round 1 mock average.
+**Stock note:** Declared Dec 15, 2026, opting out of the bowl game with two years of eligibility left (On3; PFN tracker). Consensus No. 114 and LB7, big board avg 86.8 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Fred Johnson](https://www.espn.com/college-football/player/_/id/5147146)
@@ -3994,9 +3994,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that want a quick, shifty slot receiver (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 103.4 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 103.4 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 115.0 | realistic range Picks 101 to 129
 
-**Stock note:** Senior, draft eligible. A Dec 12 headline about a career decision referred to a sponsorship, not a draft decision; no draft decision found. Consensus No. 115 and WR17, average big board 103.4, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. A Dec 12 headline about a career decision referred to a sponsorship, not a draft decision; no draft decision found. Consensus No. 115 and WR17, big board avg 103.4 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jordan Faison](https://www.espn.com/college-football/player/_/id/5150424)
@@ -4025,9 +4025,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap, duo and zone rushing offenses looking for a physical volume back and potential impact starter (PFN, NDB).
 
-**Draft range:** Rounds 4-5 | Avg big board: 103.7 (7 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 103.7 (7/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 116.0 | realistic range Picks 100 to 132
 
-**Stock note:** Senior, draft eligible. Reports in late November discussed whether he would return in 2027 or enter the draft (Deseret News); no decision found. Consensus No. 116 and RB7, average big board 103.7, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Reports in late November discussed whether he would return in 2027 or enter the draft (Deseret News); no decision found. Consensus No. 116 and RB7, big board avg 103.7 (7/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: LJ Martin](https://www.espn.com/college-football/player/_/id/4918126)
@@ -4057,9 +4057,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Off-man and zone schemes that let a corner read the quarterback and drive on the ball (B/R).
 
-**Draft range:** Rounds 4-5 | Avg big board: 92.7 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 92.7 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 117.0 | realistic range Picks 105 to 129
 
-**Stock note:** Senior, draft eligible. Consensus No. 117 and CB17, average big board 92.7, no Round 1 mock average.
+**Stock note:** Senior, draft eligible. Consensus No. 117 and CB17, big board avg 92.7 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Brice Pollock](https://www.espn.com/college-football/player/_/id/5075540)
@@ -4089,9 +4089,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Tight end-friendly offenses that move the tight end around the formation and feature him as a receiver (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 126.8 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 126.8 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 118.0 | realistic range Picks 97 to 139
 
-**Stock note:** No declaration logged. Consensus No. 118 and TE5, average big board 126.8, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 118 and TE5, big board avg 126.8 (6/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Willie Rodriguez](https://www.espn.com/college-football/player/_/id/5136838)
@@ -4120,9 +4120,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even fronts that want a strong edge who can set the edge and win with power (NDB). Public scouting is limited: PFN and B/R had no written report, so traits come from NFL Draft Buzz.
 
-**Draft range:** Rounds 4-5 | Avg big board: 75.2 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 75.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 119.0 | realistic range Picks 105 to 133
 
-**Stock note:** No declaration logged. Consensus No. 119 and EDGE17, average big board 75.2, no Round 1 mock average.
+**Stock note:** No declaration logged. Consensus No. 119 and EDGE17, big board avg 75.2 (4/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Sahir West](https://www.espn.com/college-football/player/_/id/5197086)
@@ -4151,9 +4151,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that move an athletic tight end around the formation to create mismatches (B/R).
 
-**Draft range:** Rounds 4-5 | Avg big board: 126.6 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 126.6 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 120.0 | realistic range Picks 99 to 141
 
-**Stock note:** No declaration logged. Stories in December examined his draft decision, and no announcement was found. Consensus No. 120 and TE6, average big board 126.6, no Round 1 mock average.
+**Stock note:** No declaration logged. Stories in December examined his draft decision, and no announcement was found. Consensus No. 120 and TE6, big board avg 126.6 (5/23 boards), no R1 mock avg (0/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jelani Thurman](https://www.espn.com/college-football/player/_/id/4871039)
@@ -4185,7 +4185,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Teams looking for experienced swing tackle depth on the right side, where hand craft and length can cover for average range.
 
-**Draft range:** Rounds 4-5 | Avg big board: 125.8 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 125.8 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 121.0 | realistic range Picks 104 to 138
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 121.
 
@@ -4216,9 +4216,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a physical movement receiver who can work all three levels and win contested throws.
 
-**Draft range:** Rounds 4-5 | Avg big board: 85.8 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 85.8 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 122.0 | realistic range Picks 112 to 132
 
-**Stock note:** Senior, draft eligible. Consensus No. 122, average big board 85.8 across 5 boards.
+**Stock note:** Senior, draft eligible. Consensus No. 122, big board avg 85.8 (5/23 boards) across 5 boards.
 
 **Links**
 - Stats: [ESPN player page: Omarion Miller](https://www.espn.com/college-football/player/_/id/4870850/omarion-miller)
@@ -4247,7 +4247,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Two-high and split-safety defenses that want an athletic, ball-hawking safety who can rotate into man coverage.
 
-**Draft range:** Rounds 4-5 | Avg big board: 110.8 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 110.8 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 123.0 | realistic range Picks 102 to 144
 
 **Stock note:** Junior, no declaration logged. Consensus No. 123.
 
@@ -4278,7 +4278,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd-front and hybrid fronts that want long, bendy stand-up rushers who can drop into short zones.
 
-**Draft range:** Rounds 4-5 | Avg big board: 122.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 122.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 124.0 | realistic range Picks 104 to 144
 
 **Stock note:** Senior, draft eligible. Consensus No. 124.
 
@@ -4308,7 +4308,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Passing-down designated rushers in multiple fronts that use twists and line games, with special teams as an early path to snaps.
 
-**Draft range:** Rounds 4-5 | Avg big board: 117.8 (8 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 117.8 (8/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 125.0 | realistic range Picks 104 to 146
 
 **Stock note:** Senior, draft eligible. Consensus No. 125, counted on 8 big boards.
 
@@ -4339,7 +4339,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread and timing offenses that want a slot receiver who separates underneath and turns short throws into chunk gains.
 
-**Draft range:** Rounds 4-5 | Avg big board: 124.8 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 124.8 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 126.0 | realistic range Picks 104 to 148
 
 **Stock note:** Senior, draft eligible. Consensus No. 126.
 
@@ -4369,7 +4369,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a box or nickel-flex safety who can match up in man coverage and set the tone against the run.
 
-**Draft range:** Rounds 4-5 | Avg big board: 115.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 115.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 127.0 | realistic range Picks 107 to 147
 
 **Stock note:** Senior, draft eligible. Consensus No. 127.
 
@@ -4401,7 +4401,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Coverage-oriented linebacker rooms that want a SAM/WILL type who can carry seams and play zone, with special teams as an early role.
 
-**Draft range:** Rounds 4-5 | Avg big board: 124.0 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 124.0 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 128.0 | realistic range Picks 104 to 152
 
 **Stock note:** Declared for the 2027 draft on Dec 3, 2026 (PFN declarations tracker). Consensus No. 128.
 
@@ -4433,7 +4433,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy secondaries that value speed and tackling versatility and can develop a corner-safety tweener.
 
-**Draft range:** Rounds 4-5 | Avg big board: 131.6 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 131.6 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 129.0 | realistic range Picks 104 to 154
 
 **Stock note:** Redshirt junior, no declaration logged. Consensus No. 129.
 
@@ -4463,7 +4463,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-running offenses that want a patient one-cut back with breakaway speed.
 
-**Draft range:** Rounds 4-5 | Avg big board: 135.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 135.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 130.0 | realistic range Picks 112 to 148
 
 **Stock note:** Junior, no declaration logged. Consensus No. 130.
 
@@ -4494,9 +4494,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power and gap-scheme offenses that want a physical run-blocking tackle, with guard as a fallback.
 
-**Draft range:** Rounds 4-5 | Avg big board: 95.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 95.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 131.0 | realistic range Picks 107 to 155
 
-**Stock note:** Junior, no declaration logged. A Nov 30, 2026 A to Z Sports portal column said the writer expected him back at Notre Dame, but no official return has been announced. Consensus No. 131, average big board 95.0.
+**Stock note:** Junior, no declaration logged. A Nov 30, 2026 A to Z Sports portal column said the writer expected him back at Notre Dame, but no official return has been announced. Consensus No. 131, big board avg 95.0 (4/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Guerby Lambert](https://www.espn.com/college-football/player/_/id/5079559/guerby-lambert)
@@ -4525,7 +4525,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that use 12 personnel and want an F tight end who can detach into the slot and threaten seams.
 
-**Draft range:** Rounds 4-5 | Avg big board: 149.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 149.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 132.0 | realistic range Picks 101 to 163
 
 **Stock note:** Senior, draft eligible. Consensus No. 132.
 
@@ -4555,7 +4555,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Play-action and RPO-heavy offenses that use designed quarterback runs and vertical shots.
 
-**Draft range:** Rounds 4-5 | Avg big board: 108.6 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 108.6 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 133.0 | realistic range Picks 121 to 145
 
 **Stock note:** Senior, draft eligible. A gambling scandal and NCAA eligibility battle kept him out of 2026, the NFL denied his supplemental draft request, and he accepted a Senior Bowl invite on Dec 1, 2026 (PFN; ESPN; PFN declarations tracker). Consensus No. 133.
 
@@ -4586,7 +4586,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gap, penetrating fronts that want a 3-technique with slant versatility.
 
-**Draft range:** Rounds 4-5 | Avg big board: 123.2 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 123.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 134.0 | realistic range Picks 118 to 150
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 134.
 
@@ -4617,7 +4617,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Inside-zone and gap-scheme offenses that want a physical committee back for early downs and short yardage.
 
-**Draft range:** Rounds 4-5 | Avg big board: 128.2 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 128.2 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 135.0 | realistic range Picks 121 to 149
 
 **Stock note:** Senior, draft eligible. Returned to Miami for 2026 after postponing NFL draft plans (ESPN, Dec 23, 2025). Consensus No. 135.
 
@@ -4649,7 +4649,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical passing offenses that want a big outside field-stretcher who wins at the catch point.
 
-**Draft range:** Rounds 4-5 | Avg big board: 161.8 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 161.8 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 136.0 | realistic range Picks 112 to 160
 
 **Stock note:** Senior, draft eligible. Consensus No. 136.
 
@@ -4679,7 +4679,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gap fronts that want a quick interior penetrator for passing downs.
 
-**Draft range:** Rounds 4-5 | Avg big board: 141.2 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 141.2 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 137.0 | realistic range Picks 120 to 154
 
 **Stock note:** Senior, draft eligible. Consensus No. 137.
 
@@ -4709,7 +4709,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Split-safety and robber-heavy defenses that want a physical, instinctive safety closer to the line.
 
-**Draft range:** Rounds 4-5 | Avg big board: 135.2 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 135.2 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 138.0 | realistic range Picks 108 to 168
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 138.
 
@@ -4739,7 +4739,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap and inside-zone offenses that want a stout, smart center who anchors well in pass protection.
 
-**Draft range:** Rounds 4-5 | Avg big board: 160.2 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 160.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 139.0 | realistic range Picks 118 to 160
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 139.
 
@@ -4770,7 +4770,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Athletic, versatile off-ball linebackers for 4-3 MIKE or WILL roles that value range and blitzing.
 
-**Draft range:** Rounds 4-5 | Avg big board: 137.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 137.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 140.0 | realistic range Picks 130 to 150
 
 **Stock note:** Declared on Dec 6, 2026 despite remaining eligibility (PFN declarations tracker) and will miss the Liberty Bowl (Draftanomics). Consensus No. 140.
 
@@ -4802,9 +4802,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy secondaries that value size, ball skills and run support, with a possible move to safety.
 
-**Draft range:** Rounds 4-5 | Avg big board: 92.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 92.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 141.0 | realistic range Picks 131 to 151
 
-**Stock note:** Declared on Dec 10, 2026 (PFN declarations tracker). Consensus No. 141, average big board 92.7.
+**Stock note:** Declared on Dec 10, 2026 (PFN declarations tracker). Consensus No. 141, big board avg 92.7 (3/23 boards, thin sample).
 
 **Links**
 - Stats: [ESPN player page: John Nestor](https://www.espn.com/college-football/player/_/id/4941011/john-nestor)
@@ -4832,7 +4832,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that lean on play action, quick throws and quarterback mobility.
 
-**Draft range:** Rounds 4-5 | Avg big board: 144.8 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 144.8 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 142.0 | realistic range Picks 110 to 174
 
 **Stock note:** Redshirt junior, no declaration logged. ESPN's Pete Thamel said the expectation is that Leavitt enters the transfer portal when it opens (Yahoo Sports/SB Nation, Dec 14, 2026). Consensus No. 142.
 
@@ -4863,7 +4863,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Multiple defenses that want a versatile box or split-safety defender who can match tight ends and contribute on special teams.
 
-**Draft range:** Rounds 4-5 | Avg big board: 129.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 129.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 143.0 | realistic range Picks 127 to 159
 
 **Stock note:** Senior, draft eligible. Torn right Achilles against SMU on Nov 21, 2026 ended his season (ESPN, Nov 22). NDB notes he has a fifth year available and had not said whether he will declare. Consensus No. 143.
 
@@ -4894,7 +4894,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want an F tight end who moves around the formation, exploits zones and blocks on the move.
 
-**Draft range:** Rounds 4-5 | Avg big board: 149.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 149.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 144.0 | realistic range Picks 123 to 165
 
 **Stock note:** Senior, draft eligible. Consensus No. 144.
 
@@ -4924,7 +4924,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical passing offenses that want a big X receiver who wins in-breaking routes and in the red zone.
 
-**Draft range:** Rounds 4-5 | Avg big board: 168.6 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 168.6 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 145.0 | realistic range Picks 122 to 168
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 145.
 
@@ -4954,7 +4954,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Aggressive defenses that want a box or nickel safety who can blitz and rotate across the secondary.
 
-**Draft range:** Rounds 4-5 | Avg big board: 144.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 144.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 146.0 | realistic range Picks 132 to 160
 
 **Stock note:** Junior, no declaration logged. After Vanderbilt's season ended, Heard did not indicate his decision (SI, Vanderbilt).
 
@@ -4986,9 +4986,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a move tight end who can align inline or in the slot and exploit space.
 
-**Draft range:** Rounds 4-5 | Avg big board: 94.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 94.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 147.0 | realistic range Picks 136 to 158
 
-**Stock note:** Redshirt sophomore, no declaration logged. NDB notes a return to Iowa to add strength is a real possibility. Missed time early in 2026 with an injury (ESPN, Sep 15). Consensus No. 147, average big board 94.0.
+**Stock note:** Redshirt sophomore, no declaration logged. NDB notes a return to Iowa to add strength is a real possibility. Missed time early in 2026 with an injury (ESPN, Sep 15). Consensus No. 147, big board avg 94.0 (4/23 boards).
 
 **Links**
 - Stats: [ESPN player page: DJ Vonnahme](https://www.espn.com/college-football/player/_/id/5218931/dj-vonnahme)
@@ -5018,9 +5018,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a versatile big nickel or strong safety with ball skills and core special teams value.
 
-**Draft range:** Rounds 4-5 | Avg big board: 92.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 92.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 148.0 | realistic range Picks 133 to 163
 
-**Stock note:** Junior, no declaration logged. Consensus No. 148, average big board 92.3.
+**Stock note:** Junior, no declaration logged. Consensus No. 148, big board avg 92.3 (3/23 boards, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Jackson Bennee](https://www.espn.com/college-football/player/_/id/5219991/jackson-bennee)
@@ -5049,7 +5049,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap-scheme offenses that want a physical between-the-tackles back who wears down defenses.
 
-**Draft range:** Rounds 4-5 | Avg big board: 137.6 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 137.6 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 149.0 | realistic range Picks 135 to 163
 
 **Stock note:** Redshirt junior, no declaration logged. Suffered an apparent shoulder injury in the first quarter of Tennessee's CFP first-round loss to Iowa on Dec 19, 2026; ESPN noted he has another year of eligibility. Consensus No. 149.
 
@@ -5081,7 +5081,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Quick-game timing offenses that use RPOs and let the quarterback move the pocket.
 
-**Draft range:** Rounds 4-5 | Avg big board: 146.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 146.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 150.0 | realistic range Picks 120 to 180
 
 **Stock note:** Senior, draft eligible. Ruled out for a November game (ESPN, Nov 21, 2026). Consensus No. 150.
 
@@ -5112,7 +5112,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a downhill off-ball linebacker and core special teamer who can blitz on passing downs.
 
-**Draft range:** Rounds 4-5 | Avg big board: 119.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 119.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 151.0 | realistic range Picks 139 to 163
 
 **Stock note:** Senior, draft eligible. Consensus No. 151.
 
@@ -5143,7 +5143,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a physical swing tackle with experience on both sides and the grip strength to control rushers.
 
-**Draft range:** Rounds 4-5 | Avg big board: 122.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 122.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 152.0 | realistic range Picks 143 to 161
 
 **Stock note:** Senior, draft eligible. Listed as a Shrine Bowl invite on the MockPro declarations tracker. PFN notes an early-career suspension and arrest at Texas A&M, which background checks may revisit. Consensus No. 152.
 
@@ -5175,7 +5175,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-stuffing nose tackle roles in fronts that value gap control on early downs.
 
-**Draft range:** Rounds 4-5 | Avg big board: 125.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 125.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 153.0 | realistic range Picks 143 to 163
 
 **Stock note:** Junior, no declaration logged. B/R notes a foot injury limited him late in 2025. Consensus No. 153.
 
@@ -5206,7 +5206,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical offenses that isolate a big outside receiver and value catch-radius throws.
 
-**Draft range:** Rounds 4-5 | Avg big board: 160.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 160.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 154.0 | realistic range Picks 131 to 177
 
 **Stock note:** Senior, draft eligible. NDB notes several program moves and a past suspension that teams will ask about in interviews. Consensus No. 154.
 
@@ -5235,7 +5235,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Timing offenses that want a big boundary target on third down and in the red zone.
 
-**Draft range:** Rounds 4-5 | Avg big board: 151.2 (6 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 151.2 (6/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 155.0 | realistic range Picks 132 to 178
 
 **Stock note:** Senior, draft eligible. Torn ACL, described by sources as isolated, ended his season (ESPN, Nov 3, 2026). Returned to Florida State for 2026 after forgoing the 2026 draft (ESPN, Jan 1, 2026). Consensus No. 155.
 
@@ -5266,7 +5266,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a smooth movement receiver who wins on short and intermediate routes and after the catch.
 
-**Draft range:** Rounds 4-5 | Avg big board: 138.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 138.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 156.0 | realistic range Picks 128 to 184
 
 **Stock note:** Junior, no declaration logged. Consensus No. 156.
 
@@ -5296,7 +5296,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** 12-personnel offenses that want a two-phase Y tight end who can block inline and contribute as a receiver.
 
-**Draft range:** Rounds 4-5 | Avg big board: 131.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 131.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 157.0 | realistic range Picks 130 to 184
 
 **Stock note:** Declared on Dec 7, 2026 after his junior year (PFN declarations tracker) and will miss the Music City Bowl (Draftanomics). Consensus No. 157.
 
@@ -5327,9 +5327,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that throw often from wide alignments and use speed on crossers and quick screens.
 
-**Draft range:** Rounds 4-5 | Avg big board: 93.2 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 93.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 158.0 | realistic range Picks 140 to 176
 
-**Stock note:** Junior, no declaration logged. Out for the season with a knee injury sustained at Texas A&M (ESPN, Nov 15, 2026). Consensus No. 158, average big board 93.2.
+**Stock note:** Junior, no declaration logged. Out for the season with a knee injury sustained at Texas A&M (ESPN, Nov 15, 2026). Consensus No. 158, big board avg 93.2 (4/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Mike Matthews](https://www.espn.com/college-football/player/_/id/5079580/mike-matthews)
@@ -5358,7 +5358,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone and spread-option offenses that want a patient change-of-pace back who can help on passing downs and returns.
 
-**Draft range:** Rounds 4-5 | Avg big board: 157.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 157.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 159.0 | realistic range Picks 133 to 185
 
 **Stock note:** Senior, draft eligible. Named 2026 Big Ten Running Back of the Year (Big Ten Football video). Consensus No. 159.
 
@@ -5387,7 +5387,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Sub-package and wide-rush roles for speed rushers who can develop into more as they add weight.
 
-**Draft range:** Rounds 4-5 | Avg big board: 120.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 120.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 160.0 | realistic range Picks 149 to 171
 
 **Stock note:** Junior, no declaration logged. Consensus No. 160.
 
@@ -5417,7 +5417,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-running offenses that want a physical, linear volume back.
 
-**Draft range:** Rounds 4-5 | Avg big board: 130.2 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 130.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 161.0 | realistic range Picks 146 to 176
 
 **Stock note:** Senior, draft eligible. Consensus No. 161.
 
@@ -5448,7 +5448,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd fronts that want a massive two-gap nose tackle on early downs.
 
-**Draft range:** Rounds 4-5 | Avg big board: 153.6 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 153.6 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 162.0 | realistic range Picks 137 to 187
 
 **Stock note:** Senior, draft eligible. Consensus No. 162.
 
@@ -5478,7 +5478,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Man-heavy defenses that want a slot defender who can kick outside in a pinch.
 
-**Draft range:** Rounds 4-5 | Avg big board: 157.0 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 157.0 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 163.0 | realistic range Picks 140 to 186
 
 **Stock note:** Senior, draft eligible. Accepted a Senior Bowl invite on Dec 1, 2026 (PFN declarations tracker). Consensus No. 163.
 
@@ -5508,7 +5508,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a three-down, two-phase tight end with inline blocking ability and red-zone size.
 
-**Draft range:** Rounds 4-5 | Avg big board: 151.8 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 151.8 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 164.0 | realistic range Picks 153 to 175
 
 **Stock note:** Senior, draft eligible. Broken left fibula against East Carolina, likely season-ending (NDB injury history). Consensus No. 164.
 
@@ -5539,7 +5539,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Wide-zone offenses that want a spark-plug rotational back and receiving threat.
 
-**Draft range:** Rounds 4-5 | Avg big board: 130.0 (5 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 130.0 (5/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 165.0 | realistic range Picks 151 to 179
 
 **Stock note:** Redshirt junior, no declaration logged. Done for the season with a torn MCL (ESPN, Nov 6, 2026). Consensus No. 165.
 
@@ -5571,7 +5571,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone schemes that let a safety play robber or buzz coverage and read the quarterback.
 
-**Draft range:** Rounds 4-5 | Avg big board: 136.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 136.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 166.0 | realistic range Picks 153 to 179
 
 **Stock note:** Senior, draft eligible. Consensus No. 166.
 
@@ -5603,7 +5603,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even fronts that want a powerful base end who can slide inside on passing downs.
 
-**Draft range:** Rounds 4-5 | Avg big board: 157.2 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 157.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 167.0 | realistic range Picks 159 to 175
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 167.
 
@@ -5632,7 +5632,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-based defenses that want a box safety who can flex into two-high looks and lead on special teams.
 
-**Draft range:** Rounds 4-5 | Avg big board: 140.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 140.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 168.0 | realistic range Picks 146 to 190
 
 **Stock note:** Senior, draft eligible. Missed time in 2026 with an undisclosed injury (NDB injury history). Consensus No. 168.
 
@@ -5663,7 +5663,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Early-down rotational defensive tackle roles in fronts that value run-stopping power.
 
-**Draft range:** Rounds 4-5 | Avg big board: 157.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 157.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 169.0 | realistic range Picks 161 to 177
 
 **Stock note:** Senior, draft eligible. Listed with Senior Bowl and Shrine Bowl on the MockPro declarations tracker. Consensus No. 169.
 
@@ -5693,7 +5693,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gap fronts that want a compact interior defender who can penetrate on early downs.
 
-**Draft range:** Rounds 4-5 | Avg big board: 121.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 4-5 | big board avg 121.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 170.0 | realistic range Picks 161 to 179
 
 **Stock note:** Junior, no declaration logged. Consensus No. 170.
 
@@ -5723,7 +5723,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy secondaries that want a fast, versatile nickel or safety who can communicate on the back end.
 
-**Draft range:** Rounds 6-7 | Avg big board: 142.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 142.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 171.0 | realistic range Picks 153 to 189
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Listed on ESPN as Earl Little Jr. Consensus No. 171.
 
@@ -5752,7 +5752,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd fronts built on gap control that want a zero or one-technique nose tackle.
 
-**Draft range:** Rounds 6-7 | Avg big board: 210.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 210.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 172.0 | realistic range Picks 145 to 199
 
 **Stock note:** Junior, no declaration logged. Consensus No. 172.
 
@@ -5781,7 +5781,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Interior offensive lines that want a powerful, technically sound guard with tackle experience as a backup option.
 
-**Draft range:** Rounds 6-7 | Avg big board: 150.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 150.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 173.0 | realistic range Picks 159 to 187
 
 **Stock note:** Junior, no declaration logged. Consensus No. 173.
 
@@ -5812,7 +5812,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a blitzing, run-and-chase linebacker or hybrid Sam who can rush from depth.
 
-**Draft range:** Rounds 6-7 | Avg big board: 156.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 156.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 174.0 | realistic range Picks 157 to 191
 
 **Stock note:** Senior, draft eligible. Consensus No. 174.
 
@@ -5843,7 +5843,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that want a fast slot receiver who can also help as a punt returner.
 
-**Draft range:** Rounds 6-7 | Avg big board: 135.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 135.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 175.0 | realistic range Picks 167 to 183
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 175.
 
@@ -5872,7 +5872,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Hybrid defenders for defenses that use big box safeties or convert them to linebacker, with special teams as an early role.
 
-**Draft range:** Rounds 6-7 | Avg big board: 153.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 153.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 176.0 | realistic range Picks 147 to 205
 
 **Stock note:** Junior, no declaration logged. Consensus No. 176.
 
@@ -5902,7 +5902,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy defenses that want a nickel or off-coverage corner who plays with his eyes on the quarterback.
 
-**Draft range:** Rounds 6-7 | Avg big board: 142.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 142.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 177.0 | realistic range Picks 170 to 184
 
 **Stock note:** Declared on Dec 15, 2026, the first Buckeye with remaining eligibility to declare (PFN declarations tracker). Consensus No. 177.
 
@@ -5932,7 +5932,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Linebacker rooms that want a fast, sure tackler who can grow into a sub-package rusher and play special teams.
 
-**Draft range:** Rounds 6-7 | Avg big board: 173.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 173.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 178.0 | realistic range Picks 171 to 185
 
 **Stock note:** Senior, draft eligible. Suspension over a trip to a pre-draft training facility was reduced to one game (ESPN, Aug 25, 2026). Consensus No. 178.
 
@@ -5962,7 +5962,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone or duo-based offenses that want a smart, reliable interior backup who can compete for a starting center job.
 
-**Draft range:** Rounds 6-7 | Avg big board: 162.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 162.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 179.0 | realistic range Picks 174 to 184
 
 **Stock note:** Senior, draft eligible. Consensus No. 179.
 
@@ -5992,7 +5992,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Interior lines that want an athletic, technically sound guard, with a possible move to center.
 
-**Draft range:** Rounds 6-7 | Avg big board: 149.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 149.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 180.0 | realistic range Picks 173 to 187
 
 **Stock note:** Senior, draft eligible. Listed as a Senior Bowl invite on the MockPro declarations tracker. Consensus No. 180.
 
@@ -6023,9 +6023,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread and zone-run offenses that want a rotational spark-plug back who can line up in the slot or split out as a mismatch (PFN, NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 173.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 173.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 181.0 | realistic range Picks 156 to 206
 
-**Stock note:** Out of eligibility after a fifth season; no return possible. Consensus No. 181, average big board 173.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Out of eligibility after a fifth season; no return possible. Consensus No. 181, big board avg 173.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6056,9 +6056,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap and zone offenses alike that want a volume back with third-down pass-protection value (PFN, NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 173.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 173.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 182.0 | realistic range Picks 158 to 206
 
-**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 182, average big board 173.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 182, big board avg 173.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6089,9 +6089,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power and gap-scheme offenses; developmental or swing tackle with a more realistic path to starting at guard (PFN, WalterFootball).
 
-**Draft range:** Rounds 6-7 | Avg big board: 186.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 186.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 183.0 | realistic range Picks 172 to 194
 
-**Stock note:** Declared for the 2027 NFL Draft on Dec 16, 2026 (PFN declarations tracker). Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 183, average big board 186.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Declared for the 2027 NFL Draft on Dec 16, 2026 (PFN declarations tracker). Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 183, big board avg 186.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6122,9 +6122,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Coverage-friendly linebacker roles and pressure packages that let him play fast in space.
 
-**Draft range:** Rounds 6-7 | Avg big board: 131.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 131.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 184.0 | realistic range Picks 175 to 193
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 184, average big board 131.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 184, big board avg 131.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -6155,9 +6155,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy run schemes that prize athletic tackles who can reach and climb; non-elite length could eventually push him to guard or center (PFN, NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 161.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 161.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 185.0 | realistic range Picks 163 to 207
 
-**Stock note:** Redshirt sophomore with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 185, average big board 161.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt sophomore with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 185, big board avg 161.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6189,9 +6189,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Four-man fronts that want a long, developing edge who can set the edge on early downs and rush on passing downs.
 
-**Draft range:** Rounds 6-7 | Avg big board: 141.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 141.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 186.0 | realistic range Picks 162 to 210
 
-**Stock note:** Redshirt sophomore with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 186, average big board 141.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt sophomore with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 186, big board avg 141.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -6221,9 +6221,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd-front or hybrid defenses that use stand-up edges and ask them to drop into zone coverage.
 
-**Draft range:** Rounds 6-7 | Avg big board: 125.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 125.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 187.0 | realistic range Picks 166 to 208
 
-**Stock note:** Plans to enter the transfer portal after one season at Kansas State (Scouting Grade declaration tracker, Dec 15, 2026; MockPro tracker). NFL Draft Buzz lists him as a 2028 draft prospect. Consensus No. 187, average big board 125.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Plans to enter the transfer portal after one season at Kansas State (Scouting Grade declaration tracker, Dec 15, 2026; MockPro tracker). NFL Draft Buzz lists him as a 2028 draft prospect. Consensus No. 187, big board avg 125.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -6255,9 +6255,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone and gap offenses that value a smart, explosive center who protects first; center-only projection at the next level (WalterFootball).
 
-**Draft range:** Rounds 6-7 | Avg big board: 166.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 166.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 188.0 | realistic range Picks 184 to 192
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 188, average big board 166.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 188, big board avg 166.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6289,9 +6289,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Hybrid fronts that turn a speed rusher loose from a wide or stand-up alignment on passing downs (PFN, NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 175.2 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 175.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 189.0 | realistic range Picks 184 to 194
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 189, average big board 175.2 across 4 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 189, big board avg 175.2 (4/23 boards) across 4 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6323,9 +6323,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Nickel and sub-package fronts that want a designated passing-down edge rusher, with room to earn base end snaps.
 
-**Draft range:** Rounds 6-7 | Avg big board: 190.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 190.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 190.0 | realistic range Picks 179 to 201
 
-**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 190, average big board 190.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 190, big board avg 190.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6356,9 +6356,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Pass-first offenses that ask a tackle to set and absorb rather than move people; WalterFootball suggests right tackle or guard may fit best.
 
-**Draft range:** Rounds 6-7 | Avg big board: 168.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 168.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 191.0 | realistic range Picks 185 to 197
 
-**Stock note:** Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 191, average big board 168.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 191, big board avg 168.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6390,9 +6390,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Timing and zone-based passing games that want a physical outside possession receiver and red-zone target.
 
-**Draft range:** Rounds 6-7 | Avg big board: 197.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 197.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 192.0 | realistic range Picks 179 to 205
 
-**Stock note:** Declared for the 2027 NFL Draft on Dec 10, 2026, passing up a fifth year (PFN declarations tracker; Draftanomics). Consensus No. 192, average big board 197.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Declared for the 2027 NFL Draft on Dec 10, 2026, passing up a fifth year (PFN declarations tracker; Draftanomics). Consensus No. 192, big board avg 197.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -6423,9 +6423,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Early-down edge rotation roles in fronts that value a dependable run defender who can develop as a rusher (Scouting Grade).
 
-**Draft range:** Rounds 6-7 | Avg big board: 164.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 164.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 193.0 | realistic range Picks 187 to 199
 
-**Stock note:** Redshirt junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 193, average big board 164.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 193, big board avg 164.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6457,9 +6457,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Play-action and run-first offenses that ask the quarterback to manage the game, take selective shots and add designed runs.
 
-**Draft range:** Rounds 6-7 | Avg big board: 159.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 159.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 194.0 | realistic range Picks 179 to 209
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 194, average big board 159.5 across 4 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 194, big board avg 159.5 (4/23 boards) across 4 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6491,9 +6491,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Split-safety and single-high defenses that want a physical, ball-hawking safety who can play near the box or deep (StickToTheModel).
 
-**Draft range:** Rounds 6-7 | Avg big board: 142.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 142.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 195.0 | realistic range Picks 171 to 219
 
-**Stock note:** Announced in a video released by Washington that he will return to the Huskies for a final season (Seattle Times via Scouting Grade declaration tracker, Dec 15, 2026; MockPro tracker lists him Returning to school). Consensus No. 195, average big board 142.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Announced in a video released by Washington that he will return to the Huskies for a final season (Seattle Times via Scouting Grade declaration tracker, Dec 15, 2026; MockPro tracker lists him Returning to school). Consensus No. 195, big board avg 142.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -6523,9 +6523,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical passing attacks that want a big outside receiver to stretch the field and win downfield matchups.
 
-**Draft range:** Rounds 6-7 | Avg big board: 173.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 173.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 196.0 | realistic range Picks 188 to 204
 
-**Stock note:** Senior, out of eligibility; no return possible. Consensus No. 196, average big board 173.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, out of eligibility; no return possible. Consensus No. 196, big board avg 173.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6558,9 +6558,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Multiple fronts that can use a long, 295-pound lineman inside on early downs or as an interior rusher on passing downs.
 
-**Draft range:** Rounds 6-7 | Avg big board: 207.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 207.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 197.0 | realistic range Picks 179 to 215
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 197, average big board 207.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 197, big board avg 207.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6591,9 +6591,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Attacking, one-gap fronts that let an interior lineman shoot gaps and penetrate.
 
-**Draft range:** Rounds 6-7 | Avg big board: 182.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 182.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 198.0 | realistic range Picks 185 to 211
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 198, average big board 182.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 198, big board avg 182.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6624,9 +6624,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy secondaries that want a fast outside corner who reads routes and triggers downhill.
 
-**Draft range:** Rounds 6-7 | Avg big board: 174.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 174.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 199.0 | realistic range Picks 191 to 207
 
-**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 199, average big board 174.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 199, big board avg 174.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6658,9 +6658,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-first offenses; WalterFootball says he could fit best moving inside to guard.
 
-**Draft range:** Rounds 6-7 | Avg big board: 166.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 166.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 200.0 | realistic range Picks 183 to 217
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 200, average big board 166.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 200, big board avg 166.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6691,9 +6691,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a physical strong safety or box defender who can match tight ends and support the run.
 
-**Draft range:** Rounds 6-7 | Avg big board: 171.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 171.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 201.0 | realistic range Picks 173 to 229
 
-**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 201, average big board 171.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 201, big board avg 171.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6724,9 +6724,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gap fronts that want a quick, penetrating interior defender in a rotation.
 
-**Draft range:** Rounds 6-7 | Avg big board: 207.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 207.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 202.0 | realistic range Picks 187 to 217
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 202, average big board 207.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 202, big board avg 207.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6757,9 +6757,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Right tackle candidate with swing backup potential thanks to his size and length (WalterFootball).
 
-**Draft range:** Rounds 6-7 | Avg big board: 158.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 158.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 203.0 | realistic range Picks 183 to 223
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 203, average big board 158.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 203, big board avg 158.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6789,9 +6789,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a physical, versatile safety who can play in the box or rotate between deep and underneath zones.
 
-**Draft range:** Rounds 6-7 | Avg big board: 154.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 154.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 204.0 | realistic range Picks 181 to 227
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 204, average big board 154.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 204, big board avg 154.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6821,9 +6821,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Developmental tackle competition with guard as a possible alternative; scheme fit Pending Senior Bowl/Combine evaluation.
 
-**Draft range:** Rounds 6-7 | Avg big board: 202.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 202.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 205.0 | realistic range Picks 183 to 227
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 205, average big board 202.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 205, big board avg 202.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Stats/bio grounded; deeper traits Pending Senior Bowl/Combine evaluation
 
@@ -6853,9 +6853,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Man-coverage heavy secondaries that want a fast outside corner who plays the ball.
 
-**Draft range:** Rounds 6-7 | Avg big board: 174.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 174.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 206.0 | realistic range Picks 193 to 219
 
-**Stock note:** Clemson's coach included him among players whose plans for next season were still open on Dec 15 (Scouting Grade declaration tracker); no declaration or return confirmed since. Consensus No. 206, average big board 174.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Clemson's coach included him among players whose plans for next season were still open on Dec 15 (Scouting Grade declaration tracker); no declaration or return confirmed since. Consensus No. 206, big board avg 174.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6885,9 +6885,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gap, attacking fronts that let a speed rusher work from a wide alignment on passing downs (NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 193.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 193.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 207.0 | realistic range Picks 191 to 223
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 207, average big board 193.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 207, big board avg 193.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -6917,9 +6917,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone schemes more than gap concepts, with quality starter upside in power, gap and inside zone schemes as he gains experience (NFL Draft Buzz, PFN).
 
-**Draft range:** Rounds 6-7 | Avg big board: 194.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 194.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 208.0 | realistic range Picks 192 to 224
 
-**Stock note:** Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 208, average big board 194.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 208, big board avg 194.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -6951,9 +6951,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power and gap offenses that value length and anchor over range on the edge.
 
-**Draft range:** Rounds 6-7 | Avg big board: 225.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 225.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 209.0 | realistic range Picks 189 to 229
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 209, average big board 225.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 209, big board avg 225.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -6983,9 +6983,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Fronts that want a strong-side end who can set the edge early and reduce inside as a sub-package rusher.
 
-**Draft range:** Rounds 6-7 | Avg big board: 121.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 121.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 210.0 | realistic range Picks 184 to 236
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 210, average big board 121.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 210, big board avg 121.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7015,9 +7015,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** 4-2-5 and similar defenses that ask inside linebackers to trigger downhill and carry underneath zones.
 
-**Draft range:** Rounds 6-7 | Avg big board: 191.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 191.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 211.0 | realistic range Picks 183 to 239
 
-**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 211, average big board 191.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 211, big board avg 191.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7048,9 +7048,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Press-man and zone schemes that want a long outside corner who can contest at the catch point.
 
-**Draft range:** Rounds 6-7 | Avg big board: 214.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 214.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 212.0 | realistic range Picks 189 to 235
 
-**Stock note:** Senior, out of eligibility; no return possible. Bowl opt-out only. Consensus No. 212, average big board 214.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, out of eligibility; no return possible. Bowl opt-out only. Consensus No. 212, big board avg 214.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7081,9 +7081,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Interior offensive line roles, with guard the likely pro home given his lack of height and length (WalterFootball).
 
-**Draft range:** Rounds 6-7 | Avg big board: 237.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 237.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 213.0 | realistic range Picks 184 to 242
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 213, average big board 237.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 213, big board avg 237.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7113,9 +7113,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even-front nose tackle or one-gap 1-technique roles; lacks the mass to two-gap as an odd-front nose (PFN).
 
-**Draft range:** Rounds 6-7 | Avg big board: 202.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 202.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 214.0 | realistic range Picks 200 to 228
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 214, average big board 202.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 214, big board avg 202.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7146,9 +7146,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Four-man fronts that ask ends to play unselfish run defense and rush with speed on passing downs (NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 190.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 190.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 215.0 | realistic range Picks 203 to 227
 
-**Stock note:** Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 215, average big board 190.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 215, big board avg 190.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7178,9 +7178,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a big, physical hybrid safety who can play in the box, match tight ends and blitz.
 
-**Draft range:** Rounds 6-7 | Avg big board: 218.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 218.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 216.0 | realistic range Picks 198 to 234
 
-**Stock note:** Declared for the 2027 NFL Draft on Dec 18, 2026, announcing it on social media (FSU Wire, SI, 247Sports). Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 216, average big board 218.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Declared for the 2027 NFL Draft on Dec 18, 2026, announcing it on social media (FSU Wire, SI, 247Sports). Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 216, big board avg 218.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7211,9 +7211,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Pressure-heavy defenses that use linebackers as blitzers and value speed in pursuit.
 
-**Draft range:** Rounds 6-7 | Avg big board: 206.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 206.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 217.0 | realistic range Picks 202 to 232
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 217, average big board 206.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 217, big board avg 206.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7245,9 +7245,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-heavy offenses that want a physical tackle to seal the edge and climb to linebackers.
 
-**Draft range:** Rounds 6-7 | Avg big board: 82.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 82.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 218.0 | realistic range Picks 194 to 242
 
-**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 218, average big board 82.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 218, big board avg 82.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7279,9 +7279,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical and high-volume passing offenses that want a tall outside receiver who can win downfield.
 
-**Draft range:** Rounds 6-7 | Avg big board: 217.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 217.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 219.0 | realistic range Picks 203 to 235
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 219, average big board 217.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 219, big board avg 217.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7312,9 +7312,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Swing offensive line role across tackle and guard for zone-based offenses that value mobility over raw power.
 
-**Draft range:** Rounds 6-7 | Avg big board: 165.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 165.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 220.0 | realistic range Picks 193 to 247
 
-**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 220, average big board 165.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 220, big board avg 165.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7344,9 +7344,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Speed-rush roles in fronts that let an edge rusher win with get-off and bend from a wide alignment.
 
-**Draft range:** Rounds 6-7 | Avg big board: 252.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 252.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 221.0 | realistic range Picks 191 to 251
 
-**Stock note:** Reported planning to enter the 2027 NFL Draft after a career-best season (UGA Wire, Dec 18, 2026). Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 221, average big board 252.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Reported planning to enter the 2027 NFL Draft after a career-best season (UGA Wire, Dec 18, 2026). Listed on the Shriners Children's East-West Bowl player acceptances roster. Consensus No. 221, big board avg 252.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7377,9 +7377,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that use a move tight end in the slot as a receiving weapon rather than an inline blocker.
 
-**Draft range:** Rounds 6-7 | Avg big board: 223.3 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 223.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 222.0 | realistic range Picks 205 to 239
 
-**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 222, average big board 223.3 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 222, big board avg 223.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7409,9 +7409,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power and gap-run offenses that want a physical lead back to carry a heavy workload.
 
-**Draft range:** Rounds 6-7 | Avg big board: 202.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 202.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 223.0 | realistic range Picks 209 to 237
 
-**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 223, average big board 202.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 223, big board avg 202.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7442,9 +7442,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Attacking, one-gap fronts that let a nose tackle penetrate rather than two-gap.
 
-**Draft range:** Rounds 6-7 | Avg big board: 229.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 229.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 224.0 | realistic range Picks 206 to 242
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 224, average big board 229.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 224, big board avg 229.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7474,9 +7474,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that want a physical change-of-pace and short-yardage back to complement a speed back.
 
-**Draft range:** Rounds 6-7 | Avg big board: 206.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 206.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 225.0 | realistic range Picks 193 to 257
 
-**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 225, average big board 206.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt junior; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 225, big board avg 206.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7507,9 +7507,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run fronts that align him on the inside shoulder of a tackle or outside shoulder of a guard so he can threaten a gap and chase keepers (Scouting Grade).
 
-**Draft range:** Rounds 6-7 | Avg big board: 231.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 231.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 226.0 | realistic range Picks 208 to 244
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 226, average big board 231.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 226, big board avg 231.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7540,9 +7540,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-based offenses that value a cerebral center who climbs and positions well; WalterFootball says he could be a solid guard or center.
 
-**Draft range:** Rounds 6-7 | Avg big board: 187.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 187.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 227.0 | realistic range Picks 207 to 247
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 227, average big board 187.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 227, big board avg 187.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7574,9 +7574,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that manufacture touches with screens, jet sweeps and quick throws to a small, explosive slot or Z receiver (Bleacher Report).
 
-**Draft range:** Rounds 6-7 | Avg big board: 235.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 235.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 228.0 | realistic range Picks 210 to 246
 
-**Stock note:** Declared for the 2027 NFL Draft on Nov 30, 2026 (PFN declarations tracker; Scouting Grade tracker). Consensus No. 228, average big board 235.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Declared for the 2027 NFL Draft on Nov 30, 2026 (PFN declarations tracker; Scouting Grade tracker). Consensus No. 228, big board avg 235.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7609,9 +7609,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Pass-heavy offenses that want their center to protect the quarterback first (NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 213.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 213.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 229.0 | realistic range Picks 218 to 240
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 229, average big board 213.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 229, big board avg 213.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7642,9 +7642,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power-run offenses that want a big right tackle, with guard as a fallback position.
 
-**Draft range:** Rounds 6-7 | Avg big board: 216.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 216.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 230.0 | realistic range Picks 219 to 241
 
-**Stock note:** Announced his draft entry on Dec 16, 2026 (PFN declarations tracker; Scouting Grade tracker). The board lists him at IOL; NFL Draft Buzz and bowl reports describe him as a right tackle. Consensus No. 230, average big board 216.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Announced his draft entry on Dec 16, 2026 (PFN declarations tracker; Scouting Grade tracker). The board lists him at IOL; NFL Draft Buzz and bowl reports describe him as a right tackle. Consensus No. 230, big board avg 216.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7675,9 +7675,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Attacking fronts built on twists, stunts and line movement that use an interior rusher on passing downs.
 
-**Draft range:** Rounds 6-7 | Avg big board: 221.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 221.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 231.0 | realistic range Picks 220 to 242
 
-**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 231, average big board 221.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 231, big board avg 221.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7707,9 +7707,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gap, attacking fronts that let a quick interior rusher penetrate from the nose or three-technique.
 
-**Draft range:** Rounds 6-7 | Avg big board: 226.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 226.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 232.0 | realistic range Picks 216 to 248
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list); out of eligibility and sitting out the Military Bowl. Consensus No. 232, average big board 226.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list); out of eligibility and sitting out the Military Bowl. Consensus No. 232, big board avg 226.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7740,9 +7740,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical passing offenses that use choice routes and ask receivers to read coverage on the move (NFL Draft Buzz).
 
-**Draft range:** Rounds 6-7 | Avg big board: 143.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 143.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 233.0 | realistic range Picks 204 to 257, or undrafted
 
-**Stock note:** Senior; no declaration needed and no return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 233, average big board 143.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior; no declaration needed and no return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 233, big board avg 143.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7772,9 +7772,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that use a receiving tight end from the slot or as an H-back to create mismatches.
 
-**Draft range:** Rounds 6-7 | Avg big board: 236.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 236.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 234.0 | realistic range Picks 219 to 249
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 234, average big board 236.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 234, big board avg 236.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7805,9 +7805,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses with a creative play-caller who can use a dual-role back as a runner, slot receiver and returner.
 
-**Draft range:** Rounds 6-7 | Avg big board: 218.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 218.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 235.0 | realistic range Picks 214 to 256
 
-**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 235, average big board 218.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Junior with eligibility remaining; no 2027 declaration or return announcement found on the live declaration trackers checked Dec 19, 2026. Consensus No. 235, big board avg 218.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single published scouting source plus verified stats/bio
 
@@ -7837,9 +7837,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Odd and hybrid fronts that want a wide-alignment rusher with pass-rush upside and role versatility (PFN).
 
-**Draft range:** Rounds 6-7 | Avg big board: 225.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 225.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 236.0 | realistic range Picks 223 to 249
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 236, average big board 225.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 236, big board avg 225.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7871,9 +7871,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even fronts that want a physical edge setter who can hold the point of attack and rush with power and effort.
 
-**Draft range:** Rounds 6-7 | Avg big board: 258.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 258.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 237.0 | realistic range Picks 216 to 257, or undrafted
 
-**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 237, average big board 258.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility; no return possible. Consensus No. 237, big board avg 258.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7904,9 +7904,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Tempo, run-first spread offenses that feed a lead back a heavy workload.
 
-**Draft range:** Rounds 6-7 | Avg big board: 241.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 241.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 238.0 | realistic range Picks 223 to 253
 
-**Stock note:** Declared for the 2027 NFL Draft on Dec 6, 2026 (PFN declarations tracker; MockPro lists Dec 5). Consensus No. 238, average big board 241.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Declared for the 2027 NFL Draft on Dec 6, 2026 (PFN declarations tracker; MockPro lists Dec 5). Consensus No. 238, big board avg 241.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7939,9 +7939,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Vertical passing offenses that want a Z receiver with space off the line to threaten deep (Scouting Grade).
 
-**Draft range:** Rounds 6-7 | Avg big board: 252.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 252.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 239.0 | realistic range Picks 219 to 257, or undrafted
 
-**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 239, average big board 252.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Accepted 2027 Senior Bowl invitation (seniorbowl.com accepted invites list). Consensus No. 239, big board avg 252.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -7972,9 +7972,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Coverage-oriented defenses that want a WILL or hybrid linebacker who can run, cover and blitz (PFN).
 
-**Draft range:** Rounds 6-7 | Avg big board: 133.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 133.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 240.0 | realistic range Picks 210 to 257, or undrafted
 
-**Stock note:** Senior, out of eligibility; no return possible. Consensus No. 240, average big board 133.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, out of eligibility; no return possible. Consensus No. 240, big board avg 133.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8007,9 +8007,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Multiple-tight-end offenses that can use a big inline tight end mostly next to the tackle, with some slot snaps.
 
-**Draft range:** Rounds 6-7 | Avg big board: 271.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 271.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 241.0 | realistic range Picks 220 to 257, or undrafted
 
-**Stock note:** Redshirt senior, out of eligibility. Consensus No. 241 and TE14, average big board 271.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility. Consensus No. 241 and TE14, big board avg 271.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single-outlet published scouting (NFL Draft Buzz) plus PFN grades
 
@@ -8039,9 +8039,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even-front defenses that want a power-based edge who can set the edge and rush with length and hand work.
 
-**Draft range:** Rounds 6-7 | Avg big board: 266.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 266.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 242.0 | realistic range Picks 221 to 257, or undrafted
 
-**Stock note:** Redshirt senior, out of eligibility. Consensus No. 242 and EDGE31, average big board 266.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, out of eligibility. Consensus No. 242 and EDGE31, big board avg 266.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8073,9 +8073,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Multiple fronts that move an edge around, including stand-up and off-ball alignments, and value twist and stunt games.
 
-**Draft range:** Rounds 6-7 | Avg big board: 248.0 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 248.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 243.0 | realistic range Picks 224 to 257, or undrafted
 
-**Stock note:** Senior, draft eligible per the consensus board; a Dec 10 report said no 2027 decision had been made. Consensus No. 243 and EDGE32, average big board 248.0 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, draft eligible per the consensus board; a Dec 10 report said no 2027 decision had been made. Consensus No. 243 and EDGE32, big board avg 248.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8106,9 +8106,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that use a physical box safety or hybrid safety-linebacker near the line of scrimmage.
 
-**Draft range:** Rounds 6-7 | Avg big board: 240.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 240.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 244.0 | realistic range Picks 233 to 255
 
-**Stock note:** Junior with eligibility left; no declaration logged as of Dec 19, 2026. Consensus No. 244 and S23, average big board 240.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Junior with eligibility left; no declaration logged as of Dec 19, 2026. Consensus No. 244 and S23, big board avg 240.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Single-outlet published scouting (NFL Draft Buzz)
 
@@ -8139,9 +8139,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy defenses that want an off-coverage corner who reads the quarterback and drives on throws.
 
-**Draft range:** Rounds 6-7 | Avg big board: 177.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 177.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 245.0 | realistic range Picks 227 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 245 and CB25, average big board 177.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 245 and CB25, big board avg 177.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8172,9 +8172,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a versatile slot and nickel defender who can also play outside or deep.
 
-**Draft range:** Rounds 6-7 | Avg big board: 269.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 269.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 246.0 | realistic range Picks 224 to 257, or undrafted
 
-**Stock note:** Fifth-year senior, draft eligible; opted out of the bowl game. Consensus No. 246 and CB26, average big board 269.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Fifth-year senior, draft eligible; opted out of the bowl game. Consensus No. 246 and CB26, big board avg 269.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8207,9 +8207,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-first offenses that want a big inline Y tight end who blocks first and catches second.
 
-**Draft range:** Rounds 6-7 | Avg big board: 255.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 255.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 247.0 | realistic range Picks 230 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Knee injury on Nov 28; availability afterward not confirmed in sources reviewed. Consensus No. 247 and TE15, average big board 255.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Knee injury on Nov 28; availability afterward not confirmed in sources reviewed. Consensus No. 247 and TE15, big board avg 255.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Limited published scouting (Draft Countdown profile); PFN grades used
 
@@ -8240,9 +8240,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Even fronts that want a physical middle linebacker who stays between the tackles and blitzes inside.
 
-**Draft range:** Rounds 6-7 | Avg big board: 237.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 237.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 248.0 | realistic range Picks 232 to 257, or undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 248 and LB17, average big board 237.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, draft eligible. Consensus No. 248 and LB17, big board avg 237.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8275,9 +8275,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Press-man defenses that want a long corner who can mirror releases at the line.
 
-**Draft range:** Rounds 6-7 | Avg big board: 290.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 290.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 249.0 | realistic range Picks 223 to 257, or undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 249 and CB27, average big board 290.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, draft eligible. Consensus No. 249 and CB27, big board avg 290.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8308,9 +8308,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Man-heavy, pressure-based defenses that want a competitive corner who tackles and supports the run.
 
-**Draft range:** Rounds 6-7 | Avg big board: 261.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 261.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 250.0 | realistic range Picks 230 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 250 and CB28, average big board 261.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 250 and CB28, big board avg 261.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8342,9 +8342,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a big, athletic tackle who can move in space on screens and pulls and anchor in pass protection.
 
-**Draft range:** Rounds 6-7 | Avg big board: 302.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 302.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 251.0 | realistic range Picks 218 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; Senior Bowl and Shrine Bowl invitations reported in early December. Consensus No. 251 and OT27, average big board 302.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible; Senior Bowl and Shrine Bowl invitations reported in early December. Consensus No. 251 and OT27, big board avg 302.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting (NFL Draft Buzz, PFN trait grades)
 
@@ -8375,9 +8375,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** One-gap fronts that want an explosive interior penetrator who can grow into a two-phase role.
 
-**Draft range:** Rounds 6-7 | Avg big board: 245.5 (4 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 245.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 252.0 | realistic range Picks 232 to 257, or undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 252 and DT30, average big board 245.5 across 4 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, draft eligible. Consensus No. 252 and DT30, big board avg 245.5 (4/23 boards) across 4 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8408,9 +8408,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Fronts that want a long, athletic interior lineman who can penetrate gaps and grow into a bigger role.
 
-**Draft range:** Rounds 6-7 | Avg big board: 266.7 (3 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 266.7 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 253.0 | realistic range Picks 230 to 257, or undrafted
 
-**Stock note:** Junior with eligibility left; no declaration logged as of Dec 19, 2026. Consensus No. 253 and DT31, average big board 266.7 across 3 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Junior with eligibility left; no declaration logged as of Dec 19, 2026. Consensus No. 253 and DT31, big board avg 266.7 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8441,9 +8441,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a big nose tackle to occupy blockers and clog the middle on early downs.
 
-**Draft range:** Rounds 6-7 | Avg big board: 210.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 210.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 254.0 | realistic range Picks 231 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 254 and DT32, average big board 210.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 254 and DT32, big board avg 210.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8474,9 +8474,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Two-high defenses that want an instinctive coverage safety with ball skills.
 
-**Draft range:** Rounds 6-7 | Avg big board: 274.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 274.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 255.0 | realistic range Picks 235 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 255 and S24, average big board 274.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 255 and S24, big board avg 274.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8507,9 +8507,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a versatile safety who can play deep, drop into the slot and match tight ends.
 
-**Draft range:** Rounds 6-7 | Avg big board: 297.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 297.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 256.0 | realistic range Picks 234 to 257, or undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 256 and S25, average big board 297.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, draft eligible. Consensus No. 256 and S25, big board avg 297.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8540,9 +8540,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a physical box safety or big nickel who supports the run and can play deep.
 
-**Draft range:** Rounds 6-7 | Avg big board: 262.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 262.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 257.0 | realistic range Picks 246 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 257 and S26, average big board 262.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 257 and S26, big board avg 262.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Limited published scouting (Draft Countdown profile); PFN grades used
 
@@ -8572,9 +8572,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a physical off-ball linebacker with zone instincts and special teams value.
 
-**Draft range:** Rounds 6-7 | Avg big board: 271.5 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 271.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 258.0 | realistic range Picks 240 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 258 and LB18, average big board 271.5 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 258 and LB18, big board avg 271.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Limited published scouting (Draft Countdown profile); PFN grades used
 
@@ -8605,9 +8605,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-heavy offenses that want a durable early-down and short-yardage back with breakaway ability.
 
-**Draft range:** Rounds 6-7 | Avg big board: 272.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 272.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 259.0 | realistic range Picks 245 to 257, or undrafted
 
-**Stock note:** Fifth-year senior, draft eligible; Senior Bowl invite accepted. Consensus No. 259 and RB20, average big board 272.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Fifth-year senior, draft eligible; Senior Bowl invite accepted. Consensus No. 259 and RB20, big board avg 272.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Limited published scouting (Draft Countdown profile)
 
@@ -8638,9 +8638,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a smart, communicating linebacker who blitzes well from the box.
 
-**Draft range:** Rounds 6-7 | Avg big board: 260.0 (2 boards) | Avg mock: N/A
+**Draft range:** Rounds 6-7 | big board avg 260.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 260.0 | realistic range Picks 244 to 257, or undrafted
 
-**Stock note:** Senior, out of eligibility. Consensus No. 260 and LB19, average big board 260.0 across 2 boards; no mocks counted. Projected range: Rounds 6-7.
+**Stock note:** Senior, out of eligibility. Consensus No. 260 and LB19, big board avg 260.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Rounds 6-7.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -8671,9 +8671,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a speedy change-of-pace and receiving back who can be schemed into space.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 239.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 239.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 261.0 | realistic range Picks 235 to 257, or undrafted
 
-**Stock note:** Junior with eligibility left; no declaration logged as of Dec 19, 2026. Consensus No. 261 and RB21, average big board 239.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Junior with eligibility left; no declaration logged as of Dec 19, 2026. Consensus No. 261 and RB21, big board avg 239.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Single-outlet published scouting (NFL Draft Buzz)
 
@@ -8703,7 +8703,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a long corner with ball skills and special teams potential.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 139.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 139.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 262.0 | realistic range Picks 238 to 257, or undrafted
 
 **Stock note:** Senior, draft eligible. Consensus No. 262 and CB29, ranked on 1 board (Drafttek 139); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -8735,9 +8735,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-based defenses that want a versatile safety who can play deep, in the box or in the slot.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 211.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 211.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 263.0 | realistic range Picks 245 to 257, or undrafted
 
-**Stock note:** Redshirt junior; NFL Draft Buzz says he appears to have eligibility left and has not announced plans. No declaration logged as of Dec 19, 2026. Consensus No. 263 and S27, average big board 211.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt junior; NFL Draft Buzz says he appears to have eligibility left and has not announced plans. No declaration logged as of Dec 19, 2026. Consensus No. 263 and S27, big board avg 211.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting (NFL Draft Buzz, ScoutSZN)
 
@@ -8768,9 +8768,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap and base-blocking offenses that value a tall, versatile interior lineman who can move to tackle.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 271.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 271.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 264.0 | realistic range Picks 249 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 264 and IOL19, average big board 271.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 264 and IOL19, big board avg 271.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Limited published scouting (Draft Countdown profile); PFN grades used
 
@@ -8800,7 +8800,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that want a tough inline tight end who blocks and works the underneath zones.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 159.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 159.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 265.0 | realistic range Picks 241 to 257, or undrafted
 
 **Stock note:** Redshirt senior, out of eligibility. Consensus No. 265 and TE16, ranked on 1 board (Drafttek 159); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -8833,7 +8833,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Penetrating one-gap fronts that want an active interior lineman who shoots gaps.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 162.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 162.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 266.0 | realistic range Picks 242 to 257, or undrafted
 
 **Stock note:** Redshirt senior, draft eligible; recovering from season-ending biceps surgery. Consensus No. 266 and DT33, ranked on 1 board (Drafttek 162); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -8867,9 +8867,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a smart, experienced center with good processing as a rotational interior lineman with spot-start potential.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 254.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 254.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 267.0 | realistic range Picks 243 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 267 and IOL20, average big board 254.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 267 and IOL20, big board avg 254.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting (Bleacher Report, StickToTheModel, PFN)
 
@@ -8901,9 +8901,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a leverage-based interior lineman who can penetrate and split double teams.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 291.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 291.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 268.0 | realistic range Picks 254 to 257, or undrafted
 
-**Stock note:** Announced Dec 19, 2026 that he re-signed with TCU for 2027, so he is returning to school rather than entering the draft. Consensus No. 268 and DT34, average big board 291.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Announced Dec 19, 2026 that he re-signed with TCU for 2027, so he is returning to school rather than entering the draft. Consensus No. 268 and DT34, big board avg 291.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Single-outlet published scouting (First And Ten)
 
@@ -8934,9 +8934,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a long, explosive developmental edge who can rush with a long-arm and set the edge.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 295.3 (3 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 295.3 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 269.0 | realistic range Picks 246 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 269 and EDGE33, average big board 295.3 across 3 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 269 and EDGE33, big board avg 295.3 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Single-outlet published scouting (NFLMocks feature); PFN grades used
 
@@ -8966,9 +8966,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a patient, instinctive runner who can also catch the ball out of the backfield.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 331.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 331.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 270.0 | realistic range Picks 241 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 270 and RB22, average big board 331.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible; Senior Bowl invite accepted. Consensus No. 270 and RB22, big board avg 331.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting (PFN trait grades, Draft Countdown)
 
@@ -8999,9 +8999,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a ball-hawking safety with corner background who can play deep or in the slot.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 277.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 277.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 271.0 | realistic range Picks 256 to 257, or undrafted
 
-**Stock note:** Redshirt senior, out of eligibility. Consensus No. 271 and CB30, average big board 277.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, out of eligibility. Consensus No. 271 and CB30, big board avg 277.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Single-outlet published scouting (NFL Draft Buzz)
 
@@ -9031,9 +9031,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a physical, communicative Mike linebacker for between-the-tackles run defense.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 297.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 297.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 272.0 | realistic range Likely undrafted
 
-**Stock note:** Senior; reports say a fifth year of eligibility is available and he had not announced draft plans. Consensus No. 272 and LB20, average big board 297.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Senior; reports say a fifth year of eligibility is available and he had not announced draft plans. Consensus No. 272 and LB20, big board avg 297.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9068,9 +9068,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Timing-based passing offenses that value an accurate, experienced pocket passer.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 325.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 325.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 273.0 | realistic range Picks 249 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible; injury ended his regular season in late November. Consensus No. 273 and QB12, average big board 325.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible; injury ended his regular season in late November. Consensus No. 273 and QB12, big board avg 325.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Single-outlet published scouting (NFL Draft Buzz)
 
@@ -9101,7 +9101,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Man-heavy, pressure-based defenses that want a physical outside corner who supports the run.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 177.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 177.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 274.0 | realistic range Picks 250 to 257, or undrafted
 
 **Stock note:** Redshirt junior who may have eligibility left; no declaration logged as of Dec 19, 2026. Consensus No. 274 and CB31, ranked on 1 board (Drafttek 177); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9134,9 +9134,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Quick-passing, slot-heavy offenses that want a reliable chain mover on third down.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 147.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 147.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 275.0 | realistic range Picks 257 to 257, or undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 275 and WR33, average big board 147.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Senior, draft eligible. Consensus No. 275 and WR33, big board avg 147.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9167,9 +9167,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-heavy defenses that want a long corner who reads the quarterback and makes plays on the ball.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 291.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 291.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 276.0 | realistic range Likely undrafted
 
-**Stock note:** Junior; no declaration logged as of Dec 19, 2026. Missed all of 2026 with a knee injury. Consensus No. 276 and CB32, average big board 291.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Junior; no declaration logged as of Dec 19, 2026. Missed all of 2026 with a knee injury. Consensus No. 276 and CB32, big board avg 291.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9200,7 +9200,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Disciplined 4-3 and 4-2-5 defenses that want an instinctive weakside linebacker and special teams contributor.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 180.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 180.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 277.0 | realistic range Picks 253 to 257, or undrafted
 
 **Stock note:** Fifth-year senior, out of eligibility. Consensus No. 277 and LB21, ranked on 1 board (Drafttek 180); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9232,9 +9232,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a big boundary receiver who wins contested throws and red-zone targets.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 282.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 282.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 278.0 | realistic range Likely undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 278 and WR34, average big board 282.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Senior, draft eligible. Consensus No. 278 and WR34, big board avg 282.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9266,9 +9266,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a versatile, disciplined safety who can split time between the deep half and the box.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 295.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 295.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 279.0 | realistic range Likely undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 279 and S28, average big board 295.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Senior, draft eligible. Consensus No. 279 and S28, big board avg 295.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9299,7 +9299,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Up-tempo, quick-passing offenses that want a slot receiver who can separate quickly and return punts.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 185.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 185.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 280.0 | realistic range Picks 256 to 257, or undrafted
 
 **Stock note:** Senior, draft eligible. Consensus No. 280 and WR35, ranked on 1 board (Drafttek 185); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9333,9 +9333,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Power-running offenses that want a big, experienced lineman who can play guard or right tackle.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 284.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 284.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 281.0 | realistic range Likely undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 281 and IOL21, average big board 284.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 281 and IOL21, big board avg 284.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Thin published scouting; PFN grades, roster bio and position-move reporting
 
@@ -9366,9 +9366,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that move receivers around the formation and want a vertical threat who can play inside or outside.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 295.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 295.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 282.0 | realistic range Likely undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 282 and WR36, average big board 295.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 282 and WR36, big board avg 295.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Limited published scouting (Draft Countdown profile)
 
@@ -9399,9 +9399,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Spread offenses that want a speed receiver who can align outside or in the slot and stretch the field.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 292.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 292.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 283.0 | realistic range Likely undrafted
 
-**Stock note:** Redshirt senior, draft eligible; off-field issue from an October 2026 arrest is part of his evaluation. Consensus No. 283 and WR37, average big board 292.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible; off-field issue from an October 2026 arrest is part of his evaluation. Consensus No. 283 and WR37, big board avg 292.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9435,7 +9435,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Disciplined zone defenses that want an experienced, instinctive corner with ball skills.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 190.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 190.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 284.0 | realistic range Likely undrafted
 
 **Stock note:** Senior, draft eligible; injured late in the Dec 19 playoff game, severity not yet reported. Consensus No. 284 and CB33, ranked on 1 board (Drafttek 190); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9468,9 +9468,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that mix man-match and zone and want a versatile defensive back who can play nickel or outside.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 243.0 (3 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 243.0 (3/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 285.0 | realistic range Likely undrafted
 
-**Stock note:** Senior, draft eligible. Consensus No. 285 and CB34, average big board 243.0 across 3 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Senior, draft eligible. Consensus No. 285 and CB34, big board avg 243.0 (3/23 boards, thin sample) across 3 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9502,7 +9502,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a move tight end who can align inline or in the slot and work the middle of the field.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 193.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 193.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 286.0 | realistic range Likely undrafted
 
 **Stock note:** Declared Dec 10, 2026. Consensus No. 286 and TE17, ranked on 1 board (Drafttek 193); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9536,9 +9536,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want an early-down interior run defender who wins with leverage.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 171.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 171.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 287.0 | realistic range Likely undrafted
 
-**Stock note:** Announced Dec 17, 2026 that he will return to Arizona State for a fifth season in 2027. Consensus No. 287 and DT35, average big board 171.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Announced Dec 17, 2026 that he will return to Arizona State for a fifth season in 2027. Consensus No. 287 and DT35, big board avg 171.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Single-outlet published scouting (NFL Draft Buzz)
 
@@ -9569,9 +9569,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Run-heavy offenses that want a big, powerful guard who moves defenders in the run game.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 265.2 (4 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 265.2 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 288.0 | realistic range Picks 255 to 257, or undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 288 and IOL22, average big board 265.2 across 4 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 288 and IOL22, big board avg 265.2 (4/23 boards) across 4 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Thin published scouting; PFN grades and honors used
 
@@ -9602,9 +9602,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Gap-scheme and inside-zone offenses that want a big guard who pulls and anchors in protection.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 285.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 285.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 289.0 | realistic range Likely undrafted
 
-**Stock note:** Redshirt senior, out of eligibility; Senior Bowl invite. Consensus No. 289 and IOL23, average big board 285.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, out of eligibility; Senior Bowl invite. Consensus No. 289 and IOL23, big board avg 285.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9635,7 +9635,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a fast, rangy linebacker who can run sideline to sideline and play zone coverage.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 198.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 198.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 290.0 | realistic range Likely undrafted
 
 **Stock note:** Redshirt senior, draft eligible. Consensus No. 290 and LB22, ranked on 1 board (Drafttek 198); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9669,7 +9669,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Zone-based defenses that want a long corner who reads the quarterback and mirrors underneath routes.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 201.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 201.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 291.0 | realistic range Likely undrafted
 
 **Stock note:** Redshirt junior; no declaration logged as of Dec 19, 2026. Consensus No. 291 and CB35, ranked on 1 board (Drafttek 201); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9701,7 +9701,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a long, powerful edge who sets the edge and rushes with bull-rush power.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 202.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 202.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 292.0 | realistic range Likely undrafted
 
 **Stock note:** Listed as a redshirt junior on the consensus board (ESPN called him a senior); no declaration logged as of Dec 19, 2026. Recovering from a season-ending leg injury. Consensus No. 292 and EDGE34, ranked on 1 board (Drafttek 202); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9734,9 +9734,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a rangy, physical safety who plays best from a deep half with his eyes on the quarterback.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 139.5 (4 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 139.5 (4/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 293.0 | realistic range Likely undrafted
 
-**Stock note:** Junior; reported Dec 13, 2026 to intend to return to Clemson in 2027 (Clemson Wire, citing The Clemson Insider). No declaration logged. Consensus No. 293 and S29, average big board 139.5 across 4 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Junior; reported Dec 13, 2026 to intend to return to Clemson in 2027 (Clemson Wire, citing The Clemson Insider). No declaration logged. Consensus No. 293 and S29, big board avg 139.5 (4/23 boards) across 4 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting
 
@@ -9769,9 +9769,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a big receiving tight end and red-zone target who can align inline or in the slot.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 293.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 293.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 294.0 | realistic range Likely undrafted
 
-**Stock note:** Senior, out of eligibility. Consensus No. 294 and TE18, average big board 293.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Senior, out of eligibility. Consensus No. 294 and TE18, big board avg 293.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Multi-outlet published scouting (PFN trait grades, NFL Draft Buzz, StickToTheModel)
 
@@ -9802,9 +9802,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want an experienced, productive corner with a history of making plays on the ball.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 250.5 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 250.5 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 295.0 | realistic range Likely undrafted
 
-**Stock note:** Fifth-year senior, draft eligible; East-West Bowl invite accepted Dec 19. Lower-body injury on Dec 14. Consensus No. 295 and CB36, average big board 250.5 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Fifth-year senior, draft eligible; East-West Bowl invite accepted Dec 19. Lower-body injury on Dec 14. Consensus No. 295 and CB36, big board avg 250.5 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Thin published scouting; PFN grades, roster bio and news used
 
@@ -9835,9 +9835,9 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that want a fluid, versatile move tight end who can run the full route tree from multiple alignments.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 317.0 (2 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 317.0 (2/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 296.0 | realistic range Likely undrafted
 
-**Stock note:** Redshirt senior, draft eligible. Consensus No. 296 and TE19, average big board 317.0 across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
+**Stock note:** Redshirt senior, draft eligible. Consensus No. 296 and TE19, big board avg 317.0 (2/23 boards, thin sample) across 2 boards; no mocks counted. Projected range: Late Day 3 / Priority FA.
 
 **Scouting depth:** Single-outlet published scouting (PFN)
 
@@ -9866,7 +9866,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a physical box safety who plays the run like a linebacker and covers tight ends.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 207.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 207.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 297.0 | realistic range Likely undrafted
 
 **Stock note:** Redshirt senior, draft eligible; opted out of the bowl game to prepare for the draft. Consensus No. 297 and S30, ranked on 1 board (Drafttek 207); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9899,7 +9899,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Offenses that value a smart, reliable pass-protecting center who can also play guard.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 212.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 212.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 298.0 | realistic range Likely undrafted
 
 **Stock note:** Redshirt senior, draft eligible. Consensus No. 298 and IOL24, ranked on 1 board (Drafttek 212); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9931,7 +9931,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a big, versatile defensive back who can play safety or a big nickel role.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 214.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 214.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 299.0 | realistic range Likely undrafted
 
 **Stock note:** Junior with eligibility remaining; no declaration logged as of Dec 19, 2026. Recovering from a torn ACL. Consensus No. 299 and S31, ranked on 1 board (Drafttek 214); no mocks counted. Projected range: Late Day 3 / Priority FA.
 
@@ -9967,7 +9967,7 @@ Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com
 
 **Scheme fit / projection:** Defenses that want a powerful interior or edge tweener who penetrates the backfield on early downs.
 
-**Draft range:** Late Day 3 / Priority FA | Avg big board: 218.0 (1 boards) | Avg mock: N/A
+**Draft range:** Late Day 3 / Priority FA | big board avg 218.0 (1/23 boards, thin sample) | no R1 mock avg (0/19 mocks) | expected slot 300.0 | realistic range Likely undrafted
 
 **Stock note:** Redshirt senior, draft eligible after winning eligibility rulings in September 2026. Consensus No. 300 and DT36, ranked on 1 board (Drafttek 218); no mocks counted. Projected range: Late Day 3 / Priority FA.
 

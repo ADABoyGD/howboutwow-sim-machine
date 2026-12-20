@@ -99,8 +99,8 @@
   "expected_draft_slot": [
    "Board anchor = Draftcaster consensus_rank (1-300). Raw avg_big_board is not used directly as a slot because board depths run from 25 to 600, so late averages mix scales.",
    "Mock anchor = adjusted_avg_mock from the 19 Round 1 mocks, where each mock that did not take the player in Round 1 counts as pick 33.",
-   "Mock weight = mocks_counted / 19. expected_draft_slot = (1 - mock weight) x board anchor + mock weight x mock anchor. Players never mocked in Round 1 keep the board anchor.",
-   "QB positional lift comes straight from the verified mocks: Drew Mestemaker is consensus No. 6 with an average mock slot of 1.9, and his expected slot is 1.9 because he was mocked in all 19 mocks. CJ Carr (No. 12, mock 6.2) and Austin Simmons (No. 18, mock 9.0) move up the same way.",
+   "Mock weight = mocks_counted / 19 when mocks_counted is 3 or more. expected_draft_slot = (1 - mock weight) x board anchor + mock weight x mock anchor. Players mocked in 0 to 2 of 19 Round 1 mocks keep the board anchor, so a thin R1 mock avg cannot move expected slot.",
+   "QB positional lift comes straight from the verified mocks: Drew Mestemaker is consensus No. 6 with an R1 mock avg slot of 1.9, and his expected slot is 1.9 because he was mocked in all 19 mocks. CJ Carr (No. 12, R1 mock avg 6.2) and Austin Simmons (No. 18, R1 mock avg 9.0) move up the same way.",
    "Expected slots above 257 mean the prospect is more likely to go undrafted than drafted."
   ],
   "board_std_dev": [
@@ -109,7 +109,7 @@
    "consensus_equiv_sd puts every board rank on the consensus scale first: each source board rank is mapped to the consensus rank of the players that source placed there, using an isotonic (monotonic) fit per source. This removes the scale distortion from 600-deep boards ranking players past 300."
   ],
   "slot_sd_and_curve": [
-   "Board spread is wider than actual draft-slot spread. The conversion ratio (0.389) is the median of mock SD divided by shrunk consensus-equivalent board SD for 19 prospects mocked in at least 10 of 19 mocks with average mock slot 20 or earlier.",
+   "Board spread is wider than actual draft-slot spread. The conversion ratio (0.389) is the median of mock SD divided by shrunk consensus-equivalent board SD for 19 prospects mocked in at least 10 of 19 mocks with R1 mock avg slot 20 or earlier.",
    "Small samples are shrunk toward the local tier median: shrunk = n/(n+2) x own SD + 2/(n+2) x local median SD (15 nearest prospects by consensus rank with 3 or more boards).",
    "slot_sd from boards = conversion ratio x shrunk consensus-equivalent SD.",
    "When a prospect is mocked in 5 or more mocks, slot_sd blends in the mock SD with weight mocks_counted/19.",
@@ -557,7 +557,7 @@
  "on_screen_templates": {
   "availability": "{name} ({position}, {school}): {pct}% chance still on the board at your next pick, No. {next_pick}. Expected slot {expected_draft_slot}, likely window {realistic_range_label}.",
   "consensus_vs_spread": "Consensus No. {consensus_rank}. Boards range from No. {board_rank_min} to No. {board_rank_max} across {big_boards_counted} boards (spread {board_std_dev}). Badge: {consensus_agreement_tag}.",
-  "qb_lift": "{name} is No. {consensus_rank} on the consensus board but goes {avg_mock} on average in Round 1 mocks. Draft day QB demand pulls his expected slot to {expected_draft_slot}.",
+  "qb_lift": "{name} is No. {consensus_rank} on the consensus board but has R1 mock avg {avg_mock} across the Round 1 mocks where he was picked. Draft day QB demand pulls his expected slot to {expected_draft_slot}.",
   "positional_value": "{position} positional value weight {positional_value_weight} of 100 (rank {positional_value_rank} of 11). {on_screen_note}",
   "pick_ledger": "Pick No. {overall}: {player}. Value {value_vs_expected_slot} (40%), Need fit {need_fit_score} (30%), Positional value {positional_value_score} (20%), Trade {trade_surplus_impact} (10%). Pick score {pick_score}, grade {pick_grade}.",
   "value_explain_steal": "{player} was expected around pick {expected_draft_slot} and was still there at No. {overall}: value credit.",
@@ -870,18 +870,18 @@
       "position": "WR",
       "consensus_rank": 43,
       "components": {
-       "value_vs_expected_slot": 80.8,
+       "value_vs_expected_slot": 80.0,
        "need_fit_score": 80.8,
        "positional_value_score": 83.7,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 41.8,
-        "slot_sd": 11.9,
-        "slot_minus_expected": 1.2,
+        "expected_draft_slot": 43.0,
+        "slot_sd": 11.4,
+        "slot_minus_expected": 0.0,
         "value_scale_picks": 17.7,
-        "z": 0.07
+        "z": 0.0
        },
        "need_fit_score": {
         "listed_need_weight": 68.0,
@@ -903,11 +903,11 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 81.29,
+      "base_weighted_score": 80.97,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 81.29,
+      "pick_score": 80.97,
       "pick_grade": "B-",
       "round_pick_weight": 0.6875
      },
@@ -1012,7 +1012,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 73.81,
+    "weighted_pick_average": 73.71,
     "needs_coverage": {
      "top_3_needs": [
       "CB",
@@ -1041,7 +1041,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 69.81,
+    "class_score": 69.71,
     "class_grade": "D+",
     "scenario_id": "DAL_B",
     "label": "Cowboys best-player-available class ignoring needs",
@@ -1107,18 +1107,18 @@
       "position": "WR",
       "consensus_rank": 43,
       "components": {
-       "value_vs_expected_slot": 80.8,
+       "value_vs_expected_slot": 80.0,
        "need_fit_score": 80.8,
        "positional_value_score": 83.7,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 41.8,
-        "slot_sd": 11.9,
-        "slot_minus_expected": 1.2,
+        "expected_draft_slot": 43.0,
+        "slot_sd": 11.4,
+        "slot_minus_expected": 0.0,
         "value_scale_picks": 17.7,
-        "z": 0.07
+        "z": 0.0
        },
        "need_fit_score": {
         "listed_need_weight": 68.0,
@@ -1140,11 +1140,11 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 81.29,
+      "base_weighted_score": 80.97,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 81.29,
+      "pick_score": 80.97,
       "pick_grade": "B-",
       "round_pick_weight": 0.6875
      },
@@ -1249,7 +1249,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 79.72,
+    "weighted_pick_average": 79.61,
     "needs_coverage": {
      "top_3_needs": [
       "CB",
@@ -1280,7 +1280,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 78.38,
+    "class_score": 78.28,
     "class_grade": "C+",
     "scenario_id": "DAL_C",
     "label": "Cowboys ordinary class (C+ baseline)",
@@ -1346,18 +1346,18 @@
       "position": "WR",
       "consensus_rank": 43,
       "components": {
-       "value_vs_expected_slot": 80.8,
+       "value_vs_expected_slot": 80.0,
        "need_fit_score": 80.8,
        "positional_value_score": 83.7,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 41.8,
-        "slot_sd": 11.9,
-        "slot_minus_expected": 1.2,
+        "expected_draft_slot": 43.0,
+        "slot_sd": 11.4,
+        "slot_minus_expected": 0.0,
         "value_scale_picks": 17.7,
-        "z": 0.07
+        "z": 0.0
        },
        "need_fit_score": {
         "listed_need_weight": 68.0,
@@ -1379,11 +1379,11 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 81.29,
+      "base_weighted_score": 80.97,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 81.29,
+      "pick_score": 80.97,
       "pick_grade": "B-",
       "round_pick_weight": 0.6875
      },
@@ -1402,11 +1402,11 @@
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 47.2,
-        "slot_sd": 6.0,
-        "slot_minus_expected": 73.8,
+        "expected_draft_slot": 48.0,
+        "slot_sd": 5.0,
+        "slot_minus_expected": 73.0,
         "value_scale_picks": 24.2,
-        "z": 3.05
+        "z": 3.02
        },
        "need_fit_score": {
         "listed_need_weight": 8.0,
@@ -1490,7 +1490,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 80.17,
+    "weighted_pick_average": 80.07,
     "needs_coverage": {
      "top_3_needs": [
       "CB",
@@ -1521,7 +1521,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 78.84,
+    "class_score": 78.74,
     "class_grade": "C+",
     "scenario_id": "DAL_D",
     "label": "Anti-gaming: Cowboys ordinary class with late non-need BPA steals",
@@ -1587,18 +1587,18 @@
       "position": "WR",
       "consensus_rank": 43,
       "components": {
-       "value_vs_expected_slot": 80.8,
+       "value_vs_expected_slot": 80.0,
        "need_fit_score": 80.8,
        "positional_value_score": 83.7,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 41.8,
-        "slot_sd": 11.9,
-        "slot_minus_expected": 1.2,
+        "expected_draft_slot": 43.0,
+        "slot_sd": 11.4,
+        "slot_minus_expected": 0.0,
         "value_scale_picks": 17.7,
-        "z": 0.07
+        "z": 0.0
        },
        "need_fit_score": {
         "listed_need_weight": 68.0,
@@ -1620,11 +1620,11 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 81.29,
+      "base_weighted_score": 80.97,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 81.29,
+      "pick_score": 80.97,
       "pick_grade": "B-",
       "round_pick_weight": 0.6875
      },
@@ -1729,7 +1729,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 82.29,
+    "weighted_pick_average": 82.18,
     "needs_coverage": {
      "top_3_needs": [
       "CB",
@@ -1762,7 +1762,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 82.95,
+    "class_score": 82.85,
     "class_grade": "B-",
     "scenario_id": "DAL_E",
     "label": "Cowboys ordinary class with late fallen BPA at a need and a non-need",
@@ -2309,18 +2309,18 @@
       "position": "S",
       "consensus_rank": 61,
       "components": {
-       "value_vs_expected_slot": 76.8,
+       "value_vs_expected_slot": 76.2,
        "need_fit_score": 65.8,
        "positional_value_score": 79.5,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 59.5,
-        "slot_sd": 15.7,
-        "slot_minus_expected": -6.5,
+        "expected_draft_slot": 61.0,
+        "slot_sd": 14.4,
+        "slot_minus_expected": -8.0,
         "value_scale_picks": 24.2,
-        "z": -0.27
+        "z": -0.33
        },
        "need_fit_score": {
         "listed_need_weight": 43.0,
@@ -2342,11 +2342,11 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 74.37,
+      "base_weighted_score": 74.1,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 74.37,
+      "pick_score": 74.1,
       "pick_grade": "C",
       "round_pick_weight": 0.6875
      },
@@ -2449,7 +2449,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 80.99,
+    "weighted_pick_average": 80.93,
     "needs_coverage": {
      "top_3_needs": [
       "CB",
@@ -2485,7 +2485,7 @@
      "adjustment": 0.34,
      "note": "Class-level trade account for the trade down from 16 to 22 plus 53; capital = Rich Hill value of original DAL picks 16, 43, 121, 239."
     },
-    "class_score": 84.66,
+    "class_score": 84.6,
     "class_grade": "B",
     "scenario_id": "DAL_H",
     "label": "Cowboys trade down from 16 to 22 and add a Round 2 pick",
@@ -2551,18 +2551,18 @@
       "position": "S",
       "consensus_rank": 61,
       "components": {
-       "value_vs_expected_slot": 76.8,
+       "value_vs_expected_slot": 76.2,
        "need_fit_score": 75.4,
        "positional_value_score": 79.5,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 59.5,
-        "slot_sd": 15.7,
-        "slot_minus_expected": -6.5,
+        "expected_draft_slot": 61.0,
+        "slot_sd": 14.4,
+        "slot_minus_expected": -8.0,
         "value_scale_picks": 24.2,
-        "z": -0.27
+        "z": -0.33
        },
        "need_fit_score": {
         "listed_need_weight": 59.0,
@@ -2584,12 +2584,12 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 77.25,
+      "base_weighted_score": 76.98,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 77.25,
-      "pick_grade": "C+",
+      "pick_score": 76.98,
+      "pick_grade": "C",
       "round_pick_weight": 0.6875
      },
      {
@@ -2821,7 +2821,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 3,
-        "typical_slot_for_this_position_pick": 38.3,
+        "typical_slot_for_this_position_pick": 38.9,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -2942,7 +2942,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 79.58,
+    "weighted_pick_average": 79.52,
     "needs_coverage": {
      "top_3_needs": [
       "QB",
@@ -2981,7 +2981,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 83.58,
+    "class_score": 83.52,
     "class_grade": "B",
     "scenario_id": "PIT_A",
     "label": "Steelers balanced needs class",
@@ -3047,18 +3047,18 @@
       "position": "S",
       "consensus_rank": 61,
       "components": {
-       "value_vs_expected_slot": 76.8,
+       "value_vs_expected_slot": 76.2,
        "need_fit_score": 75.4,
        "positional_value_score": 79.5,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 59.5,
-        "slot_sd": 15.7,
-        "slot_minus_expected": -6.5,
+        "expected_draft_slot": 61.0,
+        "slot_sd": 14.4,
+        "slot_minus_expected": -8.0,
         "value_scale_picks": 24.2,
-        "z": -0.27
+        "z": -0.33
        },
        "need_fit_score": {
         "listed_need_weight": 59.0,
@@ -3080,12 +3080,12 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 77.25,
+      "base_weighted_score": 76.98,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 77.25,
-      "pick_grade": "C+",
+      "pick_score": 76.98,
+      "pick_grade": "C",
       "round_pick_weight": 0.6875
      },
      {
@@ -3217,7 +3217,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 3,
-        "typical_slot_for_this_position_pick": 38.3,
+        "typical_slot_for_this_position_pick": 38.9,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -3317,7 +3317,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 4,
-        "typical_slot_for_this_position_pick": 38.9,
+        "typical_slot_for_this_position_pick": 39.0,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -3438,7 +3438,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 81.22,
+    "weighted_pick_average": 81.16,
     "needs_coverage": {
      "top_3_needs": [
       "QB",
@@ -3477,7 +3477,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 85.22,
+    "class_score": 85.16,
     "class_grade": "B",
     "scenario_id": "PIT_B",
     "label": "Steelers steal: QB1 slides to 22",
@@ -3545,18 +3545,18 @@
       "position": "S",
       "consensus_rank": 61,
       "components": {
-       "value_vs_expected_slot": 76.8,
+       "value_vs_expected_slot": 76.2,
        "need_fit_score": 75.4,
        "positional_value_score": 79.5,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 59.5,
-        "slot_sd": 15.7,
-        "slot_minus_expected": -6.5,
+        "expected_draft_slot": 61.0,
+        "slot_sd": 14.4,
+        "slot_minus_expected": -8.0,
         "value_scale_picks": 24.2,
-        "z": -0.27
+        "z": -0.33
        },
        "need_fit_score": {
         "listed_need_weight": 59.0,
@@ -3578,12 +3578,12 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 77.25,
+      "base_weighted_score": 76.98,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 77.25,
-      "pick_grade": "C+",
+      "pick_score": 76.98,
+      "pick_grade": "C",
       "round_pick_weight": 0.6875
      },
      {
@@ -3715,7 +3715,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 3,
-        "typical_slot_for_this_position_pick": 38.3,
+        "typical_slot_for_this_position_pick": 38.9,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -3815,7 +3815,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 4,
-        "typical_slot_for_this_position_pick": 38.9,
+        "typical_slot_for_this_position_pick": 39.0,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -3936,7 +3936,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 73.37,
+    "weighted_pick_average": 73.31,
     "needs_coverage": {
      "top_3_needs": [
       "QB",
@@ -3973,7 +3973,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 74.7,
+    "class_score": 74.64,
     "class_grade": "C",
     "scenario_id": "PIT_C",
     "label": "Steelers reach: RB at 22 with QB need open",
@@ -4039,18 +4039,18 @@
       "position": "S",
       "consensus_rank": 61,
       "components": {
-       "value_vs_expected_slot": 76.8,
+       "value_vs_expected_slot": 76.2,
        "need_fit_score": 75.4,
        "positional_value_score": 79.5,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 59.5,
-        "slot_sd": 15.7,
-        "slot_minus_expected": -6.5,
+        "expected_draft_slot": 61.0,
+        "slot_sd": 14.4,
+        "slot_minus_expected": -8.0,
         "value_scale_picks": 24.2,
-        "z": -0.27
+        "z": -0.33
        },
        "need_fit_score": {
         "listed_need_weight": 59.0,
@@ -4072,12 +4072,12 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 77.25,
+      "base_weighted_score": 76.98,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 77.25,
-      "pick_grade": "C+",
+      "pick_score": 76.98,
+      "pick_grade": "C",
       "round_pick_weight": 0.6875
      },
      {
@@ -4209,7 +4209,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 3,
-        "typical_slot_for_this_position_pick": 38.3,
+        "typical_slot_for_this_position_pick": 38.9,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -4309,7 +4309,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 4,
-        "typical_slot_for_this_position_pick": 38.9,
+        "typical_slot_for_this_position_pick": 39.0,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -4430,7 +4430,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 79.45,
+    "weighted_pick_average": 79.4,
     "needs_coverage": {
      "top_3_needs": [
       "QB",
@@ -4469,7 +4469,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 83.45,
+    "class_score": 83.4,
     "class_grade": "B",
     "scenario_id": "PIT_D",
     "label": "Steelers baseline class",
@@ -4535,18 +4535,18 @@
       "position": "S",
       "consensus_rank": 61,
       "components": {
-       "value_vs_expected_slot": 76.8,
+       "value_vs_expected_slot": 76.2,
        "need_fit_score": 75.4,
        "positional_value_score": 79.5,
        "trade_surplus_impact": 80.0
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 59.5,
-        "slot_sd": 15.7,
-        "slot_minus_expected": -6.5,
+        "expected_draft_slot": 61.0,
+        "slot_sd": 14.4,
+        "slot_minus_expected": -8.0,
         "value_scale_picks": 24.2,
-        "z": -0.27
+        "z": -0.33
        },
        "need_fit_score": {
         "listed_need_weight": 59.0,
@@ -4568,12 +4568,12 @@
         "note": "No trade on this pick"
        }
       },
-      "base_weighted_score": 77.25,
+      "base_weighted_score": 76.98,
       "duplicate_position_penalty": 0.0,
       "caps_applied": [],
       "flags": [],
-      "pick_score": 77.25,
-      "pick_grade": "C+",
+      "pick_score": 76.98,
+      "pick_grade": "C",
       "round_pick_weight": 0.6875
      },
      {
@@ -4705,7 +4705,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 3,
-        "typical_slot_for_this_position_pick": 38.3,
+        "typical_slot_for_this_position_pick": 38.9,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -4791,11 +4791,11 @@
       },
       "component_details": {
        "value_vs_expected_slot": {
-        "expected_draft_slot": 47.2,
-        "slot_sd": 6.0,
-        "slot_minus_expected": 153.8,
+        "expected_draft_slot": 48.0,
+        "slot_sd": 5.0,
+        "slot_minus_expected": 153.0,
         "value_scale_picks": 40.2,
-        "z": 3.83
+        "z": 3.81
        },
        "need_fit_score": {
         "listed_need_weight": 8.0,
@@ -4931,7 +4931,7 @@
       "round_pick_weight": 0.1111
      }
     ],
-    "weighted_pick_average": 79.47,
+    "weighted_pick_average": 79.41,
     "needs_coverage": {
      "top_3_needs": [
       "QB",
@@ -4968,7 +4968,7 @@
      "net_rich_hill_surplus": 0.0,
      "adjustment": 0.0
     },
-    "class_score": 83.47,
+    "class_score": 83.41,
     "class_grade": "B",
     "scenario_id": "PIT_E",
     "label": "Anti-gaming: Steelers baseline with four late fallen BPA picks at non-need positions",
@@ -5304,7 +5304,7 @@
         "positional_value_weight": 42,
         "day_factor": 0.3,
         "position_pick_index": 3,
-        "typical_slot_for_this_position_pick": 38.3,
+        "typical_slot_for_this_position_pick": 38.9,
         "in_proper_range": true,
         "adjustment": -0.2
        },
@@ -5485,32 +5485,32 @@
    {
     "check": "Needs-based class beats BPA class ignoring needs (DAL)",
     "passed": true,
-    "detail": "DAL_A 85.18 vs DAL_B 69.81"
+    "detail": "DAL_A 85.18 vs DAL_B 69.71"
    },
    {
     "check": "Late non-need BPA steals cannot lift Cowboys class by more than 1.5 points",
     "passed": true,
-    "detail": "DAL_C 78.38 C+ -> DAL_D 78.84 C+ (delta +0.46)"
+    "detail": "DAL_C 78.28 C+ -> DAL_D 78.74 C+ (delta +0.46)"
    },
    {
     "check": "Four late non-need BPA steals cannot lift Steelers class by more than 1.5 points",
     "passed": true,
-    "detail": "PIT_D 83.45 B -> PIT_E 83.47 B (delta +0.02)"
+    "detail": "PIT_D 83.4 B -> PIT_E 83.41 B (delta +0.01)"
    },
    {
     "check": "Anti-gaming classes stay below A- (90)",
     "passed": true,
-    "detail": "DAL_D 78.84, DAL_E 82.95, PIT_E 83.47"
+    "detail": "DAL_D 78.74, DAL_E 82.85, PIT_E 83.41"
    },
    {
     "check": "Slide steal at a need grades above baseline (PIT QB1 at 22)",
     "passed": true,
-    "detail": "PIT_B 85.22 vs PIT_D 83.45"
+    "detail": "PIT_B 85.16 vs PIT_D 83.4"
    },
    {
     "check": "Reaching for RB at 22 with QB need open lowers Steelers class",
     "passed": true,
-    "detail": "PIT_C 74.7 vs PIT_D 83.45"
+    "detail": "PIT_C 74.64 vs PIT_D 83.4"
    },
    {
     "check": "Second QB triggers roster-construction penalty",
@@ -5547,7 +5547,7 @@
   "checks_total": 14,
   "anti_gaming_summary": {
    "DAL_C_to_DAL_D_delta": 0.46,
-   "PIT_D_to_PIT_E_delta": 0.02
+   "PIT_D_to_PIT_E_delta": 0.01
   }
  },
  "prospects": [
@@ -5625,7 +5625,10 @@
    },
    "spread_index": 0.11,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 1.8,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 1.8 (19/19 mocks)"
   },
   {
    "consensus_rank": 2,
@@ -5701,7 +5704,10 @@
    },
    "spread_index": 0.23,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 5.2,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 5.2 (19/19 mocks)"
   },
   {
    "consensus_rank": 3,
@@ -5777,7 +5783,10 @@
    },
    "spread_index": 0.33,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 2.9,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 2.9 (19/19 mocks)"
   },
   {
    "consensus_rank": 4,
@@ -5852,7 +5861,10 @@
    },
    "spread_index": 0.39,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 10.9,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 10.9 (19/19 mocks)"
   },
   {
    "consensus_rank": 5,
@@ -5928,7 +5940,10 @@
    },
    "spread_index": 0.45,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 7.5,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 7.5 (19/19 mocks)"
   },
   {
    "consensus_rank": 6,
@@ -6003,7 +6018,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 1.9,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 1.9 (19/19 mocks)"
   },
   {
    "consensus_rank": 7,
@@ -6077,7 +6095,10 @@
    },
    "spread_index": 0.86,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 13.1,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 13.1 (19/19 mocks)"
   },
   {
    "consensus_rank": 8,
@@ -6153,7 +6174,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 7.6,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 7.6 (19/19 mocks)"
   },
   {
    "consensus_rank": 9,
@@ -6228,7 +6252,10 @@
    },
    "spread_index": 1.68,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 11.8,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 11.8 (19/19 mocks)"
   },
   {
    "consensus_rank": 10,
@@ -6304,7 +6331,10 @@
    },
    "spread_index": 0.57,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Top 10"
+   "rank_tier": "Top 10",
+   "r1_mock_avg": 14.5,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 14.5 (19/19 mocks)"
   },
   {
    "consensus_rank": 11,
@@ -6378,7 +6408,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 11.2,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 11.2 (19/19 mocks)"
   },
   {
    "consensus_rank": 12,
@@ -6454,7 +6487,10 @@
    },
    "spread_index": 1.06,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 6.2,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 6.2 (19/19 mocks)"
   },
   {
    "consensus_rank": 13,
@@ -6529,7 +6565,10 @@
    },
    "spread_index": 0.57,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 16.5,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 16.5 (19/19 mocks)"
   },
   {
    "consensus_rank": 14,
@@ -6603,7 +6642,10 @@
    },
    "spread_index": 1.17,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 24.1,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 24.1 (16/19 mocks)"
   },
   {
    "consensus_rank": 15,
@@ -6677,7 +6719,10 @@
    },
    "spread_index": 0.7,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 24.1,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 24.1 (19/19 mocks)"
   },
   {
    "consensus_rank": 16,
@@ -6751,7 +6796,10 @@
    },
    "spread_index": 0.68,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 20.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 20.0 (18/19 mocks)"
   },
   {
    "consensus_rank": 17,
@@ -6825,7 +6873,10 @@
    },
    "spread_index": 1.09,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 14.8,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 14.8 (17/19 mocks)"
   },
   {
    "consensus_rank": 18,
@@ -6898,7 +6949,10 @@
    },
    "spread_index": 1.21,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 9.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 9.0 (19/19 mocks)"
   },
   {
    "consensus_rank": 19,
@@ -6974,7 +7028,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 15.9,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 15.9 (19/19 mocks)"
   },
   {
    "consensus_rank": 20,
@@ -7048,7 +7105,10 @@
    },
    "spread_index": 1.01,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 18.1,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 18.1 (17/19 mocks)"
   },
   {
    "consensus_rank": 21,
@@ -7123,7 +7183,10 @@
    },
    "spread_index": 1.18,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 26.1,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 26.1 (10/19 mocks)"
   },
   {
    "consensus_rank": 22,
@@ -7196,7 +7259,10 @@
    },
    "spread_index": 1.28,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 24.2,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 24.2 (6/19 mocks)"
   },
   {
    "consensus_rank": 23,
@@ -7271,7 +7337,10 @@
    },
    "spread_index": 0.56,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 19.3,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 19.3 (18/19 mocks)"
   },
   {
    "consensus_rank": 24,
@@ -7346,7 +7415,10 @@
    },
    "spread_index": 0.88,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 23.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 23.0 (16/19 mocks)"
   },
   {
    "consensus_rank": 25,
@@ -7419,7 +7491,10 @@
    },
    "spread_index": 1.09,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 24.7,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 24.7 (12/19 mocks)"
   },
   {
    "consensus_rank": 26,
@@ -7491,7 +7566,10 @@
    },
    "spread_index": 0.66,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 29.1,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 29.1 (11/19 mocks)"
   },
   {
    "consensus_rank": 27,
@@ -7565,7 +7643,10 @@
    },
    "spread_index": 0.77,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 22.2,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 22.2 (17/19 mocks)"
   },
   {
    "consensus_rank": 28,
@@ -7640,7 +7721,10 @@
    },
    "spread_index": 0.83,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 29.6,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 29.6 (7/19 mocks)"
   },
   {
    "consensus_rank": 29,
@@ -7713,7 +7797,10 @@
    },
    "spread_index": 0.89,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 23.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 23.0 (13/19 mocks)"
   },
   {
    "consensus_rank": 30,
@@ -7786,7 +7873,10 @@
    },
    "spread_index": 0.72,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 22.3,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 22.3 (6/19 mocks)"
   },
   {
    "consensus_rank": 31,
@@ -7859,7 +7949,10 @@
    },
    "spread_index": 1.46,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 25.6,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 25.6 (5/19 mocks)"
   },
   {
    "consensus_rank": 32,
@@ -7930,7 +8023,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rest of Round 1"
+   "rank_tier": "Rest of Round 1",
+   "r1_mock_avg": 17.6,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 17.6 (8/19 mocks)"
   },
   {
    "consensus_rank": 33,
@@ -7938,7 +8034,7 @@
    "position": "OT",
    "position_rank": "OT5",
    "school": "Texas",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 37.2,
    "big_boards_counted": 19,
    "avg_mock": 25.5,
@@ -8002,7 +8098,10 @@
    },
    "spread_index": 1.19,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 25.5,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 25.5 (6/19 mocks)"
   },
   {
    "consensus_rank": 34,
@@ -8010,7 +8109,7 @@
    "position": "S",
    "position_rank": "S2",
    "school": "Texas",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 37.7,
    "big_boards_counted": 18,
    "avg_mock": 25.0,
@@ -8073,7 +8172,10 @@
    },
    "spread_index": 1.02,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 25.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 25.0 (6/19 mocks)"
   },
   {
    "consensus_rank": 35,
@@ -8146,7 +8248,10 @@
    },
    "spread_index": 0.77,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 23.9,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 23.9 (15/19 mocks)"
   },
   {
    "consensus_rank": 36,
@@ -8154,7 +8259,7 @@
    "position": "DT",
    "position_rank": "DT3",
    "school": "Alabama",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 42.9,
    "big_boards_counted": 19,
    "avg_mock": 28.0,
@@ -8218,7 +8323,10 @@
    },
    "spread_index": 1.03,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 28.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 28.0 (4/19 mocks)"
   },
   {
    "consensus_rank": 37,
@@ -8287,7 +8395,10 @@
    },
    "spread_index": 0.8,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 21.6,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 21.6 (15/19 mocks)"
   },
   {
    "consensus_rank": 38,
@@ -8295,7 +8406,7 @@
    "position": "DT",
    "position_rank": "DT4",
    "school": "Texas Tech",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 42.1,
    "big_boards_counted": 19,
    "avg_mock": 23.9,
@@ -8359,7 +8470,10 @@
    },
    "spread_index": 1.27,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 23.9,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 23.9 (11/19 mocks)"
   },
   {
    "consensus_rank": 39,
@@ -8373,12 +8487,12 @@
    "avg_mock": 28.5,
    "mocks_counted": 2,
    "adjusted_avg_mock": 32.53,
-   "expected_draft_slot": 38.3,
+   "expected_draft_slot": 39.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 39.0,
-    "mock_anchor_adjusted_avg_mock": 32.53,
-    "mock_weight": 0.105,
-    "board_weight": 0.895
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 19.84,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -8408,29 +8522,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 21.5,
    "mock_sd": 4.95,
-   "slot_sd": 8.6,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 28,
+   "slot_sd": 8.37,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 29,
    "realistic_range_high": 49,
-   "realistic_range_label": "Picks 28 to 49",
+   "realistic_range_label": "Picks 29 to 49",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 38.32,
-    "scale": 4.742,
+    "mu": 39.0,
+    "scale": 4.614,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.992,
-    "pick_22": 0.972,
-    "pick_32": 0.808,
-    "pick_50": 0.086,
+    "pick_16": 0.994,
+    "pick_22": 0.978,
+    "pick_32": 0.836,
+    "pick_50": 0.093,
     "pick_100": 0.0
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 28.5,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 28.5 (2/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 40,
@@ -8438,7 +8555,7 @@
    "position": "DT",
    "position_rank": "DT5",
    "school": "Oklahoma",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 42.5,
    "big_boards_counted": 20,
    "avg_mock": 23.0,
@@ -8503,7 +8620,10 @@
    },
    "spread_index": 1.19,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 23.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 23.0 (4/19 mocks)"
   },
   {
    "consensus_rank": 41,
@@ -8511,7 +8631,7 @@
    "position": "S",
    "position_rank": "S4",
    "school": "LSU",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 40.1,
    "big_boards_counted": 18,
    "avg_mock": 24.8,
@@ -8574,7 +8694,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 24.8,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 24.8 (4/19 mocks)"
   },
   {
    "consensus_rank": 42,
@@ -8588,12 +8711,12 @@
    "avg_mock": 18.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.21,
-   "expected_draft_slot": 41.5,
+   "expected_draft_slot": 42.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 42.0,
-    "mock_anchor_adjusted_avg_mock": 32.21,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 21.82,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -8620,29 +8743,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 23.33,
    "mock_sd": null,
-   "slot_sd": 9.34,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 30,
+   "slot_sd": 9.08,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 31,
    "realistic_range_high": 53,
-   "realistic_range_label": "Picks 30 to 53",
+   "realistic_range_label": "Picks 31 to 53",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 41.48,
-    "scale": 5.15,
+    "mu": 42.0,
+    "scale": 5.007,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.994,
-    "pick_22": 0.98,
-    "pick_32": 0.874,
-    "pick_50": 0.174,
+    "pick_16": 0.995,
+    "pick_22": 0.984,
+    "pick_32": 0.891,
+    "pick_50": 0.183,
     "pick_100": 0.0
    },
    "spread_index": 1.1,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 18.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 43,
@@ -8656,12 +8782,12 @@
    "avg_mock": 23.5,
    "mocks_counted": 2,
    "adjusted_avg_mock": 32.0,
-   "expected_draft_slot": 41.8,
+   "expected_draft_slot": 43.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 43.0,
-    "mock_anchor_adjusted_avg_mock": 32.0,
-    "mock_weight": 0.105,
-    "board_weight": 0.895
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 29.45,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -8686,29 +8812,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 29.26,
    "mock_sd": 9.19,
-   "slot_sd": 11.88,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 27,
-   "realistic_range_high": 56,
-   "realistic_range_label": "Picks 27 to 56",
+   "slot_sd": 11.39,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 29,
+   "realistic_range_high": 57,
+   "realistic_range_label": "Picks 29 to 57",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 41.84,
-    "scale": 6.549,
+    "mu": 43.0,
+    "scale": 6.279,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.982,
-    "pick_22": 0.957,
-    "pick_32": 0.829,
-    "pick_50": 0.237,
+    "pick_16": 0.988,
+    "pick_22": 0.968,
+    "pick_32": 0.862,
+    "pick_50": 0.262,
     "pick_100": 0.0
    },
    "spread_index": 1.44,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 23.5,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 23.5 (2/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 44,
@@ -8716,7 +8845,7 @@
    "position": "WR",
    "position_rank": "WR8",
    "school": "Rutgers",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 45.0,
    "big_boards_counted": 19,
    "avg_mock": 29.0,
@@ -8780,7 +8909,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 29.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 29.0 (3/19 mocks)"
   },
   {
    "consensus_rank": 45,
@@ -8794,12 +8926,12 @@
    "avg_mock": 30.0,
    "mocks_counted": 2,
    "adjusted_avg_mock": 32.68,
-   "expected_draft_slot": 43.7,
+   "expected_draft_slot": 45.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 45.0,
-    "mock_anchor_adjusted_avg_mock": 32.68,
-    "mock_weight": 0.105,
-    "board_weight": 0.895
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 12.65,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -8828,29 +8960,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 16.31,
    "mock_sd": 0.0,
-   "slot_sd": 7.39,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 35,
+   "slot_sd": 6.35,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 37,
    "realistic_range_high": 53,
-   "realistic_range_label": "Picks 35 to 53",
+   "realistic_range_label": "Picks 37 to 53",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 43.7,
-    "scale": 4.074,
+    "mu": 45.0,
+    "scale": 3.501,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.999,
-    "pick_22": 0.996,
-    "pick_32": 0.952,
-    "pick_50": 0.194,
+    "pick_16": 1.0,
+    "pick_22": 0.999,
+    "pick_32": 0.979,
+    "pick_50": 0.217,
     "pick_100": 0.0
    },
    "spread_index": 0.69,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 30.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 30.0 (2/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 46,
@@ -8864,12 +8999,12 @@
    "avg_mock": 31.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.89,
-   "expected_draft_slot": 45.3,
+   "expected_draft_slot": 46.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 46.0,
-    "mock_anchor_adjusted_avg_mock": 32.89,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 12.26,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -8897,15 +9032,15 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 11.26,
    "mock_sd": null,
-   "slot_sd": 5.27,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 39,
-   "realistic_range_high": 52,
-   "realistic_range_label": "Picks 39 to 52",
+   "slot_sd": 4.38,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 41,
+   "realistic_range_high": 51,
+   "realistic_range_label": "Picks 41 to 51",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 45.31,
-    "scale": 2.906,
+    "mu": 46.0,
+    "scale": 2.417,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
@@ -8913,13 +9048,16 @@
    "sample_availability": {
     "pick_16": 1.0,
     "pick_22": 1.0,
-    "pick_32": 0.991,
-    "pick_50": 0.191,
+    "pick_32": 0.998,
+    "pick_50": 0.19,
     "pick_100": 0.0
    },
    "spread_index": 0.7,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 31.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 47,
@@ -8927,7 +9065,7 @@
    "position": "IOL",
    "position_rank": "IOL3",
    "school": "Notre Dame",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 44.1,
    "big_boards_counted": 15,
    "avg_mock": 24.7,
@@ -8987,7 +9125,10 @@
    },
    "spread_index": 0.74,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 24.7,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 24.7 (3/19 mocks)"
   },
   {
    "consensus_rank": 48,
@@ -9001,12 +9142,12 @@
    "avg_mock": 32.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.95,
-   "expected_draft_slot": 47.2,
+   "expected_draft_slot": 48.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 48.0,
-    "mock_anchor_adjusted_avg_mock": 32.95,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 10.57,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -9035,15 +9176,15 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 12.89,
    "mock_sd": null,
-   "slot_sd": 6.04,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 40,
-   "realistic_range_high": 55,
-   "realistic_range_label": "Picks 40 to 55",
+   "slot_sd": 5.02,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 42,
+   "realistic_range_high": 54,
+   "realistic_range_label": "Picks 42 to 54",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 47.21,
-    "scale": 3.33,
+    "mu": 48.0,
+    "scale": 2.767,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
@@ -9051,13 +9192,16 @@
    "sample_availability": {
     "pick_16": 1.0,
     "pick_22": 1.0,
-    "pick_32": 0.991,
-    "pick_50": 0.334,
+    "pick_32": 0.997,
+    "pick_50": 0.368,
     "pick_100": 0.0
    },
    "spread_index": 0.61,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 32.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 49,
@@ -9065,7 +9209,7 @@
    "position": "OT",
    "position_rank": "OT7",
    "school": "USC",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 49.6,
    "big_boards_counted": 15,
    "avg_mock": 28.0,
@@ -9125,7 +9269,10 @@
    },
    "spread_index": 1.06,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 28.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 28.0 (6/19 mocks)"
   },
   {
    "consensus_rank": 50,
@@ -9133,7 +9280,7 @@
    "position": "EDGE",
    "position_rank": "EDGE5",
    "school": "Clemson",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 46.8,
    "big_boards_counted": 14,
    "avg_mock": 29.3,
@@ -9192,7 +9339,10 @@
    },
    "spread_index": 1.13,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 29.3,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 29.3 (3/19 mocks)"
   },
   {
    "consensus_rank": 51,
@@ -9259,7 +9409,10 @@
    },
    "spread_index": 1.28,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 52,
@@ -9328,7 +9481,10 @@
    },
    "spread_index": 1.03,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 53,
@@ -9395,7 +9551,10 @@
    },
    "spread_index": 0.76,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 54,
@@ -9460,7 +9619,10 @@
    },
    "spread_index": 0.82,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 55,
@@ -9528,7 +9690,10 @@
    },
    "spread_index": 0.92,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 56,
@@ -9594,7 +9759,10 @@
    },
    "spread_index": 1.07,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 57,
@@ -9602,7 +9770,7 @@
    "position": "EDGE",
    "position_rank": "EDGE8",
    "school": "LSU",
-   "projected_range": "Round 1",
+   "projected_range": "Round 2",
    "avg_big_board": 52.7,
    "big_boards_counted": 10,
    "avg_mock": 27.2,
@@ -9657,7 +9825,10 @@
    },
    "spread_index": 0.82,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 27.2,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 27.2 (4/19 mocks)"
   },
   {
    "consensus_rank": 58,
@@ -9724,7 +9895,10 @@
    },
    "spread_index": 1.26,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 59,
@@ -9786,7 +9960,10 @@
    },
    "spread_index": 1.37,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 60,
@@ -9800,12 +9977,12 @@
    "avg_mock": 24.5,
    "mocks_counted": 2,
    "adjusted_avg_mock": 32.11,
-   "expected_draft_slot": 57.1,
+   "expected_draft_slot": 60.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 60.0,
-    "mock_anchor_adjusted_avg_mock": 32.11,
-    "mock_weight": 0.105,
-    "board_weight": 0.895
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 20.99,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -9830,29 +10007,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 20.85,
    "mock_sd": 4.95,
-   "slot_sd": 11.8,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 43,
-   "realistic_range_high": 71,
-   "realistic_range_label": "Picks 43 to 71",
+   "slot_sd": 8.12,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 50,
+   "realistic_range_high": 70,
+   "realistic_range_label": "Picks 50 to 70",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 57.06,
-    "scale": 6.503,
+    "mu": 60.0,
+    "scale": 4.474,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.998,
-    "pick_22": 0.996,
-    "pick_32": 0.981,
-    "pick_50": 0.762,
-    "pick_100": 0.001
+    "pick_16": 1.0,
+    "pick_22": 1.0,
+    "pick_32": 0.998,
+    "pick_50": 0.913,
+    "pick_100": 0.0
    },
    "spread_index": 0.97,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 24.5,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg 24.5 (2/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 61,
@@ -9866,12 +10046,12 @@
    "avg_mock": 27.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.68,
-   "expected_draft_slot": 59.5,
+   "expected_draft_slot": 61.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 61.0,
-    "mock_anchor_adjusted_avg_mock": 32.68,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 40.3,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -9895,29 +10075,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 36.97,
    "mock_sd": null,
-   "slot_sd": 15.72,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 40,
-   "realistic_range_high": 79,
-   "realistic_range_label": "Picks 40 to 79",
+   "slot_sd": 14.39,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 44,
+   "realistic_range_high": 78,
+   "realistic_range_label": "Picks 44 to 78",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 59.51,
-    "scale": 8.666,
+    "mu": 61.0,
+    "scale": 7.934,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.994,
-    "pick_22": 0.988,
-    "pick_32": 0.962,
-    "pick_50": 0.76,
-    "pick_100": 0.01
+    "pick_16": 0.997,
+    "pick_22": 0.993,
+    "pick_32": 0.976,
+    "pick_50": 0.81,
+    "pick_100": 0.008
    },
    "spread_index": 1.7,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 27.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 62,
@@ -9981,7 +10164,10 @@
    },
    "spread_index": 0.74,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 63,
@@ -9995,12 +10181,12 @@
    "avg_mock": 14.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.0,
-   "expected_draft_slot": 61.4,
+   "expected_draft_slot": 63.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 63.0,
-    "mock_anchor_adjusted_avg_mock": 32.0,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 40.73,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -10024,29 +10210,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 36.79,
    "mock_sd": null,
-   "slot_sd": 15.91,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 42,
-   "realistic_range_high": 81,
-   "realistic_range_label": "Picks 42 to 81",
+   "slot_sd": 14.32,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 46,
+   "realistic_range_high": 80,
+   "realistic_range_label": "Picks 46 to 80",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 61.37,
-    "scale": 8.77,
+    "mu": 63.0,
+    "scale": 7.896,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.995,
-    "pick_22": 0.99,
-    "pick_32": 0.968,
-    "pick_50": 0.795,
-    "pick_100": 0.013
+    "pick_16": 0.998,
+    "pick_22": 0.995,
+    "pick_32": 0.982,
+    "pick_50": 0.847,
+    "pick_100": 0.01
    },
    "spread_index": 1.47,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": 14.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 64,
@@ -10110,7 +10299,10 @@
    },
    "spread_index": 0.87,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 2"
+   "rank_tier": "Round 2",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 65,
@@ -10171,7 +10363,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 66,
@@ -10185,12 +10380,12 @@
    "avg_mock": 27.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.68,
-   "expected_draft_slot": 64.2,
+   "expected_draft_slot": 66.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 66.0,
-    "mock_anchor_adjusted_avg_mock": 32.68,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 15.06,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -10211,15 +10406,15 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 16.62,
    "mock_sd": null,
-   "slot_sd": 9.86,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 52,
-   "realistic_range_high": 76,
-   "realistic_range_label": "Picks 52 to 76",
+   "slot_sd": 6.47,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 58,
+   "realistic_range_high": 74,
+   "realistic_range_label": "Picks 58 to 74",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 64.25,
-    "scale": 5.436,
+    "mu": 66.0,
+    "scale": 3.567,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
@@ -10227,13 +10422,16 @@
    "sample_availability": {
     "pick_16": 1.0,
     "pick_22": 1.0,
-    "pick_32": 0.998,
-    "pick_50": 0.938,
-    "pick_100": 0.002
+    "pick_32": 1.0,
+    "pick_50": 0.99,
+    "pick_100": 0.0
    },
    "spread_index": 0.65,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": 27.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 67,
@@ -10296,7 +10494,10 @@
    },
    "spread_index": 1.19,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 68,
@@ -10357,7 +10558,10 @@
    },
    "spread_index": 1.18,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 69,
@@ -10417,7 +10621,10 @@
    },
    "spread_index": 1.17,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 70,
@@ -10479,7 +10686,10 @@
    },
    "spread_index": 0.98,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 71,
@@ -10542,7 +10752,10 @@
    },
    "spread_index": 0.91,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 72,
@@ -10605,7 +10818,10 @@
    },
    "spread_index": 0.85,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 73,
@@ -10666,7 +10882,10 @@
    },
    "spread_index": 1.32,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 74,
@@ -10728,7 +10947,10 @@
    },
    "spread_index": 0.75,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 75,
@@ -10786,7 +11008,10 @@
    },
    "spread_index": 0.87,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 76,
@@ -10845,7 +11070,10 @@
    },
    "spread_index": 0.43,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 77,
@@ -10906,7 +11134,10 @@
    },
    "spread_index": 0.83,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 78,
@@ -10967,7 +11198,10 @@
    },
    "spread_index": 1.19,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 79,
@@ -11028,7 +11262,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 80,
@@ -11089,7 +11326,10 @@
    },
    "spread_index": 1.21,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 81,
@@ -11149,7 +11389,10 @@
    },
    "spread_index": 1.21,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 82,
@@ -11209,7 +11452,10 @@
    },
    "spread_index": 1.36,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 83,
@@ -11271,7 +11517,10 @@
    },
    "spread_index": 1.26,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 84,
@@ -11332,7 +11581,10 @@
    },
    "spread_index": 0.82,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 85,
@@ -11393,7 +11645,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 86,
@@ -11407,12 +11662,12 @@
    "avg_mock": 28.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.74,
-   "expected_draft_slot": 83.2,
+   "expected_draft_slot": 86.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 86.0,
-    "mock_anchor_adjusted_avg_mock": 32.74,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 22.95,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -11431,15 +11686,15 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 22.07,
    "mock_sd": null,
-   "slot_sd": 14.67,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 65,
-   "realistic_range_high": 101,
-   "realistic_range_label": "Picks 65 to 101",
+   "slot_sd": 8.59,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 76,
+   "realistic_range_high": 96,
+   "realistic_range_label": "Picks 76 to 96",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 83.2,
-    "scale": 8.089,
+    "mu": 86.0,
+    "scale": 4.737,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
@@ -11447,13 +11702,16 @@
    "sample_availability": {
     "pick_16": 1.0,
     "pick_22": 1.0,
-    "pick_32": 0.998,
-    "pick_50": 0.985,
-    "pick_100": 0.118
+    "pick_32": 1.0,
+    "pick_50": 1.0,
+    "pick_100": 0.055
    },
    "spread_index": 0.74,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": 28.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 87,
@@ -11512,7 +11770,10 @@
    },
    "spread_index": 1.67,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 88,
@@ -11573,7 +11834,10 @@
    },
    "spread_index": 1.38,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 89,
@@ -11634,7 +11898,10 @@
    },
    "spread_index": 0.61,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 90,
@@ -11648,12 +11915,12 @@
    "avg_mock": 15.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.05,
-   "expected_draft_slot": 87.0,
+   "expected_draft_slot": 90.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 90.0,
-    "mock_anchor_adjusted_avg_mock": 32.05,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 190.65,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -11670,29 +11937,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 71.57,
    "mock_sd": null,
-   "slot_sd": 30.72,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 50,
+   "slot_sd": 27.86,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 56,
    "realistic_range_high": 124,
-   "realistic_range_label": "Picks 50 to 124",
+   "realistic_range_label": "Picks 56 to 124",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 86.95,
-    "scale": 16.936,
+    "mu": 90.0,
+    "scale": 15.36,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
-    "pick_16": 0.985,
-    "pick_22": 0.979,
-    "pick_32": 0.964,
-    "pick_50": 0.901,
-    "pick_100": 0.323
+    "pick_16": 0.992,
+    "pick_22": 0.989,
+    "pick_32": 0.978,
+    "pick_50": 0.933,
+    "pick_100": 0.35
    },
    "spread_index": 5.4,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": 15.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 91,
@@ -11752,7 +12022,10 @@
    },
    "spread_index": 0.63,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 92,
@@ -11813,7 +12086,10 @@
    },
    "spread_index": 0.67,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 93,
@@ -11874,7 +12150,10 @@
    },
    "spread_index": 1.03,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 94,
@@ -11933,7 +12212,10 @@
    },
    "spread_index": 1.3,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 95,
@@ -11991,7 +12273,10 @@
    },
    "spread_index": 1.52,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 96,
@@ -12052,7 +12337,10 @@
    },
    "spread_index": 0.99,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 97,
@@ -12113,7 +12401,10 @@
    },
    "spread_index": 0.98,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 98,
@@ -12174,7 +12465,10 @@
    },
    "spread_index": 0.81,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 99,
@@ -12235,7 +12529,10 @@
    },
    "spread_index": 0.72,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 100,
@@ -12294,7 +12591,10 @@
    },
    "spread_index": 1.35,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 3"
+   "rank_tier": "Round 3",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 101,
@@ -12354,7 +12654,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 102,
@@ -12415,7 +12718,10 @@
    },
    "spread_index": 0.8,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 103,
@@ -12473,7 +12779,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 104,
@@ -12532,7 +12841,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 105,
@@ -12591,7 +12903,10 @@
    },
    "spread_index": 1.48,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 106,
@@ -12650,7 +12965,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 107,
@@ -12710,7 +13028,10 @@
    },
    "spread_index": 0.78,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 108,
@@ -12768,7 +13089,10 @@
    },
    "spread_index": 0.67,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 109,
@@ -12825,7 +13149,10 @@
    },
    "spread_index": 1.23,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 110,
@@ -12885,7 +13212,10 @@
    },
    "spread_index": 1.16,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 111,
@@ -12899,12 +13229,12 @@
    "avg_mock": 31.0,
    "mocks_counted": 1,
    "adjusted_avg_mock": 32.89,
-   "expected_draft_slot": 106.9,
+   "expected_draft_slot": 111.0,
    "expected_slot_inputs": {
     "board_anchor_consensus_rank": 111.0,
-    "mock_anchor_adjusted_avg_mock": 32.89,
-    "mock_weight": 0.053,
-    "board_weight": 0.947
+    "mock_anchor_adjusted_avg_mock": null,
+    "mock_weight": 0.0,
+    "board_weight": 1.0
    },
    "board_std_dev": 26.48,
    "board_std_dev_basis": "sample_sd_verified_board_ranks",
@@ -12921,29 +13251,32 @@
    "consensus_equiv_sd_basis": "sample_sd_consensus_equiv_board_ranks",
    "board_spread_sd_shrunk": 30.43,
    "mock_sd": null,
-   "slot_sd": 21.08,
-   "slot_sd_basis": "board_spread_converted_plus_anchor_gap",
-   "realistic_range_low": 81,
-   "realistic_range_high": 132,
-   "realistic_range_label": "Picks 81 to 132",
+   "slot_sd": 11.85,
+   "slot_sd_basis": "board_spread_converted",
+   "realistic_range_low": 97,
+   "realistic_range_high": 125,
+   "realistic_range_label": "Picks 97 to 125",
    "availability_curve_params": {
     "model": "logistic",
-    "mu": 106.89,
-    "scale": 11.625,
+    "mu": 111.0,
+    "scale": 6.532,
     "continuity_correction": 0.5,
     "formula": "P(available at pick k) = 1 / (1 + exp((k - 0.5 - mu) / scale))"
    },
    "prob_drafted_in_257_picks": 1.0,
    "sample_availability": {
     "pick_16": 1.0,
-    "pick_22": 0.999,
-    "pick_32": 0.998,
-    "pick_50": 0.993,
-    "pick_100": 0.654
+    "pick_22": 1.0,
+    "pick_32": 1.0,
+    "pick_50": 1.0,
+    "pick_100": 0.853
    },
    "spread_index": 0.78,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": 31.0,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "R1 mock avg suppressed (1/19 mocks, thin sample)"
   },
   {
    "consensus_rank": 112,
@@ -13001,7 +13334,10 @@
    },
    "spread_index": 0.93,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 113,
@@ -13060,7 +13396,10 @@
    },
    "spread_index": 1.05,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 114,
@@ -13118,7 +13457,10 @@
    },
    "spread_index": 1.04,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 115,
@@ -13176,7 +13518,10 @@
    },
    "spread_index": 0.85,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 116,
@@ -13236,7 +13581,10 @@
    },
    "spread_index": 0.96,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 117,
@@ -13295,7 +13643,10 @@
    },
    "spread_index": 0.49,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 118,
@@ -13354,7 +13705,10 @@
    },
    "spread_index": 1.16,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 119,
@@ -13411,7 +13765,10 @@
    },
    "spread_index": 0.78,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 120,
@@ -13469,7 +13826,10 @@
    },
    "spread_index": 1.45,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 121,
@@ -13528,7 +13888,10 @@
    },
    "spread_index": 1.09,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 122,
@@ -13586,7 +13949,10 @@
    },
    "spread_index": 0.57,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 123,
@@ -13644,7 +14010,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 124,
@@ -13701,7 +14070,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 125,
@@ -13762,7 +14134,10 @@
    },
    "spread_index": 1.06,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 126,
@@ -13821,7 +14196,10 @@
    },
    "spread_index": 1.03,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 127,
@@ -13878,7 +14256,10 @@
    },
    "spread_index": 0.81,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 128,
@@ -13936,7 +14317,10 @@
    },
    "spread_index": 1.21,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 129,
@@ -13994,7 +14378,10 @@
    },
    "spread_index": 1.22,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 130,
@@ -14051,7 +14438,10 @@
    },
    "spread_index": 0.71,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 131,
@@ -14108,7 +14498,10 @@
    },
    "spread_index": 1.05,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 132,
@@ -14165,7 +14558,10 @@
    },
    "spread_index": 1.47,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 133,
@@ -14223,7 +14619,10 @@
    },
    "spread_index": 0.57,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 134,
@@ -14280,7 +14679,10 @@
    },
    "spread_index": 0.84,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 135,
@@ -14338,7 +14740,10 @@
    },
    "spread_index": 0.59,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 136,
@@ -14395,7 +14800,10 @@
    },
    "spread_index": 1.6,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 137,
@@ -14453,7 +14861,10 @@
    },
    "spread_index": 0.98,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 138,
@@ -14511,7 +14922,10 @@
    },
    "spread_index": 1.06,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 139,
@@ -14568,7 +14982,10 @@
    },
    "spread_index": 1.54,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 140,
@@ -14625,7 +15042,10 @@
    },
    "spread_index": 0.57,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 141,
@@ -14681,7 +15101,10 @@
    },
    "spread_index": 0.64,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 142,
@@ -14738,7 +15161,10 @@
    },
    "spread_index": 2.08,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 143,
@@ -14795,7 +15221,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 144,
@@ -14851,7 +15280,10 @@
    },
    "spread_index": 1.27,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 145,
@@ -14909,7 +15341,10 @@
    },
    "spread_index": 1.69,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 146,
@@ -14966,7 +15401,10 @@
    },
    "spread_index": 0.87,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 147,
@@ -15023,7 +15461,10 @@
    },
    "spread_index": 0.84,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 148,
@@ -15079,7 +15520,10 @@
    },
    "spread_index": 0.97,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 149,
@@ -15137,7 +15581,10 @@
    },
    "spread_index": 0.99,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 150,
@@ -15194,7 +15641,10 @@
    },
    "spread_index": 1.83,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 151,
@@ -15251,7 +15701,10 @@
    },
    "spread_index": 0.73,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 152,
@@ -15307,7 +15760,10 @@
    },
    "spread_index": 0.54,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 153,
@@ -15363,7 +15819,10 @@
    },
    "spread_index": 0.63,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 154,
@@ -15420,7 +15879,10 @@
    },
    "spread_index": 1.62,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 155,
@@ -15479,7 +15941,10 @@
    },
    "spread_index": 1.33,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 156,
@@ -15535,7 +16000,10 @@
    },
    "spread_index": 1.09,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 157,
@@ -15591,7 +16059,10 @@
    },
    "spread_index": 1.03,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 158,
@@ -15648,7 +16119,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 159,
@@ -15705,7 +16179,10 @@
    },
    "spread_index": 1.35,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 160,
@@ -15761,7 +16238,10 @@
    },
    "spread_index": 0.65,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 161,
@@ -15818,7 +16298,10 @@
    },
    "spread_index": 0.65,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 162,
@@ -15876,7 +16359,10 @@
    },
    "spread_index": 1.61,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 163,
@@ -15933,7 +16419,10 @@
    },
    "spread_index": 2.04,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 164,
@@ -15990,7 +16479,10 @@
    },
    "spread_index": 0.9,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 165,
@@ -16048,7 +16540,10 @@
    },
    "spread_index": 0.91,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 166,
@@ -16105,7 +16600,10 @@
    },
    "spread_index": 1.11,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 167,
@@ -16162,7 +16660,10 @@
    },
    "spread_index": 0.89,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 168,
@@ -16218,7 +16719,10 @@
    },
    "spread_index": 1.23,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 169,
@@ -16275,7 +16779,10 @@
    },
    "spread_index": 0.72,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 170,
@@ -16331,7 +16838,10 @@
    },
    "spread_index": 0.74,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Rounds 4-5"
+   "rank_tier": "Rounds 4-5",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 171,
@@ -16387,7 +16897,10 @@
    },
    "spread_index": 1.65,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 172,
@@ -16443,7 +16956,10 @@
    },
    "spread_index": 2.95,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 173,
@@ -16499,7 +17015,10 @@
    },
    "spread_index": 0.93,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 174,
@@ -16555,7 +17074,10 @@
    },
    "spread_index": 1.19,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 175,
@@ -16610,7 +17132,10 @@
    },
    "spread_index": 0.64,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 176,
@@ -16666,7 +17191,10 @@
    },
    "spread_index": 2.66,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 177,
@@ -16723,7 +17251,10 @@
    },
    "spread_index": 0.93,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 178,
@@ -16779,7 +17310,10 @@
    },
    "spread_index": 0.95,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 179,
@@ -16835,7 +17369,10 @@
    },
    "spread_index": 0.43,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 180,
@@ -16890,7 +17427,10 @@
    },
    "spread_index": 0.63,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 181,
@@ -16945,7 +17485,10 @@
    },
    "spread_index": 2.7,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 182,
@@ -17000,7 +17543,10 @@
    },
    "spread_index": 2.41,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 183,
@@ -17056,7 +17602,10 @@
    },
    "spread_index": 1.07,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 184,
@@ -17112,7 +17661,10 @@
    },
    "spread_index": 0.82,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 185,
@@ -17168,7 +17720,10 @@
    },
    "spread_index": 1.87,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 186,
@@ -17223,7 +17778,10 @@
    },
    "spread_index": 2.16,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 187,
@@ -17279,7 +17837,10 @@
    },
    "spread_index": 1.75,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 188,
@@ -17335,7 +17896,10 @@
    },
    "spread_index": 0.6,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 189,
@@ -17392,7 +17956,10 @@
    },
    "spread_index": 0.83,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 190,
@@ -17448,7 +18015,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 191,
@@ -17504,7 +18074,10 @@
    },
    "spread_index": 0.71,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 192,
@@ -17560,7 +18133,10 @@
    },
    "spread_index": 1.22,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 193,
@@ -17615,7 +18191,10 @@
    },
    "spread_index": 0.52,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 194,
@@ -17672,7 +18251,10 @@
    },
    "spread_index": 1.16,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 195,
@@ -17727,7 +18309,10 @@
    },
    "spread_index": 1.23,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 196,
@@ -17783,7 +18368,10 @@
    },
    "spread_index": 0.67,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 197,
@@ -17839,7 +18427,10 @@
    },
    "spread_index": 1.19,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 198,
@@ -17894,7 +18485,10 @@
    },
    "spread_index": 0.85,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 199,
@@ -17950,7 +18544,10 @@
    },
    "spread_index": 0.7,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 200,
@@ -18005,7 +18602,10 @@
    },
    "spread_index": 0.94,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 201,
@@ -18061,7 +18661,10 @@
    },
    "spread_index": 1.16,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 202,
@@ -18117,7 +18720,10 @@
    },
    "spread_index": 0.88,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 203,
@@ -18173,7 +18779,10 @@
    },
    "spread_index": 0.97,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 204,
@@ -18229,7 +18838,10 @@
    },
    "spread_index": 1.5,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 205,
@@ -18284,7 +18896,10 @@
    },
    "spread_index": 1.34,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 206,
@@ -18339,7 +18954,10 @@
    },
    "spread_index": 0.81,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 207,
@@ -18394,7 +19012,10 @@
    },
    "spread_index": 0.89,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 208,
@@ -18449,7 +19070,10 @@
    },
    "spread_index": 0.92,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 209,
@@ -18505,7 +19129,10 @@
    },
    "spread_index": 1.38,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 210,
@@ -18561,7 +19188,10 @@
    },
    "spread_index": 1.07,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 211,
@@ -18617,7 +19247,10 @@
    },
    "spread_index": 1.4,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 212,
@@ -18672,7 +19305,10 @@
    },
    "spread_index": 1.34,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 213,
@@ -18728,7 +19364,10 @@
    },
    "spread_index": 1.46,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 214,
@@ -18784,7 +19423,10 @@
    },
    "spread_index": 0.51,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 215,
@@ -18839,7 +19481,10 @@
    },
    "spread_index": 0.75,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 216,
@@ -18894,7 +19539,10 @@
    },
    "spread_index": 1.17,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 217,
@@ -18950,7 +19598,10 @@
    },
    "spread_index": 0.59,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 218,
@@ -19005,7 +19656,10 @@
    },
    "spread_index": 0.93,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 219,
@@ -19061,7 +19715,10 @@
    },
    "spread_index": 0.82,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 220,
@@ -19116,7 +19773,10 @@
    },
    "spread_index": 0.98,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 6"
+   "rank_tier": "Round 6",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 221,
@@ -19172,7 +19832,10 @@
    },
    "spread_index": 1.55,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 222,
@@ -19228,7 +19891,10 @@
    },
    "spread_index": 0.87,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 223,
@@ -19283,7 +19949,10 @@
    },
    "spread_index": 0.62,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 224,
@@ -19338,7 +20007,10 @@
    },
    "spread_index": 1.15,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 225,
@@ -19393,7 +20065,10 @@
    },
    "spread_index": 1.61,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 226,
@@ -19448,7 +20123,10 @@
    },
    "spread_index": 1.05,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 227,
@@ -19504,7 +20182,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 228,
@@ -19559,7 +20240,10 @@
    },
    "spread_index": 0.95,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 229,
@@ -19614,7 +20298,10 @@
    },
    "spread_index": 0.71,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 230,
@@ -19669,7 +20356,10 @@
    },
    "spread_index": 0.75,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 231,
@@ -19724,7 +20414,10 @@
    },
    "spread_index": 0.63,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 232,
@@ -19780,7 +20473,10 @@
    },
    "spread_index": 0.69,
    "consensus_agreement_tag": "Lock / Tight Consensus",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 233,
@@ -19835,7 +20531,10 @@
    },
    "spread_index": 1.1,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 234,
@@ -19890,7 +20589,10 @@
    },
    "spread_index": 0.73,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 235,
@@ -19945,7 +20647,10 @@
    },
    "spread_index": 0.88,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 236,
@@ -20000,7 +20705,10 @@
    },
    "spread_index": 0.75,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 237,
@@ -20055,7 +20763,10 @@
    },
    "spread_index": 1.23,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 238,
@@ -20110,7 +20821,10 @@
    },
    "spread_index": 0.66,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 239,
@@ -20165,7 +20879,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 240,
@@ -20220,7 +20937,10 @@
    },
    "spread_index": 0.95,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 241,
@@ -20275,7 +20995,10 @@
    },
    "spread_index": 1.51,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 242,
@@ -20330,7 +21053,10 @@
    },
    "spread_index": 1.3,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 243,
@@ -20386,7 +21112,10 @@
    },
    "spread_index": 0.98,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 244,
@@ -20441,7 +21170,10 @@
    },
    "spread_index": 0.52,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 245,
@@ -20496,7 +21228,10 @@
    },
    "spread_index": 0.68,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 246,
@@ -20551,7 +21286,10 @@
    },
    "spread_index": 1.12,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 247,
@@ -20606,7 +21344,10 @@
    },
    "spread_index": 0.77,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 248,
@@ -20661,7 +21402,10 @@
    },
    "spread_index": 0.72,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 249,
@@ -20716,7 +21460,10 @@
    },
    "spread_index": 1.71,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 250,
@@ -20771,7 +21518,10 @@
    },
    "spread_index": 0.87,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 251,
@@ -20826,7 +21576,10 @@
    },
    "spread_index": 2.01,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 252,
@@ -20883,7 +21636,10 @@
    },
    "spread_index": 1.41,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 253,
@@ -20939,7 +21695,10 @@
    },
    "spread_index": 1.19,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 254,
@@ -20994,7 +21753,10 @@
    },
    "spread_index": 1.06,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 255,
@@ -21049,7 +21811,10 @@
    },
    "spread_index": 1.09,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 256,
@@ -21104,7 +21869,10 @@
    },
    "spread_index": 1.66,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 257,
@@ -21159,7 +21927,10 @@
    },
    "spread_index": 0.67,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 258,
@@ -21214,7 +21985,10 @@
    },
    "spread_index": 0.86,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 259,
@@ -21269,7 +22043,10 @@
    },
    "spread_index": 0.8,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 260,
@@ -21324,7 +22101,10 @@
    },
    "spread_index": 0.55,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Round 7"
+   "rank_tier": "Round 7",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 261,
@@ -21379,7 +22159,10 @@
    },
    "spread_index": 1.34,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 262,
@@ -21433,7 +22216,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 263,
@@ -21488,7 +22274,10 @@
    },
    "spread_index": 0.89,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 264,
@@ -21543,7 +22332,10 @@
    },
    "spread_index": 0.52,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 265,
@@ -21597,7 +22389,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 266,
@@ -21651,7 +22446,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 267,
@@ -21706,7 +22504,10 @@
    },
    "spread_index": 1.15,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 268,
@@ -21761,7 +22562,10 @@
    },
    "spread_index": 0.89,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 269,
@@ -21817,7 +22621,10 @@
    },
    "spread_index": 1.55,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 270,
@@ -21872,7 +22679,10 @@
    },
    "spread_index": 1.98,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 271,
@@ -21927,7 +22737,10 @@
    },
    "spread_index": 0.54,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 272,
@@ -21982,7 +22795,10 @@
    },
    "spread_index": 0.99,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 273,
@@ -22037,7 +22853,10 @@
    },
    "spread_index": 1.73,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 274,
@@ -22091,7 +22910,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 275,
@@ -22146,7 +22968,10 @@
    },
    "spread_index": 0.88,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 276,
@@ -22201,7 +23026,10 @@
    },
    "spread_index": 0.75,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 277,
@@ -22255,7 +23083,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 278,
@@ -22310,7 +23141,10 @@
    },
    "spread_index": 0.53,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 279,
@@ -22365,7 +23199,10 @@
    },
    "spread_index": 0.79,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 280,
@@ -22419,7 +23256,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 281,
@@ -22474,7 +23314,10 @@
    },
    "spread_index": 0.53,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 282,
@@ -22529,7 +23372,10 @@
    },
    "spread_index": 0.77,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 283,
@@ -22584,7 +23430,10 @@
    },
    "spread_index": 0.66,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 284,
@@ -22638,7 +23487,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 285,
@@ -22694,7 +23546,10 @@
    },
    "spread_index": 1.3,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 286,
@@ -22748,7 +23603,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 287,
@@ -22803,7 +23661,10 @@
    },
    "spread_index": 1.11,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 288,
@@ -22860,7 +23721,10 @@
    },
    "spread_index": 1.81,
    "consensus_agreement_tag": "Polarizing / Wide Spread",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 289,
@@ -22915,7 +23779,10 @@
    },
    "spread_index": 0.62,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 290,
@@ -22969,7 +23836,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 291,
@@ -23023,7 +23893,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 292,
@@ -23077,7 +23950,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 293,
@@ -23134,7 +24010,10 @@
    },
    "spread_index": 1.0,
    "consensus_agreement_tag": "Moderate Spread",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 294,
@@ -23189,7 +24068,10 @@
    },
    "spread_index": 0.55,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 295,
@@ -23244,7 +24126,10 @@
    },
    "spread_index": 1.25,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 296,
@@ -23299,7 +24184,10 @@
    },
    "spread_index": 1.18,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 297,
@@ -23353,7 +24241,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 298,
@@ -23407,7 +24298,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 299,
@@ -23461,7 +24355,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   },
   {
    "consensus_rank": 300,
@@ -23515,7 +24412,10 @@
    },
    "spread_index": 1.24,
    "consensus_agreement_tag": "Thin Late Data",
-   "rank_tier": "Late Day 3 / Priority FA"
+   "rank_tier": "Late Day 3 / Priority FA",
+   "r1_mock_avg": null,
+   "r1_mocks_total": 19,
+   "r1_mock_avg_label": "no R1 mock avg (0/19 mocks)"
   }
  ]
 }

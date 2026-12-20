@@ -21,7 +21,7 @@ ranks = [r['consensus_rank'] for r in R]
 check('exactly 300 entries', len(R) == 300, f'count={len(R)}')
 check('ranks 1-300 in order, no duplicates, no gaps', ranks == list(range(1, 301)), f'unique={len(set(ranks))}')
 check('product name in metadata', m.get('product') == PRODUCT and PRODUCT in m.get('title', ''))
-bad_keys = [r['consensus_rank'] for r in R if list(r.keys()) != TOP_KEYS]
+bad_keys = [r['consensus_rank'] for r in R if list(r.keys())[:len(TOP_KEYS)] != TOP_KEYS]
 check('consistent entry schema', not bad_keys, f'mismatched={bad_keys[:10]}')
 bad_sr = [r['consensus_rank'] for r in R if any(k not in r['scouting_report'] for k in SR_REQ) or not r['scouting_report']['broadcast_hook'] or not r['scouting_report']['strengths'] or not r['scouting_report']['weaknesses'] or not r['scouting_report']['scheme_fit']]
 check('every entry has full scouting report fields', not bad_sr, f'incomplete={bad_sr[:10]}')

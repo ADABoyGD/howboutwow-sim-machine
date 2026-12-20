@@ -21,8 +21,11 @@ for f in ['scouting_reports_23_60','scouting_reports_61_120','scouting_reports_1
 
 def fmt_mock(p):
     if p['avg_mock'] is None or p['mocks_counted'] == 0:
-        return 'no Round 1 mock average'
-    return f"average mock {p['avg_mock']} ({p['mocks_counted']} mocks)"
+        return 'no R1 mock avg (0/19 mocks)'
+    if p['mocks_counted'] <= 1:
+        return f"R1 mock avg suppressed ({p['mocks_counted']}/19 mocks, thin sample)"
+    thin = ', thin sample' if p['mocks_counted'] <= 2 else ''
+    return f"R1 mock avg {p['avg_mock']} ({p['mocks_counted']}/19 mocks{thin})"
 
 def media_for(rank, p):
     L = LINKS[rank]
@@ -58,7 +61,7 @@ def build_top22(rank):
         stock = dsn
     if sr0.get('note') and rank not in NEW:
         stock += ' ' + sr0['note']
-    stock += f" Consensus No. {rank} and {p['position_rank']}, average big board {p['avg_big_board']} ({p['big_boards_counted']} boards), {fmt_mock(p)}."
+    stock += f" Consensus No. {rank} and {p['position_rank']}, big board avg {p['avg_big_board']} ({p['big_boards_counted']}/23 boards), {fmt_mock(p)}."
     fit = FIT_OVERRIDE.get(rank, sr0['scheme_fit'])
     sr = {
         'broadcast_hook': HOOKS[rank],
@@ -181,7 +184,7 @@ def entry_md(r, level='##'):
     L += ['**Strengths**'] + [f"- {s}" for s in sr['strengths']] + ['']
     L += ['**Weaknesses**'] + [f"- {s}" for s in sr['weaknesses']] + ['']
     L += [f"**Scheme fit / projection:** {sr['scheme_fit']}", '']
-    L += [f"**Draft range:** {r['projected_range']} | Avg big board: {r['avg_big_board']} ({r['big_boards_counted']} boards) | Avg mock: {na(r['avg_mock'])}" + (f" ({r['mocks_counted']} mocks)" if r['avg_mock'] is not None else ''), '']
+    L += [f"**Draft range:** {r['projected_range']} | big board avg {r['avg_big_board']} ({r['big_boards_counted']}/23 boards) | " + ("no R1 mock avg (0/19 mocks)" if r['avg_mock'] is None or r['mocks_counted']==0 else (f"R1 mock avg suppressed ({r['mocks_counted']}/19 mocks, thin sample)" if r['mocks_counted']<=1 else f"R1 mock avg {r['avg_mock']} ({r['mocks_counted']}/19 mocks" + (", thin sample" if r['mocks_counted']<=2 else "") + ")")), '']
     L += [f"**Stock note:** {sr['stock_note']}", '']
     if sr.get('note') and sr['note'] not in sr['stock_note']:
         L += [f"**Note:** {sr['note']}", '']
@@ -207,11 +210,11 @@ open(os.path.join(ROOT, 'reports/top_prospects_2027.md'), 'w', encoding='utf-8')
 full = [
  f'# {PRODUCT}', '',
  '## 2027 NFL Draft Scouting Reports: Consensus Ranks 1-300', '',
- 'Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com. Updated Saturday, Dec 19, 2026. 300 prospects in consensus order. Averages from 23 big boards and 19 mock drafts. Avg mock counts Round 1 mock appearances only; N/A means the player was not mocked in Round 1 on the tracked mocks. Scheme fits are written in league-neutral terms. Structured data: data/scouting_reports_2027_300.json.', '',
- '| Rank | Pos Rank | Player | Pos | School | Status | Avg Board | Avg Mock | Range |', '|---|---|---|---|---|---|---|---|---|',
+ 'Draftcaster Consensus Big Board, a How Bout Wow product hosted on howboutwow.com. Updated Saturday, Dec 19, 2026. 300 prospects in consensus order. Averages from 23 big boards and 19 Round 1 mocks. R1 mock avg counts Round 1 mock appearances only; suppressed means the player was mocked in 0 or 1 of 19 Round 1 mocks. Scheme fits are written in league-neutral terms. Structured data: data/scouting_reports_2027_300.json.', '',
+ '| Rank | Pos Rank | Player | Pos | School | Status | Big board avg | R1 mock avg | Range |', '|---|---|---|---|---|---|---|---|---|',
 ]
 for r in reports:
-    full.append(f"| {r['consensus_rank']} | {r['position_rank']} | {r['name']} | {r['position']} | {r['school']} | {r['draft_status']} | {r['avg_big_board']} | {na(r['avg_mock'])} | {r['projected_range']} |")
+    full.append(f"| {r['consensus_rank']} | {r['position_rank']} | {r['name']} | {r['position']} | {r['school']} | {r['draft_status']} | {r['avg_big_board']} ({r['big_boards_counted']}/23) | {('no R1 mock avg (0/19)' if r['avg_mock'] is None or r['mocks_counted']==0 else ('suppressed ('+str(r['mocks_counted'])+'/19)' if r['mocks_counted']<=1 else str(r['avg_mock'])+' ('+str(r['mocks_counted'])+'/19)'))} | {r['projected_range']} |")
 full.append('')
 body = '\n'.join(full) + '\n'
 sections = [(1, 60, 'Ranks 1-60'), (61, 120, 'Ranks 61-120'), (121, 180, 'Ranks 121-180'), (181, 240, 'Ranks 181-240'), (241, 300, 'Ranks 241-300')]
