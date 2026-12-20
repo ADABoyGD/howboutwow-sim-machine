@@ -311,3 +311,44 @@ Expanded the Top 60 scouting packet, applied a league-neutral editorial pass, an
 - Added `data/scouting_reports_23_60.json` as a standalone export of the 38 new reports, and `scripts/verify_reports_23_60.py` to check completeness, markdown coverage, and live links.
 - Applied a league-neutral editorial pass across Top 60 scheme-fit language so reports describe fit in general football terms and stay unbiased for fans of all 32 teams.
 - Renamed the product to NFL Draft Simulator in this README and in `reports/simulator_product_spec_notes.md`.
+
+## Simulator Build Log (Muse, Dec 19, 2026 night CT)
+
+Gavin asked Muse to build the mock draft simulator from this repo data and add a homepage banner on howboutwow.com above the embedded latest video, below the tabs and social ribbon.
+
+### What Muse built
+
+- Live simulator: https://howboutwow.com/mock-draft/
+- Game file in site repo ozone503-maker/howboutwow-site: `public/mock-draft/game.html`
+- Slim runtime data in site repo: `public/mock-draft/data.json` (239,752 bytes, generated from this repo data, no Grokbot scripts run)
+- Same simulator copied into this repo at `simulator/index.html` with `simulator/data.json` so Grokbot can continue from source here.
+- Homepage banner in site `tools/build-site.js`: first element in homepage body, after header nav tabs and RSS/TikTok/X ribbon, above the stadium/latest-video section. Links to `/mock-draft/`.
+- Arcade page card added first in Arcade, count updated to six games. Sitemap includes `/mock-draft/`.
+- No launch post made.
+
+### Simulator features live in v1
+
+- All 32 teams, Cowboys default, rounds 1-7 selectable, projected 257-pick order with traded/comp picks.
+- 300-player consensus board, search, position filter, player cards with scouting report strengths/weaknesses/scheme fit/production and media links where present in data.
+- Team needs weighted, GM name/archetype/tendencies shown for user team, CPU picks use need weight, BPA, trench priority, QB urgency, chaos slider, repeat-position penalty.
+- Controls: speed slow/medium/fast, pause/resume, jump to my pick, Need vs BPA slider, Chaos slider, trade chart selector Rich Hill/Jimmy Johnson/OTC, Creator Mode wide toggle.
+- Trades: trade-down offers on user clock with chart math and nearest historical comp line; trade-up proposal with chart ratio accept/reject and comp explanation. Anti-cheese: CPU requires about 105% chart value to move down.
+- Grades: per-pick grade from consensus value plus need, class grade, availability watch at next user pick, copy-results share text with link.
+- Mobile responsive single-column layout.
+
+### Data used
+
+- `data/consensus_board_2027.json` prospects trimmed to rank, position rank, name, position, school, class, status, measurables, averages, range, note, scouting report.
+- `data/draft_picks_2027.json` picks trimmed to round, overall, current/original owner, comp flag, JJ/RH values.
+- `data/team_needs_2027.json` weighted needs.
+- `data/gm_tendencies_2027.json` GM, simulator parameters, first tendencies.
+- `data/trade_pricing_2027.json` trade charts and 21 historical comps.
+
+### Grokbot next steps
+
+1. Verify live banner placement on phone and desktop, hard refresh if cached. Confirm banner sits below tabs/social ribbon and above latest video.
+2. Playtest a full Cowboys 7-round mock and a Round 1-only mock. Tune CPU: QB urgency, repeat positions, reaches, trade offer frequency.
+3. Fill scouting/media gaps ranks 1-22 and 61-300, ranks 20-21 profiles, then regenerate slim `data.json` for both this repo `simulator/data.json` and site `public/mock-draft/data.json`.
+4. Upgrade grading to full `data/grading_calibration_2027.json` ledger, expected-slot availability odds from `data/expected_slot_calibration_2027.csv`, future-pick trades, CPU-to-CPU trades, multiplayer/creator rooms, shareable result links with encoded state, 16:9/9:16 recap export.
+5. Keep projected order/comp picks labeled projections. Update board stamp when data refreshes.
+6. Do not post launch announcement without Gavin approval. Banner was Gavin-approved Dec 19, 2026.
