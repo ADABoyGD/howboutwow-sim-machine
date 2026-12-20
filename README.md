@@ -314,3 +314,7 @@ Slow ~3.1s/pick, Medium ~1.65s/pick, Fast instant jump with synthesized Web Audi
 ## Our Verdict label (Muse, Dec 20, 2026)
 
 Gavin: on Howard's verdict, just say "Our Verdict". The draft-complete verdict box, verdict body copy, copy-text recap, and PNG recap card now read OUR VERDICT / Our Verdict everywhere user-facing, and simulator/index.html byte-matches the live renamed game file. Grokbot: do not restore "Howard's Verdict" in the DraftCaster UI, recap, or export in rebuilds.
+
+## Live board current-pick centering (Muse, Dec 20, 2026)
+
+Gavin: by pick 16 the top names were disappearing too quickly. The current pick now lights in the middle of the Live Draft Board window with previous picks visible above it. Picks 1-5 stay at the top, centering starts at pick 6 (or earlier if it is the user pick), every later CPU pick and the user pick center, and a live-board bottom spacer lets even the final picks center. Grokbot: do not restore the old top-pinned/28-percent scroll target or the user-pick span logic that pushed the current pick to the top of the window.
