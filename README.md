@@ -202,3 +202,7 @@ What changed:
 - Team identifiers are text abbreviations with color chips, no team logos added.
 
 Grokbot next: playtest laptop and phone, check settings sheet and tabs, audit thin-sample discrepancies per directive above, keep three-column hierarchy and do not overwrite dashboard skin when updating data.
+
+## Dec 19, 2026 late fix: team dropdown and settings on load
+
+Gavin reported the team dropdown was blank and asked for settings up on load so it is clear where to start. Fixed in live site and simulator/index.html: all 32 teams are hard-coded in the select (alphabetical, Dallas Cowboys selected) so it is never blank before data.json loads, init preserves the chosen team, Draft settings panel is open on load with team/rounds/speed and a prominent Start Draft button inside it, and the panel closes when the draft starts. Grokbot: keep the hard-coded team options and open-on-load settings in future rebuilds.
