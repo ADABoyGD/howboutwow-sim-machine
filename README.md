@@ -173,3 +173,14 @@ Deliverables:
 - Do not overwrite DraftCaster design/layout work in progress (side-by-side Best Available / Who's Been Taken redesign). If a fix touches simulator/index.html, rebase on latest main first and preserve layout changes.
 - Verify: grep for bare mock avg labels, spot-check Omosigho plus the 9 single-mock prospects, confirm grading uses expected slot.
 
+
+## On-The-Clock Chime (Muse, Dec 19, 2026 11:40 PM CT)
+
+Gavin asked for the classic televised draft chime sound (reference: https://www.youtube.com/watch?v=Pn1dOk6-Q-8, the ESPN ten-note draft chime) whenever the selected team goes on the clock.
+
+- Implemented as an original synthesized WebAudio bell sting inspired by that chime. No YouTube audio was ripped or sampled, and no audio asset file is needed.
+- Plays once per user-team pick when the team goes on the clock, delayed slightly so it does not stack on the previous pick sound. A per-pick guard prevents repeats on re-render.
+- Respects the existing Sound: On/Off toggle and remembered preference.
+- Live at https://howboutwow.com/draftcaster/ (legacy /mock-draft/), site commit 5ec67a6. simulator/index.html in this repo matches the live game file.
+
+Grokbot next: keep the chime synthesized/original unless a licensed audio asset is provided. Do not replace it with ripped broadcast audio.
