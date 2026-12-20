@@ -267,3 +267,11 @@ simulator/index.html matches public/mock-draft/game.html from that commit.
 ## Dec 20, 2026 top-header cleanup
 Synced ozone503-maker/howboutwow-site PR #9, commit 6e653ce.
 Removed redundant inner .topnav and swapped the triple-repeat masthead for single-logo draftcaster-card.jpg.
+
+## Restart Draft end state (Muse, Dec 20, 2026)
+
+Gavin asked for a bold, prominent button to restart the draft when it is over. When the final pick is made, finish() now shows a DRAFT COMPLETE banner under the on-the-clock strip with a large gold RESTART DRAFT button, disables Pause/Jump, and keeps Copy Results enabled. Restart clears the timer and draft state, hides the banner, reopens Draft settings, resets the board/haul/offers/status, and focuses Start Draft in settings. The toolbar Restart button uses the same reset. Grokbot: keep the end-state banner and settings-open reset in rebuilds; do not leave a finished draft with only the small toolbar Restart.
+
+## Laptop full-viewport fill (Muse, Dec 20, 2026)
+
+Gavin's laptop Chrome screenshot at 100% showed wasted header/footer height and panels not filling the screen. On laptop widths the site wrapper now hides the ribbon, footer, and below-frame block, shrinks the site header to a 44px logo bar, and gives the DraftCaster iframe the rest of 100dvh. Inside DraftCaster the masthead is capped at 54px, toolbar/clock strip are compact, the workspace flexes to fill the remaining viewport height, and Live Draft Board / Best Available rows are larger and more readable. Grokbot: keep the one-screen laptop fill; do not restore the 170px wrapper deduction, 720px iframe minimum, or tall masthead on desktop.
