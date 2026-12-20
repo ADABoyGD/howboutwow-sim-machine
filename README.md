@@ -322,3 +322,13 @@ Gavin: by pick 16 the top names were disappearing too quickly. The current pick 
 ## Clickable drafted players in live board (Muse, Dec 20, 2026)
 
 Gavin asked if players in the live draft window can be clicked to look at their profile. Drafted rows in the Live Draft Board (Live and R1-R7 views) and My picks tab now open the existing top-anchored player profile dialog: the player name is a real button (keyboard Enter/Space, visible focus ring, aria-label "View profile for ..."), and clicking anywhere on a drafted row opens it too. Upcoming/on-clock rows are not clickable. Opening a profile does not pause the draft or change board follow/scroll behavior. Grokbot: keep drafted board rows clickable to the profile in rebuilds.
+
+## Dec 20, 2026 anti-repetition engine and 32-GM Need vs BPA rebuild
+Synced ozone503-maker/howboutwow-site PR #14, commit dad2e50.
+CPU pick and trade loops now use the anti-repetition engine: per-draft war rooms, soft selection, QB sanity with a Round 1 one-QB cap, a blue-chip floor, and organic CPU trades. All 32 teams carry verified 2020-2026 Need vs BPA scores. simulator/index.html and simulator/data.json match public/mock-draft/game.html and data.json from that commit.
+
+Study and audit artifacts:
+- reports/competitor-study/: 100-sim Draftcaster vs PFSN study report, comparison JSON, and raw 100-sim runs.
+- reports/anti-repetition/: anti-repetition audit and engine spec, 32-GM Need vs BPA table, three-way comparison, and new Draftcaster 100-sim results.
+
+Grokbot: keep the anti-repetition engine, verified GM Need vs BPA scores, and copy variety in rebuilds. Do not restore the old argmax CPU pick, stacked QB urgency, or trade-direction Need vs BPA proxy.
