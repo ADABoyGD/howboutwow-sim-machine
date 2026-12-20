@@ -318,3 +318,7 @@ Gavin: on Howard's verdict, just say "Our Verdict". The draft-complete verdict b
 ## Live board current-pick centering (Muse, Dec 20, 2026)
 
 Gavin: by pick 16 the top names were disappearing too quickly. The current pick now lights in the middle of the Live Draft Board window with previous picks visible above it. Picks 1-5 stay at the top, centering starts at pick 6 (or earlier if it is the user pick), every later CPU pick and the user pick center, and a live-board bottom spacer lets even the final picks center. Grokbot: do not restore the old top-pinned/28-percent scroll target or the user-pick span logic that pushed the current pick to the top of the window.
+
+## Clickable drafted players in live board (Muse, Dec 20, 2026)
+
+Gavin asked if players in the live draft window can be clicked to look at their profile. Drafted rows in the Live Draft Board (Live and R1-R7 views) and My picks tab now open the existing top-anchored player profile dialog: the player name is a real button (keyboard Enter/Space, visible focus ring, aria-label "View profile for ..."), and clicking anywhere on a drafted row opens it too. Upcoming/on-clock rows are not clickable. Opening a profile does not pause the draft or change board follow/scroll behavior. Grokbot: keep drafted board rows clickable to the profile in rebuilds.
