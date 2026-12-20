@@ -85,8 +85,8 @@ meta=dict(
   methodology=[
     f'Consensus rank is ordered by adjusted average big board rank across {nb} published big boards (latest edition per analyst).',
     'Adjusted average: when a board of 50 or more players leaves a prospect unranked, that board counts as its depth plus one. Boards shorter than 50 only count where the prospect appears.',
-    f'Average big board and average mock are simple means over the sources where the prospect appears; appearance counts are stored.',
-    f'Average mock: mean pick across {nm} December mock drafts (latest per analyst or outlet). Adjusted mock counts a prospect missing from a Round 1 mock as pick 33 and drives projected range.',
+    f'Big board avg and R1 mock avg are simple means over the sources where the prospect appears; appearance counts are stored.',
+    f'R1 mock avg: mean pick across {nm} December mock drafts (latest per analyst or outlet). Adjusted R1 mock avg counts a prospect missing from a Round 1 mock as pick 33.',
     'Projected range from adjusted mock: Top 5 (<=5.5), Top 10 (<=10.5), Mid 1st (<=20.5), Late 1st (<=32.5 with 5+ mock appearances), Late 1st / Day 2 (<=32.5 with fewer), Day 2 (no Round 1 mock appearances).',
     'Players reported returning to school (Dante Moore, Oregon; Devon Dampier, Utah) are excluded.',
     'Reference aggregates (MDDB consensus big board and mock, PFN industry consensus, ESPN consensus top 10) are stored for comparison but not averaged in.',
@@ -107,7 +107,7 @@ L.append('# 2027 NFL Draft: Radio-Ready Scouting Reports')
 L.append('')
 L.append(f'Profiler Consensus Big Board, updated Saturday, Dec 19, 2026. Averages from {nb} big boards and {nm} mock drafts.')
 L.append('')
-L.append('| Rank | Pos Rank | Player | Pos | School | Avg Board | Avg Mock | Range |')
+L.append('| Rank | Pos Rank | Player | Pos | School | Big board avg | R1 mock avg | Range |')
 L.append('|---|---|---|---|---|---|---|---|')
 for p in prospects[:25]:
     L.append(f"| {p['consensus_rank']} | {p['position_rank']} | {p['name']} | {p['position']} | {p['school']} | {p['avg_big_board']} | {p['avg_mock'] if p['avg_mock'] is not None else 'NR'} | {p['projected_range']} |")
@@ -130,7 +130,7 @@ for p in order:
     L.append(f"**Scheme fit / projection:** {s['scheme_fit']}")
     L.append('')
     am = p['avg_mock'] if p['avg_mock'] is not None else 'NR'
-    L.append(f"**Draft range:** {p['projected_range']} | Avg big board: {p['avg_big_board']} ({p['big_boards_counted']} boards) | Avg mock: {am} ({p['mocks_counted']} mocks)")
+    L.append(f"**Draft range:** {p['projected_range']} | big board avg {p['avg_big_board']} ({p['big_boards_counted']}/23 boards) | R1 mock avg {am} ({p['mocks_counted']}/19 mocks)")
     if s.get('note'):
         L.append('')
         L.append(f"**Note:** {s['note']}")

@@ -106,9 +106,9 @@ meta=dict(title='Profiler 2027 NFL Draft Consensus Big Board (Top 300)', last_up
    'Consensus score: each board rank is divided by that board\'s depth, giving a share of the board. When a board of 50 or more players leaves a prospect unranked, it counts as (depth plus one) divided by depth. Boards shorter than 50 only count where the prospect appears. The score is the mean of those values; lower is better.',
    'Why the change from the top 60 edition: with boards ranging from 25 to 600 deep, the earlier rank-based adjusted average compressed ranks past 100 and lifted players listed on only one deep board. The depth-adjusted score keeps the top of the board stable and orders the full 300 fairly.',
    'Deep boards fetched Dec 19, 2026: Drafttek full board (600), PFN board by Cummings and Infante (340), CBS Sports / Mike Renner top 200 (Dec 9), Tankathon overall board (173, refreshed Dec 19).',
-   'Average big board and average mock are simple means over the sources where the prospect appears; appearance counts are stored.',
-   f'Average mock: mean pick across {nm} December Round 1 mock drafts. Players not mocked in Round 1 show null in JSON and N/A in the CSV.',
-   'Projected range: Top 5 or Top 10 when the adjusted mock average (missing Round 1 appearances count as pick 33) is 5.5 or less, or 10.5 or less. Otherwise Round 1 for consensus ranks 1 to 32 or players in 3 or more Round 1 mocks; Round 2 for ranks 33 to 64; Round 3 for 65 to 100; Rounds 4-5 for 101 to 170; Rounds 6-7 for 171 to 260; Late Day 3 / Priority FA for 261 to 300.',
+   'Big board avg and R1 mock avg are simple means over the sources where the prospect appears; appearance counts are stored.',
+   f'R1 mock avg: mean pick across {nm} December Round 1 mock drafts where the player was mocked in Round 1. Players not mocked in Round 1 show null in JSON and N/A in the CSV.',
+   'Projected range: Top 5 or Top 10 when expected slot is in Round 1 and the adjusted R1 mock average (missing Round 1 appearances count as pick 33) is 5.5 or less, or 10.5 or less. Otherwise the band follows expected_draft_slot.',
    'Players listed as returning to school on the PFN declarations tracker (plus Dante Moore and Devon Dampier) are excluded: '+', '.join(n for n,_ in sorted(excluded))+'.',
    'Reference aggregates (MDDB consensus big board and mock, PFN industry consensus, ESPN consensus top 10) are stored for comparison but not averaged in. MDDB consensus and position boards show only the top 100 or about 12 per position publicly.',
    'Measurables: CBS Sports prospect rankings first, then Drafttek, PFN, Tankathon. Class: Drafttek class codes, then PFN, then CBS.',
@@ -123,9 +123,9 @@ for s in c['sources']:
 json.dump(dict(metadata=meta,sources=srcs,prospects=prospects),open(f'{DATA}/consensus_board_2027.json','w'),indent=2,ensure_ascii=False)
 with open(f'{DATA}/consensus_board_2027.csv','w',newline='') as f:
     w=csv.writer(f)
-    w.writerow(['consensus_rank','pos_rank','player','pos','school','class','draft_status','height','weight','avg_big_board','big_boards_counted','consensus_score','avg_mock','mocks_counted','projected_range','previous_top60_rank','has_scouting_report','note'])
+    w.writerow(['consensus_rank','pos_rank','player','pos','school','class','draft_status','height','weight','avg_big_board','big_boards_counted','consensus_score','r1_mock_avg','mocks_counted','r1_mocks_total','projected_range','previous_top60_rank','has_scouting_report','note'])
     for p in prospects:
-        w.writerow([p['consensus_rank'],p['position_rank'],p['name'],p['position'],p['school'],p['class_year'],p['draft_status'],p['height'],p['weight'],p['avg_big_board'],p['big_boards_counted'],p['consensus_score'],p['avg_mock'] if p['avg_mock'] is not None else 'N/A',p['mocks_counted'],p['projected_range'],p['previous_top60_rank'] or '', 'yes' if 'scouting_report' in p else '', p['note']])
+        w.writerow([p['consensus_rank'],p['position_rank'],p['name'],p['position'],p['school'],p['class_year'],p['draft_status'],p['height'],p['weight'],p['avg_big_board'],p['big_boards_counted'],p['consensus_score'],p['avg_mock'] if p['avg_mock'] is not None else 'N/A',p['mocks_counted'],19,p['projected_range'],p['previous_top60_rank'] or '', 'yes' if 'scouting_report' in p else '', p['note']])
 json.dump(dict(last_updated='2026-12-19', depth=300, sources=srcs), open(f'{DATA}/sources_2027.json','w'), indent=2)
 print('prospects',len(prospects),'reports',sum('scouting_report' in p for p in prospects))
 print('excluded',sorted(excluded))

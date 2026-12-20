@@ -2,72 +2,73 @@
 
 ## 2027 NFL Draft: Radio-Ready Scouting Reports, Top 60
 
-Draftcaster Consensus Big Board (Top 300), a How Bout Wow product hosted on howboutwow.com. Updated Saturday, Dec 19, 2026. Averages from 23 big boards and 19 mock drafts. Ranks reflect the 300-player edition, which uses a depth-adjusted consensus score.
+Draftcaster Consensus Big Board (Top 300), a How Bout Wow product hosted on howboutwow.com. Updated Saturday, Dec 19, 2026. Averages from 23 big boards and 19 Round 1 mocks. Ranks reflect the 300-player edition, which uses a depth-adjusted consensus score. R1 mock avg is the conditional Round 1-only mean and is shown with mocks counted / 19. Big board avg is shown with boards counted / 23.
 
 All 60 Top 60 prospects are listed below in consensus order, including No. 20 Boubacar Traore and No. 21 Trey'Dez Green, whose full reports were newly researched and added in the Dec 19 merge. Every prospect carries a broadcast hook, production, strengths, weaknesses, a league-neutral scheme fit, draft range and live-checked player card links. The full 300-player set is in reports/scouting_reports_2027_300.md and data/scouting_reports_2027_300.json.
 
-| Rank | Pos Rank | Player | Pos | School | Avg Board | Avg Mock | Range |
-|---|---|---|---|---|---|---|---|
-| 1 | WR1 | Jeremiah Smith | WR | Ohio State | 1.1 | 1.8 | Top 5 |
-| 2 | CB1 | Leonard Moore | CB | Notre Dame | 3.3 | 5.2 | Top 5 |
-| 3 | EDGE1 | Colin Simmons | EDGE | Texas | 3.5 | 2.9 | Top 5 |
-| 4 | WR2 | Charlie Becker | WR | Indiana | 6.5 | 10.9 | Round 1 |
-| 5 | EDGE2 | Dylan Stewart | EDGE | South Carolina | 5.5 | 7.5 | Top 10 |
-| 6 | QB1 | Drew Mestemaker | QB | Oklahoma State | 8.6 | 1.9 | Top 5 |
-| 7 | LB1 | Chris Cole | LB | Georgia | 9.4 | 13.1 | Round 1 |
-| 8 | OT1 | Jordan Seaton | OT | LSU | 12.7 | 7.6 | Top 10 |
-| 9 | CB2 | Ashton Hampton | CB | Clemson | 16.0 | 11.8 | Round 1 |
-| 10 | CB3 | Ellis Robinson IV | CB | Georgia | 14.4 | 14.5 | Round 1 |
-| 11 | DT1 | Xavier Gilliam | DT | Tennessee | 17.6 | 11.2 | Round 1 |
-| 12 | QB2 | CJ Carr | QB | Notre Dame | 18.7 | 6.2 | Top 10 |
-| 13 | DT2 | Will Echoles | DT | Ole Miss | 17.0 | 16.5 | Round 1 |
-| 14 | RB1 | Jadan Baugh | RB | Florida | 22.0 | 24.1 | Round 1 |
-| 15 | IOL1 | Greg Johnson | IOL | Minnesota | 21.4 | 24.1 | Round 1 |
-| 16 | WR3 | Nick Marsh | WR | Indiana | 21.5 | 20.0 | Round 1 |
-| 17 | OT2 | Zereoue Williams | OT | Utah | 24.7 | 14.8 | Round 1 |
-| 18 | QB3 | Austin Simmons | QB | Missouri | 22.9 | 9.0 | Top 10 |
-| 19 | QB4 | Darian Mensah | QB | Miami (FL) | 24.1 | 15.9 | Round 1 |
-| 20 | EDGE3 | Boubacar Traore | EDGE | Notre Dame | 26.5 | 18.1 | Round 1 |
-| 21 | TE1 | Trey'Dez Green | TE | LSU | 26.1 | 26.1 | Round 1 |
-| 22 | QB5 | Trinidad Chambliss | QB | Ole Miss | 30.6 | 24.2 | Round 1 |
-| 23 | OT3 | Trevor Lauck | OT | Iowa | 21.8 | 19.3 | Round 1 |
-| 24 | S1 | KJ Bolden | S | Georgia | 26.0 | 23.0 | Round 1 |
-| 25 | IOL2 | Kade Pieper | IOL | Iowa | 26.7 | 24.7 | Round 1 |
-| 26 | OT4 | Lance Heard | OT | Kentucky | 30.7 | 29.1 | Round 1 |
-| 27 | CB4 | Kelley Jones | CB | Mississippi State | 30.8 | 22.2 | Round 1 |
-| 28 | TE2 | Jamari Johnson | TE | Oregon | 31.5 | 29.6 | Round 1 |
-| 29 | WR4 | Reed Harris | WR | Arizona State | 32.5 | 23.0 | Round 1 |
-| 30 | EDGE4 | Yhonzae Pierre | EDGE | Alabama | 31.6 | 22.3 | Round 1 |
-| 31 | WR5 | Cam Coleman | WR | Texas | 34.5 | 25.6 | Round 1 |
-| 32 | QB6 | Arch Manning | QB | Texas | 30.2 | 17.6 | Round 1 |
-| 33 | OT5 | Trevor Goosby | OT | Texas | 37.2 | 25.5 | Round 1 |
-| 34 | S2 | Jelani McDonald | S | Texas | 37.7 | 25.0 | Round 1 |
-| 35 | LB2 | Kyngstonn Viliamu-Asa | LB | Notre Dame | 34.9 | 23.9 | Round 1 |
-| 36 | DT3 | Devan Thompkins | DT | Alabama | 42.9 | 28.0 | Round 1 |
-| 37 | WR6 | Jackson Harris | WR | LSU | 30.9 | 21.6 | Round 1 |
-| 38 | DT4 | A.J. Holmes Jr | DT | Texas Tech | 42.1 | 23.9 | Round 1 |
-| 39 | S3 | Brauntae Johnson | S | Notre Dame | 41.1 | 28.5 | Round 2 |
-| 40 | DT5 | David Stone | DT | Oklahoma | 42.5 | 23.0 | Round 1 |
-| 41 | S4 | Ty Benefield | S | LSU | 40.1 | 24.8 | Round 1 |
-| 42 | S5 | Kingston Lopa | S | California | 46.2 | 18.0 | Round 2 |
-| 43 | WR7 | Ryan Coleman-Williams | WR | Alabama | 43.2 | 23.5 | Round 2 |
-| 44 | WR8 | KJ Duff | WR | Rutgers | 45.0 | 29.0 | Round 1 |
-| 45 | DT6 | A'Mauri Washington | DT | Oregon | 43.9 | 30.0 | Round 2 |
-| 46 | OT6 | Cayden Green | OT | Missouri | 37.8 | 31.0 | Round 2 |
-| 47 | IOL3 | Anthonie Knapp | IOL | Notre Dame | 44.1 | 24.7 | Round 1 |
-| 48 | TE3 | Luke Reynolds | TE | Virginia Tech | 48.8 | 32.0 | Round 2 |
-| 49 | OT7 | Elijah Paige | OT | USC | 49.6 | 28.0 | Round 1 |
-| 50 | EDGE5 | Will Heldt | EDGE | Clemson | 46.8 | 29.3 | Round 1 |
-| 51 | RB2 | Kewan Lacy | RB | Ole Miss | 49.6 | N/A | Round 2 |
-| 52 | EDGE6 | Clev Lubin | EDGE | Louisville | 53.0 | N/A | Round 2 |
-| 53 | WR9 | Deuce Alexander | WR | Ole Miss | 53.7 | N/A | Round 2 |
-| 54 | DT7 | Justin Scott | DT | Miami (FL) | 55.0 | N/A | Round 2 |
-| 55 | EDGE7 | Princewill Umanmielen | EDGE | LSU | 50.4 | N/A | Round 2 |
-| 56 | DT8 | Ahmad Moten Sr. | DT | Miami (FL) | 49.4 | N/A | Round 2 |
-| 57 | EDGE8 | Jordan Ross | EDGE | LSU | 52.7 | 27.2 | Round 1 |
-| 58 | OT8 | Carter Smith | OT | Indiana | 54.6 | N/A | Round 2 |
-| 59 | OT9 | Melvin Siani | OT | Texas | 58.3 | N/A | Round 2 |
-| 60 | EDGE9 | Matayo Uiagalelei | EDGE | Oregon | 49.7 | 24.5 | Round 2 |
+
+| Rank | Pos Rank | Player | Pos | School | Big board avg | R1 mock avg | Range | Expected slot |
+|---|---|---|---|---|---|---|---|---|
+| 1 | WR1 | Jeremiah Smith | WR | Ohio State | 1.1 (23/23) | 1.8 (19/19) | Top 5 | 1.8 |
+| 2 | CB1 | Leonard Moore | CB | Notre Dame | 3.3 (23/23) | 5.2 (19/19) | Top 5 | 5.2 |
+| 3 | EDGE1 | Colin Simmons | EDGE | Texas | 3.5 (23/23) | 2.9 (19/19) | Top 5 | 3.0 |
+| 4 | WR2 | Charlie Becker | WR | Indiana | 6.5 (22/23) | 10.9 (19/19) | Round 1 | 10.9 |
+| 5 | EDGE2 | Dylan Stewart | EDGE | South Carolina | 5.5 (23/23) | 7.5 (19/19) | Top 10 | 7.5 |
+| 6 | QB1 | Drew Mestemaker | QB | Oklahoma State | 8.6 (22/23) | 1.9 (19/19) | Top 5 | 1.9 |
+| 7 | LB1 | Chris Cole | LB | Georgia | 9.4 (21/23) | 13.1 (19/19) | Round 1 | 13.1 |
+| 8 | OT1 | Jordan Seaton | OT | LSU | 12.7 (23/23) | 7.6 (19/19) | Top 10 | 7.6 |
+| 9 | CB2 | Ashton Hampton | CB | Clemson | 16.0 (22/23) | 11.8 (19/19) | Round 1 | 11.8 |
+| 10 | CB3 | Ellis Robinson IV | CB | Georgia | 14.4 (23/23) | 14.5 (19/19) | Round 1 | 14.5 |
+| 11 | DT1 | Xavier Gilliam | DT | Tennessee | 17.6 (21/23) | 11.2 (19/19) | Round 1 | 11.2 |
+| 12 | QB2 | CJ Carr | QB | Notre Dame | 18.7 (23/23) | 6.2 (19/19) | Top 10 | 6.2 |
+| 13 | DT2 | Will Echoles | DT | Ole Miss | 17.0 (22/23) | 16.5 (19/19) | Round 1 | 16.5 |
+| 14 | RB1 | Jadan Baugh | RB | Florida | 22.0 (21/23) | 24.1 (16/19) | Round 1 | 23.7 |
+| 15 | IOL1 | Greg Johnson | IOL | Minnesota | 21.4 (21/23) | 24.1 (19/19) | Round 1 | 24.1 |
+| 16 | WR3 | Nick Marsh | WR | Indiana | 21.5 (21/23) | 20.0 (18/19) | Round 1 | 20.4 |
+| 17 | OT2 | Zereoue Williams | OT | Utah | 24.7 (21/23) | 14.8 (17/19) | Round 1 | 16.7 |
+| 18 | QB3 | Austin Simmons | QB | Missouri | 22.9 (20/23) | 9.0 (19/19) | Top 10 | 9.0 |
+| 19 | QB4 | Darian Mensah | QB | Miami (FL) | 24.1 (23/23) | 15.9 (19/19) | Round 1 | 15.9 |
+| 20 | EDGE3 | Boubacar Traore | EDGE | Notre Dame | 26.5 (21/23) | 18.1 (17/19) | Round 1 | 19.7 |
+| 21 | TE1 | Trey'Dez Green | TE | LSU | 26.1 (22/23) | 26.1 (10/19) | Round 1 | 25.4 |
+| 22 | QB5 | Trinidad Chambliss | QB | Ole Miss | 30.6 (20/23) | 24.2 (6/19) | Round 1 | 24.6 |
+| 23 | OT3 | Trevor Lauck | OT | Iowa | 21.8 (22/23) | 19.3 (18/19) | Round 1 | 20.2 |
+| 24 | S1 | KJ Bolden | S | Georgia | 26.0 (22/23) | 23.0 (16/19) | Round 1 | 24.5 |
+| 25 | IOL2 | Kade Pieper | IOL | Iowa | 26.7 (20/23) | 24.7 (12/19) | Round 1 | 26.7 |
+| 26 | OT4 | Lance Heard | OT | Kentucky | 30.7 (19/23) | 29.1 (11/19) | Round 1 | 28.7 |
+| 27 | CB4 | Kelley Jones | CB | Mississippi State | 30.8 (21/23) | 22.2 (17/19) | Round 1 | 23.7 |
+| 28 | TE2 | Jamari Johnson | TE | Oregon | 31.5 (22/23) | 29.6 (7/19) | Round 1 | 29.4 |
+| 29 | WR4 | Reed Harris | WR | Arizona State | 32.5 (20/23) | 23.0 (13/19) | Round 1 | 27.1 |
+| 30 | EDGE4 | Yhonzae Pierre | EDGE | Alabama | 31.6 (20/23) | 22.3 (6/19) | Round 1 | 29.9 |
+| 31 | WR5 | Cam Coleman | WR | Texas | 34.5 (20/23) | 25.6 (5/19) | Round 1 | 31.0 |
+| 32 | QB6 | Arch Manning | QB | Texas | 30.2 (18/23) | 17.6 (8/19) | Round 1 | 29.7 |
+| 33 | OT5 | Trevor Goosby | OT | Texas | 37.2 (19/23) | 25.5 (6/19) | Round 2 | 32.3 |
+| 34 | S2 | Jelani McDonald | S | Texas | 37.7 (18/23) | 25.0 (6/19) | Round 2 | 32.9 |
+| 35 | LB2 | Kyngstonn Viliamu-Asa | LB | Notre Dame | 34.9 (20/23) | 23.9 (15/19) | Round 1 | 27.7 |
+| 36 | DT3 | Devan Thompkins | DT | Alabama | 42.9 (19/23) | 28.0 (4/19) | Round 2 | 35.1 |
+| 37 | WR6 | Jackson Harris | WR | LSU | 30.9 (16/23) | 21.6 (15/19) | Round 1 | 26.7 |
+| 38 | DT4 | A.J. Holmes Jr | DT | Texas Tech | 42.1 (19/23) | 23.9 (11/19) | Round 2 | 32.1 |
+| 39 | S3 | Brauntae Johnson | S | Notre Dame | 41.1 (18/23) | 28.5 (2/19) thin | Round 2 | 39.0 |
+| 40 | DT5 | David Stone | DT | Oklahoma | 42.5 (20/23) | 23.0 (4/19) | Round 2 | 38.1 |
+| 41 | S4 | Ty Benefield | S | LSU | 40.1 (18/23) | 24.8 (4/19) | Round 2 | 38.9 |
+| 42 | S5 | Kingston Lopa | S | California | 46.2 (15/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 42.0 |
+| 43 | WR7 | Ryan Coleman-Williams | WR | Alabama | 43.2 (13/23) | 23.5 (2/19) thin | Round 2 | 43.0 |
+| 44 | WR8 | KJ Duff | WR | Rutgers | 45.0 (19/23) | 29.0 (3/19) | Round 2 | 42.2 |
+| 45 | DT6 | A'Mauri Washington | DT | Oregon | 43.9 (17/23) | 30.0 (2/19) thin | Round 2 | 45.0 |
+| 46 | OT6 | Cayden Green | OT | Missouri | 37.8 (16/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 46.0 |
+| 47 | IOL3 | Anthonie Knapp | IOL | Notre Dame | 44.1 (15/23) | 24.7 (3/19) | Round 2 | 44.6 |
+| 48 | TE3 | Luke Reynolds | TE | Virginia Tech | 48.8 (17/23) | R1 mock avg suppressed (1/19 mocks, thin sample) | Round 2 | 48.0 |
+| 49 | OT7 | Elijah Paige | OT | USC | 49.6 (15/23) | 28.0 (6/19) | Round 2 | 43.4 |
+| 50 | EDGE5 | Will Heldt | EDGE | Clemson | 46.8 (14/23) | 29.3 (3/19) | Round 2 | 47.2 |
+| 51 | RB2 | Kewan Lacy | RB | Ole Miss | 49.6 (14/23) | no R1 mock avg (0/19 mocks) | Round 2 | 51.0 |
+| 52 | EDGE6 | Clev Lubin | EDGE | Louisville | 53.0 (16/23) | no R1 mock avg (0/19 mocks) | Round 2 | 52.0 |
+| 53 | WR9 | Deuce Alexander | WR | Ole Miss | 53.7 (14/23) | no R1 mock avg (0/19 mocks) | Round 2 | 53.0 |
+| 54 | DT7 | Justin Scott | DT | Miami (FL) | 55.0 (12/23) | no R1 mock avg (0/19 mocks) | Round 2 | 54.0 |
+| 55 | EDGE7 | Princewill Umanmielen | EDGE | LSU | 50.4 (15/23) | no R1 mock avg (0/19 mocks) | Round 2 | 55.0 |
+| 56 | DT8 | Ahmad Moten Sr. | DT | Miami (FL) | 49.4 (13/23) | no R1 mock avg (0/19 mocks) | Round 2 | 56.0 |
+| 57 | EDGE8 | Jordan Ross | EDGE | LSU | 52.7 (10/23) | 27.2 (4/19) | Round 2 | 51.7 |
+| 58 | OT8 | Carter Smith | OT | Indiana | 54.6 (14/23) | no R1 mock avg (0/19 mocks) | Round 2 | 58.0 |
+| 59 | OT9 | Melvin Siani | OT | Texas | 58.3 (9/23) | no R1 mock avg (0/19 mocks) | Round 2 | 59.0 |
+| 60 | EDGE9 | Matayo Uiagalelei | EDGE | Oregon | 49.7 (13/23) | 24.5 (2/19) thin | Round 2 | 60.0 |
 
 ## No. 1: Jeremiah Smith, WR, Ohio State
 
@@ -90,9 +91,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Day 1 WR1 in any offense. B/R calls him a physically imposing receiver built like Andre Johnson with Julio Jones traits. Natural headliner for any offense picking early that wants a true alpha No. 1 receiver.
 
-**Draft range:** Top 5 | Avg big board: 1.1 (23 boards) | Avg mock: 1.8 (19 mocks)
+**Draft range:** Top 5 | big board avg 1.1 (23/23 boards) | R1 mock avg 1.8 (19/19 mocks) | expected slot 1.8 | realistic range Picks 1 to 4
 
-**Stock note:** Not declared as of Dec 19. Won the 2026 Heisman Trophy (ESPN). Had not declared as of Dec 19 (Heavy, Columbus Dispatch); said on Dec 8 he 'might come back,' though a return would be a surprise. Consensus No. 1 and WR1, average big board 1.1 (23 boards), average mock 1.8 (19 mocks).
+**Stock note:** Not declared as of Dec 19. Won the 2026 Heisman Trophy (ESPN). Had not declared as of Dec 19 (Heavy, Columbus Dispatch); said on Dec 8 he 'might come back,' though a return would be a surprise. Consensus No. 1 and WR1, big board avg 1.1 (23/23 boards), R1 mock avg 1.8 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720)
@@ -123,9 +124,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Lockdown outside corner for man or zone schemes. Top corner on the board, a premium fit for any defense that wants to travel with a No. 1 receiver.
 
-**Draft range:** Top 5 | Avg big board: 3.3 (23 boards) | Avg mock: 5.2 (19 mocks)
+**Draft range:** Top 5 | big board avg 3.3 (23/23 boards) | R1 mock avg 5.2 (19/19 mocks) | expected slot 5.2 | realistic range Picks 3 to 7
 
-**Stock note:** No declaration logged. No. 2 in the ESPN Kiper/Reid/Yates consensus top 10 (Dec 16). Consensus No. 2 and CB1, average big board 3.3 (23 boards), average mock 5.2 (19 mocks).
+**Stock note:** No declaration logged. No. 2 in the ESPN Kiper/Reid/Yates consensus top 10 (Dec 16). Consensus No. 2 and CB1, big board avg 3.3 (23/23 boards), R1 mock avg 5.2 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Leonard Moore](https://www.espn.com/college-football/player/_/id/5079629)
@@ -154,9 +155,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Closer-type edge rusher for 4-3 or 3-4 fronts. Pass rush help is a premium asset for any contender, and he translates cleanly across both 4-3 and 3-4 defensive fronts.
 
-**Draft range:** Top 5 | Avg big board: 3.5 (23 boards) | Avg mock: 2.9 (19 mocks)
+**Draft range:** Top 5 | big board avg 3.5 (23/23 boards) | R1 mock avg 2.9 (19/19 mocks) | expected slot 3.0 | realistic range Picks 1 to 5
 
-**Stock note:** No declaration logged. Highest average mock slot among non-QBs in the tracked mocks. Consensus No. 3 and EDGE1, average big board 3.5 (23 boards), average mock 2.9 (19 mocks).
+**Stock note:** No declaration logged. Highest R1 mock avg slot among non-QBs in the tracked mocks. Consensus No. 3 and EDGE1, big board avg 3.5 (23/23 boards), R1 mock avg 2.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Colin Simmons](https://www.espn.com/college-football/player/_/id/5079689)
@@ -184,9 +185,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Field-stretching X or Z receiver who also wins contested balls. Pairs well with a QB who likes to push the ball downfield.
 
-**Draft range:** Round 1 | Avg big board: 6.5 (22 boards) | Avg mock: 10.9 (19 mocks)
+**Draft range:** Round 1 | big board avg 6.5 (22/23 boards) | R1 mock avg 10.9 (19/19 mocks) | expected slot 10.9 | realistic range Picks 8 to 14
 
-**Stock note:** No declaration logged. No. 5 in the ESPN consensus top 10, higher than his mock average. Consensus No. 4 and WR2, average big board 6.5 (22 boards), average mock 10.9 (19 mocks).
+**Stock note:** No declaration logged. No. 5 in the ESPN consensus top 10, higher than his R1 mock avg. Consensus No. 4 and WR2, big board avg 6.5 (22/23 boards), R1 mock avg 10.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Charlie Becker](https://www.espn.com/college-football/player/_/id/5146735)
@@ -217,9 +218,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Upside edge rusher for a front that uses games and stunts. Teams will weigh the 2026 suspension in interviews.
 
-**Draft range:** Top 10 | Avg big board: 5.5 (23 boards) | Avg mock: 7.5 (19 mocks)
+**Draft range:** Top 10 | big board avg 5.5 (23/23 boards) | R1 mock avg 7.5 (19/19 mocks) | expected slot 7.5 | realistic range Picks 4 to 11
 
-**Stock note:** Declared (Dec 10, 2026). Declared for the 2027 draft on Dec 10 (ESPN's Pete Thamel via B/R). Consensus No. 5 and EDGE2, average big board 5.5 (23 boards), average mock 7.5 (19 mocks).
+**Stock note:** Declared (Dec 10, 2026). Declared for the 2027 draft on Dec 10 (ESPN's Pete Thamel via B/R). Consensus No. 5 and EDGE2, big board avg 5.5 (23/23 boards), R1 mock avg 7.5 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Dylan Stewart](https://www.espn.com/college-football/player/_/id/5079709)
@@ -251,9 +252,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** High-ceiling developmental starter. Consensus mock QB1 and the No. 1 pick in the MDDB consensus mock (Dolphins).
 
-**Draft range:** Top 5 | Avg big board: 8.6 (22 boards) | Avg mock: 1.9 (19 mocks)
+**Draft range:** Top 5 | big board avg 8.6 (22/23 boards) | R1 mock avg 1.9 (19/19 mocks) | expected slot 1.9 | realistic range Picks 1 to 4
 
-**Stock note:** Declared (Dec 12, 2026). Declared Dec 12 and will skip Oklahoma State's Pop-Tarts Bowl vs Clemson (ESPN via Fox Sports). Former North Texas walk-on who followed coach Eric Morris to Oklahoma State. Consensus No. 6 and QB1, average big board 8.6 (22 boards), average mock 1.9 (19 mocks).
+**Stock note:** Declared (Dec 12, 2026). Declared Dec 12 and will skip Oklahoma State's Pop-Tarts Bowl vs Clemson (ESPN via Fox Sports). Former North Texas walk-on who followed coach Eric Morris to Oklahoma State. Consensus No. 6 and QB1, big board avg 8.6 (22/23 boards), R1 mock avg 1.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Drew Mestemaker](https://www.espn.com/college-football/player/_/id/5219834)
@@ -283,9 +284,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Modern three-down linebacker for a fast, attacking defense. Kiper projects him as a Combine standout.
 
-**Draft range:** Round 1 | Avg big board: 9.4 (21 boards) | Avg mock: 13.1 (19 mocks)
+**Draft range:** Round 1 | big board avg 9.4 (21/23 boards) | R1 mock avg 13.1 (19/19 mocks) | expected slot 13.1 | realistic range Picks 9 to 17
 
-**Stock note:** No declaration logged. No. 7 in the ESPN consensus top 10. MDDB consensus mock has him going to Dallas at No. 16. Consensus No. 7 and LB1, average big board 9.4 (21 boards), average mock 13.1 (19 mocks).
+**Stock note:** No declaration logged. No. 7 in the ESPN consensus top 10. MDDB consensus mock has him going to Dallas at No. 16. Consensus No. 7 and LB1, big board avg 9.4 (21/23 boards), R1 mock avg 13.1 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Chris Cole](https://www.espn.com/college-football/player/_/id/5145410)
@@ -314,9 +315,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Potential franchise left tackle in a zone or gap scheme. Top OT on most boards, a fit for any line looking for a blindside protector.
 
-**Draft range:** Top 10 | Avg big board: 12.7 (23 boards) | Avg mock: 7.6 (19 mocks)
+**Draft range:** Top 10 | big board avg 12.7 (23/23 boards) | R1 mock avg 7.6 (19/19 mocks) | expected slot 7.6 | realistic range Picks 5 to 11
 
-**Stock note:** No declaration logged. Transferred from Colorado to LSU before 2026. Consensus No. 8 and OT1, average big board 12.7 (23 boards), average mock 7.6 (19 mocks).
+**Stock note:** No declaration logged. Transferred from Colorado to LSU before 2026. Consensus No. 8 and OT1, big board avg 12.7 (23/23 boards), R1 mock avg 7.6 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jordan Seaton](https://www.espn.com/college-football/player/_/id/5079682)
@@ -346,9 +347,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Press-man shutdown corner. B/R graded him a first-round talent and CB2 behind Moore.
 
-**Draft range:** Round 1 | Avg big board: 16.0 (22 boards) | Avg mock: 11.8 (19 mocks)
+**Draft range:** Round 1 | big board avg 16.0 (22/23 boards) | R1 mock avg 11.8 (19/19 mocks) | expected slot 11.8 | realistic range Picks 7 to 16
 
-**Stock note:** Declared (Dec 15, 2026). Declared Dec 15 (ESPN's Pete Thamel via B/R). Consensus No. 9 and CB2, average big board 16.0 (22 boards), average mock 11.8 (19 mocks).
+**Stock note:** Declared (Dec 15, 2026). Declared Dec 15 (ESPN's Pete Thamel via B/R). Consensus No. 9 and CB2, big board avg 16.0 (22/23 boards), R1 mock avg 11.8 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Ashton Hampton](https://www.espn.com/college-football/player/_/id/5127738)
@@ -378,9 +379,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Zone-friendly outside corner with ball skills. One of three Georgia or Clemson corners inside the consensus top 10.
 
-**Draft range:** Round 1 | Avg big board: 14.4 (23 boards) | Avg mock: 14.5 (19 mocks)
+**Draft range:** Round 1 | big board avg 14.4 (23/23 boards) | R1 mock avg 14.5 (19/19 mocks) | expected slot 14.5 | realistic range Picks 10 to 19
 
-**Stock note:** No declaration logged. Consensus No. 10 and CB3, average big board 14.4 (23 boards), average mock 14.5 (19 mocks).
+**Stock note:** No declaration logged. Consensus No. 10 and CB3, big board avg 14.4 (23/23 boards), R1 mock avg 14.5 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Ellis Robinson IV](https://www.espn.com/college-football/player/_/id/5079698)
@@ -408,9 +409,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Disruptive interior rusher for a one-gap front.
 
-**Draft range:** Round 1 | Avg big board: 17.6 (21 boards) | Avg mock: 11.2 (19 mocks)
+**Draft range:** Round 1 | big board avg 17.6 (21/23 boards) | R1 mock avg 11.2 (19/19 mocks) | expected slot 11.2 | realistic range Picks 7 to 15
 
-**Stock note:** No declaration logged. Kiper: no player improved his draft stock more since the start of the season. Followed DC Jim Knowles from Penn State to Tennessee. Consensus No. 11 and DT1, average big board 17.6 (21 boards), average mock 11.2 (19 mocks).
+**Stock note:** No declaration logged. Kiper: no player improved his draft stock more since the start of the season. Followed DC Jim Knowles from Penn State to Tennessee. Consensus No. 11 and DT1, big board avg 17.6 (21/23 boards), R1 mock avg 11.2 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Xavier Gilliam](https://www.espn.com/college-football/player/_/id/5146422)
@@ -439,9 +440,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Pro-style game manager with high-level processing. Top-10 pick in most mocks.
 
-**Draft range:** Top 10 | Avg big board: 18.7 (23 boards) | Avg mock: 6.2 (19 mocks)
+**Draft range:** Top 10 | big board avg 18.7 (23/23 boards) | R1 mock avg 6.2 (19/19 mocks) | expected slot 6.2 | realistic range Picks 2 to 10
 
-**Stock note:** No declaration logged. Notre Dame is a CFP contender, so Carr could have up to three more games. Consensus No. 12 and QB2, average big board 18.7 (23 boards), average mock 6.2 (19 mocks).
+**Stock note:** No declaration logged. Notre Dame is a CFP contender, so Carr could have up to three more games. Consensus No. 12 and QB2, big board avg 18.7 (23/23 boards), R1 mock avg 6.2 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: CJ Carr](https://www.espn.com/college-football/player/_/id/5079369)
@@ -470,9 +471,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Penetrating 3-technique for an attacking front.
 
-**Draft range:** Round 1 | Avg big board: 17.0 (22 boards) | Avg mock: 16.5 (19 mocks)
+**Draft range:** Round 1 | big board avg 17.0 (22/23 boards) | R1 mock avg 16.5 (19/19 mocks) | expected slot 16.5 | realistic range Picks 9 to 24
 
-**Stock note:** No declaration logged. Consensus No. 13 and DT2, average big board 17.0 (22 boards), average mock 16.5 (19 mocks).
+**Stock note:** No declaration logged. Consensus No. 13 and DT2, big board avg 17.0 (22/23 boards), R1 mock avg 16.5 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Will Echoles](https://www.espn.com/college-football/player/_/id/5218778)
@@ -500,9 +501,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Between-the-tackles RB1 with 17 rushing TDs.
 
-**Draft range:** Round 1 | Avg big board: 22.0 (21 boards) | Avg mock: 24.1 (16 mocks)
+**Draft range:** Round 1 | big board avg 22.0 (21/23 boards) | R1 mock avg 24.1 (16/19 mocks) | expected slot 23.7 | realistic range Picks 16 to 32
 
-**Stock note:** No declaration logged. Top running back in the class. Consensus No. 14 and RB1, average big board 22.0 (21 boards), average mock 24.1 (16 mocks).
+**Stock note:** No declaration logged. Top running back in the class. Consensus No. 14 and RB1, big board avg 22.0 (21/23 boards), R1 mock avg 24.1 (16/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jadan Baugh](https://www.espn.com/college-football/player/_/id/5079322)
@@ -530,9 +531,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Starting center or guard. Declared Dec 12 (PFN tracker).
 
-**Draft range:** Round 1 | Avg big board: 21.4 (21 boards) | Avg mock: 24.1 (19 mocks)
+**Draft range:** Round 1 | big board avg 21.4 (21/23 boards) | R1 mock avg 24.1 (19/19 mocks) | expected slot 24.1 | realistic range Picks 17 to 31
 
-**Stock note:** Declared (Dec 12, 2026). Top interior lineman on the consensus board. Consensus No. 15 and IOL1, average big board 21.4 (21 boards), average mock 24.1 (19 mocks).
+**Stock note:** Declared (Dec 12, 2026). Top interior lineman on the consensus board. Consensus No. 15 and IOL1, big board avg 21.4 (21/23 boards), R1 mock avg 24.1 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Greg Johnson](https://www.espn.com/college-football/player/_/id/5090565)
@@ -560,9 +561,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Physical possession receiver who doubles as a blocker. Michigan State transfer.
 
-**Draft range:** Round 1 | Avg big board: 21.5 (21 boards) | Avg mock: 20.0 (18 mocks)
+**Draft range:** Round 1 | big board avg 21.5 (21/23 boards) | R1 mock avg 20.0 (18/19 mocks) | expected slot 20.4 | realistic range Picks 14 to 26
 
-**Stock note:** No declaration logged. Consensus No. 16 and WR3, average big board 21.5 (21 boards), average mock 20.0 (18 mocks).
+**Stock note:** No declaration logged. Consensus No. 16 and WR3, big board avg 21.5 (21/23 boards), R1 mock avg 20.0 (18/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Nick Marsh](https://www.espn.com/college-football/player/_/id/5079600)
@@ -591,9 +592,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** High-upside left tackle with rare length.
 
-**Draft range:** Round 1 | Avg big board: 24.7 (21 boards) | Avg mock: 14.8 (17 mocks)
+**Draft range:** Round 1 | big board avg 24.7 (21/23 boards) | R1 mock avg 14.8 (17/19 mocks) | expected slot 16.7 | realistic range Picks 10 to 24
 
-**Stock note:** Senior, draft eligible. Did not play football until his senior year of high school (Kiper). Consensus No. 17 and OT2, average big board 24.7 (21 boards), average mock 14.8 (17 mocks).
+**Stock note:** Senior, draft eligible. Did not play football until his senior year of high school (Kiper). Consensus No. 17 and OT2, big board avg 24.7 (21/23 boards), R1 mock avg 14.8 (17/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Zereoue Williams](https://www.espn.com/college-football/player/_/id/4701308)
@@ -623,9 +624,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Pocket passer with a big arm. B/R comp: left-handed Jordan Love.
 
-**Draft range:** Top 10 | Avg big board: 22.9 (20 boards) | Avg mock: 9.0 (19 mocks)
+**Draft range:** Top 10 | big board avg 22.9 (20/23 boards) | R1 mock avg 9.0 (19/19 mocks) | expected slot 9.0 | realistic range Picks 2 to 16
 
-**Stock note:** Declared (Dec 7, 2026). Declared Dec 7 (ESPN via Fox Sports). Transferred from Ole Miss to Missouri. Consensus No. 18 and QB3, average big board 22.9 (20 boards), average mock 9.0 (19 mocks).
+**Stock note:** Declared (Dec 7, 2026). Declared Dec 7 (ESPN via Fox Sports). Transferred from Ole Miss to Missouri. Consensus No. 18 and QB3, big board avg 22.9 (20/23 boards), R1 mock avg 9.0 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Austin Simmons](https://www.espn.com/college-football/player/_/id/5141684)
@@ -655,9 +656,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Rhythm passer for a timing-based offense. First-round QB in most mocks.
 
-**Draft range:** Round 1 | Avg big board: 24.1 (23 boards) | Avg mock: 15.9 (19 mocks)
+**Draft range:** Round 1 | big board avg 24.1 (23/23 boards) | R1 mock avg 15.9 (19/19 mocks) | expected slot 15.9 | realistic range Picks 6 to 26
 
-**Stock note:** No declaration logged. Third program in three years. Consensus No. 19 and QB4, average big board 24.1 (23 boards), average mock 15.9 (19 mocks).
+**Stock note:** No declaration logged. Third program in three years. Consensus No. 19 and QB4, big board avg 24.1 (23/23 boards), R1 mock avg 15.9 (19/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169)
@@ -688,9 +689,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Best suited as a stand-up edge in odd and hybrid fronts, with the build to hold up with a hand down in even fronts (PFN). B/R lists him as a pass-rush specialist in the Odafe Oweh to Joseph Ossai mold.
 
-**Draft range:** Round 1 | Avg big board: 26.5 (21 boards) | Avg mock: 18.1 (17 mocks)
+**Draft range:** Round 1 | big board avg 26.5 (21/23 boards) | R1 mock avg 18.1 (17/19 mocks) | expected slot 19.7 | realistic range Picks 15 to 24
 
-**Stock note:** No declaration logged. A to Z Sports (Dec 14) lists him as most likely heading to the NFL Draft rather than using another college season. Consensus No. 20 and EDGE3, average big board 26.5 (21 boards), average mock 18.1 (17 mocks).
+**Stock note:** No declaration logged. A to Z Sports (Dec 14) lists him as most likely heading to the NFL Draft rather than using another college season. Consensus No. 20 and EDGE3, big board avg 26.5 (21/23 boards), R1 mock avg 18.1 (17/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Boubacar Traore](https://www.espn.com/college-football/player/_/id/4871079)
@@ -722,9 +723,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Move tight end and big-slot mismatch weapon who can line up anywhere in the formation, best in offenses that feature the tight end as a receiver and red zone target rather than a primary inline blocker (B/R, PFN).
 
-**Draft range:** Round 1 | Avg big board: 26.1 (22 boards) | Avg mock: 26.1 (10 mocks)
+**Draft range:** Round 1 | big board avg 26.1 (22/23 boards) | R1 mock avg 26.1 (10/19 mocks) | expected slot 25.4 | realistic range Picks 18 to 33
 
-**Stock note:** Declared (Dec 11, 2026). Declared for the 2027 NFL Draft on Dec 11, 2026 (SI, On3, PFN declarations tracker). Consensus No. 21 and TE1, average big board 26.1 (22 boards), average mock 26.1 (10 mocks).
+**Stock note:** Declared (Dec 11, 2026). Declared for the 2027 NFL Draft on Dec 11, 2026 (SI, On3, PFN declarations tracker). Consensus No. 21 and TE1, big board avg 26.1 (22/23 boards), R1 mock avg 26.1 (10/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Trey'Dez Green](https://www.espn.com/college-football/player/_/id/5079420)
@@ -752,9 +753,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Mobile quarterback who adds designed runs and scrambles to the passing game, a fit for offenses that use quarterback movement.
 
-**Draft range:** Round 1 | Avg big board: 30.6 (20 boards) | Avg mock: 24.2 (6 mocks)
+**Draft range:** Round 1 | big board avg 30.6 (20/23 boards) | R1 mock avg 24.2 (6/19 mocks) | expected slot 24.6 | realistic range Picks 17 to 33
 
-**Stock note:** Senior, draft eligible. Drafttek landing spot is one mock, not a consensus. Consensus No. 22 and QB5, average big board 30.6 (20 boards), average mock 24.2 (6 mocks).
+**Stock note:** Senior, draft eligible. Drafttek landing spot is one mock, not a consensus. Consensus No. 22 and QB5, big board avg 30.6 (20/23 boards), R1 mock avg 24.2 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Trinidad Chambliss](https://www.espn.com/college-football/player/_/id/4911529)
@@ -783,9 +784,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Zone-scheme left tackle with the power to fit gap and duo runs. Average proportional length and range questions make guard a realistic fallback, but he gets a shot at tackle first (PFN, B/R).
 
-**Draft range:** Round 1 | Avg big board: 21.8 (22 boards) | Avg mock: 19.3 (18 mocks)
+**Draft range:** Round 1 | big board avg 21.8 (22/23 boards) | R1 mock avg 19.3 (18/19 mocks) | expected slot 20.2 | realistic range Picks 13 to 27
 
-**Stock note:** No declaration logged. All-America honors in December (AFCA, AP). Consensus No. 23, average big board 21.8, average mock 19.3.
+**Stock note:** No declaration logged. All-America honors in December (AFCA, AP). Consensus No. 23, big board avg 21.8 (22/23 boards), R1 mock avg 19.3 (18/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Trevor Lauck](https://www.espn.com/college-football/player/_/id/4920139/trevor-lauck)
@@ -815,9 +816,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Multiple-safety defenses that move him between deep halves, the robber spot and the box. Day 1 starter traits with the range and tackling to play early on special teams and defense.
 
-**Draft range:** Round 1 | Avg big board: 26.0 (22 boards) | Avg mock: 23.0 (16 mocks)
+**Draft range:** Round 1 | big board avg 26.0 (22/23 boards) | R1 mock avg 23.0 (16/19 mocks) | expected slot 24.5 | realistic range Picks 19 to 30
 
-**Stock note:** No declaration logged. Consensus No. 24 and S1, average big board 26.0, average mock 23.0.
+**Stock note:** No declaration logged. Consensus No. 24 and S1, big board avg 26.0 (22/23 boards), R1 mock avg 23.0 (16/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: KJ Bolden](https://www.espn.com/college-football/player/_/id/5079334/kj-bolden)
@@ -848,9 +849,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Zone-heavy offenses that use pullers and climbers. Projects as a starting guard with center as a developmental option (PFN).
 
-**Draft range:** Round 1 | Avg big board: 26.7 (20 boards) | Avg mock: 24.7 (12 mocks)
+**Draft range:** Round 1 | big board avg 26.7 (20/23 boards) | R1 mock avg 24.7 (12/19 mocks) | expected slot 26.7 | realistic range Picks 20 to 33
 
-**Stock note:** No declaration logged. Consensus No. 25 and IOL2, average big board 26.7, average mock 24.7.
+**Stock note:** No declaration logged. Consensus No. 25 and IOL2, big board avg 26.7 (20/23 boards), R1 mock avg 24.7 (12/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kade Pieper](https://www.espn.com/college-football/player/_/id/5112633/kade-pieper)
@@ -881,9 +882,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Power and gap-scheme offenses that want a people-mover at tackle. Floor is a swing tackle, with starter upside if the leverage and discipline improve (PFN).
 
-**Draft range:** Round 1 | Avg big board: 30.7 (19 boards) | Avg mock: 29.1 (11 mocks)
+**Draft range:** Round 1 | big board avg 30.7 (19/23 boards) | R1 mock avg 29.1 (11/19 mocks) | expected slot 28.7 | realistic range Picks 24 to 34
 
-**Stock note:** Senior, draft eligible. Consensus No. 26, average big board 30.7, average mock 29.1.
+**Stock note:** Senior, draft eligible. Consensus No. 26, big board avg 30.7 (19/23 boards), R1 mock avg 29.1 (11/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Lance Heard](https://www.espn.com/college-football/player/_/id/5150410/lance-heard)
@@ -914,9 +915,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Teams that want long press or zone corners, in the mold of Joey Porter Jr. (PFN).
 
-**Draft range:** Round 1 | Avg big board: 30.8 (21 boards) | Avg mock: 22.2 (17 mocks)
+**Draft range:** Round 1 | big board avg 30.8 (21/23 boards) | R1 mock avg 22.2 (17/19 mocks) | expected slot 23.7 | realistic range Picks 18 to 29
 
-**Stock note:** Declared Dec 18 (PFN tracker, ESPN). Consensus No. 27 and CB4, average big board 30.8, average mock 22.2.
+**Stock note:** Declared Dec 18 (PFN tracker, ESPN). Consensus No. 27 and CB4, big board avg 30.8 (21/23 boards), R1 mock avg 22.2 (17/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kelley Jones](https://www.espn.com/college-football/player/_/id/5076950/kelley-jones)
@@ -946,9 +947,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** 12-personnel offenses that want a tight end who can block in line and threaten the seam. First-round, impact-starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 31.5 (22 boards) | Avg mock: 29.6 (7 mocks)
+**Draft range:** Round 1 | big board avg 31.5 (22/23 boards) | R1 mock avg 29.6 (7/19 mocks) | expected slot 29.4 | realistic range Picks 25 to 34
 
-**Stock note:** No declaration logged. On3 (Dec 16) reported he is still mulling his NFL decision and will play in the Alamo Bowl; a Chat Sports video headline claiming he plans to return is not confirmed elsewhere. Consensus No. 28 and TE2, average big board 31.5.
+**Stock note:** No declaration logged. On3 (Dec 16) reported he is still mulling his NFL decision and will play in the Alamo Bowl; a Chat Sports video headline claiming he plans to return is not confirmed elsewhere. Consensus No. 28 and TE2, big board avg 31.5 (22/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson)
@@ -979,9 +980,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Vertical passing game that wants a big outside receiver to win downfield. Can be a deep catalyst early with impact-starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 32.5 (20 boards) | Avg mock: 23.0 (13 mocks)
+**Draft range:** Round 1 | big board avg 32.5 (20/23 boards) | R1 mock avg 23.0 (13/19 mocks) | expected slot 27.1 | realistic range Picks 20 to 34
 
-**Stock note:** Declared Dec 18 (ESPN, PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker (Dec 19). Consensus No. 29 and WR4, average big board 32.5, average mock 23.0.
+**Stock note:** Declared Dec 18 (ESPN, PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker (Dec 19). Consensus No. 29 and WR4, big board avg 32.5 (20/23 boards), R1 mock avg 23.0 (13/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Reed Harris](https://www.espn.com/college-football/player/_/id/5031157/reed-harris)
@@ -1011,9 +1012,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Odd and hybrid fronts as a wide rusher or weak-side LEO. Impact-starter upside in that role (PFN).
 
-**Draft range:** Round 1 | Avg big board: 31.6 (20 boards) | Avg mock: 22.3 (6 mocks)
+**Draft range:** Round 1 | big board avg 31.6 (20/23 boards) | R1 mock avg 22.3 (6/19 mocks) | expected slot 29.9 | realistic range Picks 25 to 35
 
-**Stock note:** Declared Dec 16 (PFN tracker, On3). Consensus No. 30 and EDGE4, average big board 31.6, average mock 22.3.
+**Stock note:** Declared Dec 16 (PFN tracker, On3). Consensus No. 30 and EDGE4, big board avg 31.6 (20/23 boards), R1 mock avg 22.3 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Yhonzae Pierre](https://www.espn.com/college-football/player/_/id/4870970/yhonzae-pierre)
@@ -1044,9 +1045,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** X receiver in offenses that throw 50-50 balls and red-zone fades. Impact-starter projection as a boundary target (PFN).
 
-**Draft range:** Round 1 | Avg big board: 34.5 (20 boards) | Avg mock: 25.6 (5 mocks)
+**Draft range:** Round 1 | big board avg 34.5 (20/23 boards) | R1 mock avg 25.6 (5/19 mocks) | expected slot 31.0 | realistic range Picks 21 to 41
 
-**Stock note:** No declaration logged. Orangebloods (Dec 11) raised the possibility of a 2027 return, but that is speculation, not an announcement. Texas beat Boise State in the CFP first round on Dec 19. Consensus No. 31 and WR5, average big board 34.5.
+**Stock note:** No declaration logged. Orangebloods (Dec 11) raised the possibility of a 2027 return, but that is speculation, not an announcement. Texas beat Boise State in the CFP first round on Dec 19. Consensus No. 31 and WR5, big board avg 34.5 (20/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Cam Coleman](https://www.espn.com/college-football/player/_/id/5079376/cam-coleman)
@@ -1077,9 +1078,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Tools-based quarterback with development left; best suited for offenses willing to develop his pocket timing around his arm talent and athleticism.
 
-**Draft range:** Round 1 | Avg big board: 30.2 (18 boards) | Avg mock: 17.6 (8 mocks)
+**Draft range:** Round 1 | big board avg 30.2 (18/23 boards) | R1 mock avg 17.6 (8/19 mocks) | expected slot 29.7 | realistic range Picks 19 to 40
 
-**Stock note:** No declaration logged. ESPN (Dec 19): scouts split on Manning as a first-round pick if he leaves Texas. Faller from the preseason No. 1 pick favorite to No. 32 on the consensus board. Consensus average big board 30.2, average mock 17.6.
+**Stock note:** No declaration logged. ESPN (Dec 19): scouts split on Manning as a first-round pick if he leaves Texas. Faller from the preseason No. 1 pick favorite to No. 32 on the consensus board. Consensus big board avg 30.2 (18/23 boards), R1 mock avg 17.6 (8/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning)
@@ -1110,9 +1111,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Left or right tackle with two-phase reliability. Medical checks will matter: season-ending knee injury in October 2026, plus open-heart surgery in high school (PFN, ESPN).
 
-**Draft range:** Round 1 | Avg big board: 37.2 (19 boards) | Avg mock: 25.5 (6 mocks)
+**Draft range:** Round 2 | big board avg 37.2 (19/23 boards) | R1 mock avg 25.5 (6/19 mocks) | expected slot 32.3 | realistic range Picks 21 to 44
 
-**Stock note:** No declaration logged. Season-ending knee injury reported Oct 25; SI, citing ESPN, described a torn patellar tendon repaired in a successful surgery on Oct 27. SI also reported his future with Texas is unclear. Listed injured (out) on the Covers bowl tracker. Consensus No. 33 and OT5, average big board 37.2.
+**Stock note:** No declaration logged. Season-ending knee injury reported Oct 25; SI, citing ESPN, described a torn patellar tendon repaired in a successful surgery on Oct 27. SI also reported his future with Texas is unclear. Listed injured (out) on the Covers bowl tracker. Consensus No. 33 and OT5, big board avg 37.2 (19/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Trevor Goosby](https://www.espn.com/college-football/player/_/id/4918430/trevor-goosby)
@@ -1143,9 +1144,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Split-safety and single-high defenses that want a versatile, physical safety.
 
-**Draft range:** Round 1 | Avg big board: 37.7 (18 boards) | Avg mock: 25.0 (6 mocks)
+**Draft range:** Round 2 | big board avg 37.7 (18/23 boards) | R1 mock avg 25.0 (6/19 mocks) | expected slot 32.9 | realistic range Picks 24 to 42
 
-**Stock note:** Senior, draft eligible. Consensus No. 34 and S2, average big board 37.7, average mock 25.0.
+**Stock note:** Senior, draft eligible. Consensus No. 34 and S2, big board avg 37.7 (18/23 boards), R1 mock avg 25.0 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jelani McDonald](https://www.espn.com/college-football/player/_/id/4922989/jelani-mcdonald)
@@ -1176,9 +1177,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Attacking SAM or box linebacker who can rush the passer. Valuable rotational piece right away with impact-starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 34.9 (20 boards) | Avg mock: 23.9 (15 mocks)
+**Draft range:** Round 1 | big board avg 34.9 (20/23 boards) | R1 mock avg 23.9 (15/19 mocks) | expected slot 27.7 | realistic range Picks 21 to 35
 
-**Stock note:** No declaration logged. AP (Nov 23) reported an injured left knee; Covers bowl tracker (Dec 19) lists him injured and not playing since Week 12. Consensus No. 35 and LB2, average big board 34.9, average mock 23.9.
+**Stock note:** No declaration logged. AP (Nov 23) reported an injured left knee; Covers bowl tracker (Dec 19) lists him injured and not playing since Week 12. Consensus No. 35 and LB2, big board avg 34.9 (20/23 boards), R1 mock avg 23.9 (15/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Kyngstonn Viliamu-Asa](https://www.espn.com/college-football/player/_/id/5079748/kyngstonn-viliamu-asa)
@@ -1209,9 +1210,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Odd and hybrid fronts that move him across the line. Immediate rotational defender with starter upside as a hybrid-front end (PFN).
 
-**Draft range:** Round 1 | Avg big board: 42.9 (19 boards) | Avg mock: 28.0 (4 mocks)
+**Draft range:** Round 2 | big board avg 42.9 (19/23 boards) | R1 mock avg 28.0 (4/19 mocks) | expected slot 35.1 | realistic range Picks 23 to 47
 
-**Stock note:** Senior, draft eligible. Consensus No. 36 and DT3, average big board 42.9, average mock 28.0.
+**Stock note:** Senior, draft eligible. Consensus No. 36 and DT3, big board avg 42.9 (19/23 boards), R1 mock avg 28.0 (4/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Devan Thompkins](https://www.espn.com/college-football/player/_/id/4905925/devan-thompkins)
@@ -1241,9 +1242,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Movement Z receiver and potential high-end WR2 with short, intermediate and vertical usage (PFN).
 
-**Draft range:** Round 1 | Avg big board: 30.9 (16 boards) | Avg mock: 21.6 (15 mocks)
+**Draft range:** Round 1 | big board avg 30.9 (16/23 boards) | R1 mock avg 21.6 (15/19 mocks) | expected slot 26.7 | realistic range Picks 17 to 36
 
-**Stock note:** No declaration logged. Board note: Kiper lists him among the biggest stock risers since August. Consensus No. 37 and WR6, average big board 30.9, average mock 21.6.
+**Stock note:** No declaration logged. Board note: Kiper lists him among the biggest stock risers since August. Consensus No. 37 and WR6, big board avg 30.9 (16/23 boards), R1 mock avg 21.6 (15/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Jackson Harris](https://www.espn.com/college-football/player/_/id/5114311/jackson-harris)
@@ -1274,9 +1275,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Even-front defensive tackle or odd-front end, best at 3-tech, with alignment range from 2i to situational 7-tech (PFN).
 
-**Draft range:** Round 1 | Avg big board: 42.1 (19 boards) | Avg mock: 23.9 (11 mocks)
+**Draft range:** Round 2 | big board avg 42.1 (19/23 boards) | R1 mock avg 23.9 (11/19 mocks) | expected slot 32.1 | realistic range Picks 20 to 44
 
-**Stock note:** Senior, draft eligible. Consensus No. 38 and DT4, average big board 42.1, average mock 23.9.
+**Stock note:** Senior, draft eligible. Consensus No. 38 and DT4, big board avg 42.1 (19/23 boards), R1 mock avg 23.9 (11/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: A.J. Holmes Jr.](https://www.espn.com/college-football/player/_/id/4702828/aj-holmes-jr)
@@ -1307,9 +1308,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Interchangeable free or strong safety, best in deep zone (WalterFootball).
 
-**Draft range:** Round 2 | Avg big board: 41.1 (18 boards) | Avg mock: 28.5 (2 mocks)
+**Draft range:** Round 2 | big board avg 41.1 (18/23 boards) | R1 mock avg 28.5 (2/19 mocks, thin sample) | expected slot 39.0 | realistic range Picks 29 to 49
 
-**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Foot injury limited him to 2 games in 2026 (Tankathon, ESPN). Consensus No. 39 and S3, average big board 41.1.
+**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Foot injury limited him to 2 games in 2026 (Tankathon, ESPN). Consensus No. 39 and S3, big board avg 41.1 (18/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Brauntae Johnson](https://www.espn.com/college-football/player/_/id/5218506/brauntae-johnson)
@@ -1340,9 +1341,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Even-front nose or 3-technique with alignment-diverse power. Blue-chip upside if he grows as an independent pass rusher (PFN); B/R calls a first-round pick a gamble on traits.
 
-**Draft range:** Round 1 | Avg big board: 42.5 (20 boards) | Avg mock: 23.0 (4 mocks)
+**Draft range:** Round 2 | big board avg 42.5 (20/23 boards) | R1 mock avg 23.0 (4/19 mocks) | expected slot 38.1 | realistic range Picks 25 to 51
 
-**Stock note:** Declared Dec 17 (PFN tracker, SI). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 40 and DT5, average big board 42.5, average mock 23.0.
+**Stock note:** Declared Dec 17 (PFN tracker, SI). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 40 and DT5, big board avg 42.5 (20/23 boards), R1 mock avg 23.0 (4/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: David Stone](https://www.espn.com/college-football/player/_/id/5079711/david-stone)
@@ -1373,9 +1374,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Split-field and box safety roles, with big-nickel flexibility (PFN).
 
-**Draft range:** Round 1 | Avg big board: 40.1 (18 boards) | Avg mock: 24.8 (4 mocks)
+**Draft range:** Round 2 | big board avg 40.1 (18/23 boards) | R1 mock avg 24.8 (4/19 mocks) | expected slot 38.9 | realistic range Picks 30 to 48
 
-**Stock note:** Senior, draft eligible. Consensus No. 41 and S4, average big board 40.1, average mock 24.8. Listed 216 pounds on the board; ESPN and Tankathon list 208.
+**Stock note:** Senior, draft eligible. Consensus No. 41 and S4, big board avg 40.1 (18/23 boards), R1 mock avg 24.8 (4/19 mocks). Listed 216 pounds on the board; ESPN and Tankathon list 208.
 
 **Links**
 - Stats: [ESPN player page: Ty Benefield](https://www.espn.com/college-football/player/_/id/5117455/ty-benefield)
@@ -1406,9 +1407,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Cover 3 and two-high defenses where he can fill from depth and take away the middle (B/R).
 
-**Draft range:** Round 2 | Avg big board: 46.2 (15 boards) | Avg mock: 18.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 46.2 (15/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 42.0 | realistic range Picks 31 to 53
 
-**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Consensus No. 42 and S5, average big board 46.2.
+**Stock note:** No declaration logged. Redshirt sophomore with eligibility left. Consensus No. 42 and S5, big board avg 46.2 (15/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Kingston Lopa](https://www.espn.com/college-football/player/_/id/5087950/kingston-lopa)
@@ -1439,9 +1440,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Three-level receiver in offenses that scheme touches and use motion. B/R compares his style to Chris Olave.
 
-**Draft range:** Round 2 | Avg big board: 43.2 (13 boards) | Avg mock: 23.5 (2 mocks)
+**Draft range:** Round 2 | big board avg 43.2 (13/23 boards) | R1 mock avg 23.5 (2/19 mocks, thin sample) | expected slot 43.0 | realistic range Picks 29 to 57
 
-**Stock note:** Declared for the 2027 draft (AP, Dec 14; PFN tracker lists Dec 7). Consensus No. 43 and WR7, average big board 43.2.
+**Stock note:** Declared for the 2027 draft (AP, Dec 14; PFN tracker lists Dec 7). Consensus No. 43 and WR7, big board avg 43.2 (13/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Ryan Coleman-Williams](https://www.espn.com/college-football/player/_/id/5141711/ryan-coleman-williams)
@@ -1473,9 +1474,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Boundary receiver and red-zone, catch-point specialist. B/R compares his style to Kenny Golladay.
 
-**Draft range:** Round 1 | Avg big board: 45.0 (19 boards) | Avg mock: 29.0 (3 mocks)
+**Draft range:** Round 2 | big board avg 45.0 (19/23 boards) | R1 mock avg 29.0 (3/19 mocks) | expected slot 42.2 | realistic range Picks 30 to 54
 
-**Stock note:** No declaration logged. Out for the season after surgery to repair a high ankle sprain; expected to resume football activities in early January (AP, citing ESPN, Nov 11). Consensus No. 44 and WR8, average big board 45.0.
+**Stock note:** No declaration logged. Out for the season after surgery to repair a high ankle sprain; expected to resume football activities in early January (AP, citing ESPN, Nov 11). Consensus No. 44 and WR8, big board avg 45.0 (19/23 boards).
 
 **Links**
 - Stats: [ESPN player page: KJ Duff](https://www.espn.com/college-football/player/_/id/5084771/kj-duff)
@@ -1506,9 +1507,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** One-gapping, alignment-versatile nose or 1-tech with impact-starter upside (PFN).
 
-**Draft range:** Round 2 | Avg big board: 43.9 (17 boards) | Avg mock: 30.0 (2 mocks)
+**Draft range:** Round 2 | big board avg 43.9 (17/23 boards) | R1 mock avg 30.0 (2/19 mocks, thin sample) | expected slot 45.0 | realistic range Picks 37 to 53
 
-**Stock note:** Senior, draft eligible. SI (Dec 19) noted a slow start for Oregon's defensive line before Washington showed Day 1 ceiling. Consensus No. 45 and DT6, average big board 43.9. Board lists 6-3, 325; B/R lists 6-6.
+**Stock note:** Senior, draft eligible. SI (Dec 19) noted a slow start for Oregon's defensive line before Washington showed Day 1 ceiling. Consensus No. 45 and DT6, big board avg 43.9 (17/23 boards). Board lists 6-3, 325; B/R lists 6-6.
 
 **Links**
 - Stats: [ESPN player page: A'Mauri Washington](https://www.espn.com/college-football/player/_/id/4899488/amauri-washington)
@@ -1539,9 +1540,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Power, inside zone and duo schemes. Tackle experience gives swing value, but guard is likely his best long-term fit (B/R, PFN).
 
-**Draft range:** Round 2 | Avg big board: 37.8 (16 boards) | Avg mock: 31.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 37.8 (16/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 46.0 | realistic range Picks 41 to 51
 
-**Stock note:** Declared for the 2027 draft (SI, citing CBS Sports' Matt Zenitz, Dec 15; PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 46 and OT6, average big board 37.8.
+**Stock note:** Declared for the 2027 draft (SI, citing CBS Sports' Matt Zenitz, Dec 15; PFN tracker). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 46 and OT6, big board avg 37.8 (16/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Cayden Green](https://www.espn.com/college-football/player/_/id/4870727/cayden-green)
@@ -1571,9 +1572,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Starting NFL guard with first-round traits (B/R); cerebral, angle-sound blocker with scheme-diverse starter upside (PFN).
 
-**Draft range:** Round 1 | Avg big board: 44.1 (15 boards) | Avg mock: 24.7 (3 mocks)
+**Draft range:** Round 2 | big board avg 44.1 (15/23 boards) | R1 mock avg 24.7 (3/19 mocks) | expected slot 44.6 | realistic range Picks 36 to 53
 
-**Stock note:** No declaration logged. Junior. Consensus No. 47 and IOL3, average big board 44.1, average mock 24.7. PFN lists 6-4; board and Notre Dame list 6-5, 305.
+**Stock note:** No declaration logged. Junior. Consensus No. 47 and IOL3, big board avg 44.1 (15/23 boards), R1 mock avg 24.7 (3/19 mocks). PFN lists 6-4; board and Notre Dame list 6-5, 305.
 
 **Links**
 - Stats: [ESPN player page: Anthonie Knapp](https://www.espn.com/college-football/player/_/id/5139001/anthonie-knapp)
@@ -1604,9 +1605,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Move tight end in 12 personnel who can work from the slot. B/R compares him to Mark Andrews.
 
-**Draft range:** Round 2 | Avg big board: 48.8 (17 boards) | Avg mock: 32.0 (1 mocks)
+**Draft range:** Round 2 | big board avg 48.8 (17/23 boards) | R1 mock avg suppressed (1/19 mocks, thin sample) | expected slot 48.0 | realistic range Picks 42 to 54
 
-**Stock note:** No declaration logged. Gobbler Country (Dec 17) reported he will explore his NFL future; no formal declaration found. Consensus No. 48 and TE3, average big board 48.8.
+**Stock note:** No declaration logged. Gobbler Country (Dec 17) reported he will explore his NFL future; no formal declaration found. Consensus No. 48 and TE3, big board avg 48.8 (17/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Luke Reynolds](https://www.espn.com/college-football/player/_/id/5138451/luke-reynolds)
@@ -1636,9 +1637,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Inside zone and duo-heavy offenses. Quality starter potential at left tackle (PFN); B/R projects a rookie starter with above-average upside on the blindside.
 
-**Draft range:** Round 1 | Avg big board: 49.6 (15 boards) | Avg mock: 28.0 (6 mocks)
+**Draft range:** Round 2 | big board avg 49.6 (15/23 boards) | R1 mock avg 28.0 (6/19 mocks) | expected slot 43.4 | realistic range Picks 32 to 55
 
-**Stock note:** Declared Dec 14 (ESPN, PFN tracker). Opted out of the Las Vegas Bowl vs. Ole Miss (Covers bowl tracker). Consensus No. 49 and OT7, average big board 49.6, average mock 28.0.
+**Stock note:** Declared Dec 14 (ESPN, PFN tracker). Opted out of the Las Vegas Bowl vs. Ole Miss (Covers bowl tracker). Consensus No. 49 and OT7, big board avg 49.6 (15/23 boards), R1 mock avg 28.0 (6/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Elijah Paige](https://www.espn.com/college-football/player/_/id/4918438/elijah-paige)
@@ -1668,9 +1669,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Odd or hybrid fronts as a big edge who sets the edge and pushes the pocket (PFN, B/R).
 
-**Draft range:** Round 1 | Avg big board: 46.8 (14 boards) | Avg mock: 29.3 (3 mocks)
+**Draft range:** Round 2 | big board avg 46.8 (14/23 boards) | R1 mock avg 29.3 (3/19 mocks) | expected slot 47.2 | realistic range Picks 34 to 60
 
-**Stock note:** Declared Dec 14 (PFN tracker, TigerNet). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 50 and EDGE5, average big board 46.8, average mock 29.3.
+**Stock note:** Declared Dec 14 (PFN tracker, TigerNet). Listed as a bowl opt-out on the Covers bowl tracker. Consensus No. 50 and EDGE5, big board avg 46.8 (14/23 boards), R1 mock avg 29.3 (3/19 mocks).
 
 **Links**
 - Stats: [ESPN player page: Will Heldt](https://www.espn.com/college-football/player/_/id/5077977/will-heldt)
@@ -1700,9 +1701,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Gap and zone runner who creates on his own. Impact-starter upside if healthy, but needs to grow as a three-down back (PFN).
 
-**Draft range:** Round 2 | Avg big board: 49.6 (14 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 49.6 (14/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 51.0 | realistic range Picks 38 to 64
 
-**Stock note:** No declaration logged. Out for the rest of the season after a shoulder injury (ESPN, Nov 12); CBS Sports weighed whether a return to college in 2027 makes sense, but no return has been announced. Consensus No. 51 and RB2, average big board 49.6.
+**Stock note:** No declaration logged. Out for the rest of the season after a shoulder injury (ESPN, Nov 12); CBS Sports weighed whether a return to college in 2027 makes sense, but no return has been announced. Consensus No. 51 and RB2, big board avg 49.6 (14/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Kewan Lacy](https://www.espn.com/college-football/player/_/id/5086388/kewan-lacy)
@@ -1733,9 +1734,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Designated pass rusher in a rotation, similar to Nick Herbig or Donovan Ezeiruaku (B/R).
 
-**Draft range:** Round 2 | Avg big board: 53.0 (16 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 53.0 (16/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 52.0 | realistic range Picks 43 to 61
 
-**Stock note:** Senior, draft eligible. Opted out of the Gator Bowl vs. Auburn for the NFL draft (Covers bowl tracker, Dec 19). Consensus No. 52 and EDGE6, average big board 53.0.
+**Stock note:** Senior, draft eligible. Opted out of the Gator Bowl vs. Auburn for the NFL draft (Covers bowl tracker, Dec 19). Consensus No. 52 and EDGE6, big board avg 53.0 (16/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Clev Lubin](https://www.espn.com/college-football/player/_/id/5082149/clev-lubin)
@@ -1765,9 +1766,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Vertical receiver who can also separate underneath. B/R compares his speed to Jameson Williams.
 
-**Draft range:** Round 2 | Avg big board: 53.7 (14 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 53.7 (14/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 53.0 | realistic range Picks 45 to 61
 
-**Stock note:** No declaration logged. Said in November he plans to play in a bowl game (Heavy, Nov 23). Consensus No. 53 and WR9, average big board 53.7.
+**Stock note:** No declaration logged. Said in November he plans to play in a bowl game (Heavy, Nov 23). Consensus No. 53 and WR9, big board avg 53.7 (14/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Deuce Alexander](https://www.espn.com/college-football/player/_/id/5152158/deuce-alexander)
@@ -1798,9 +1799,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Run-stuffing defensive tackle in even or hybrid fronts, from shade nose to 3-tech (B/R, PFN). Early rotational piece or lower-tier starter short term (PFN).
 
-**Draft range:** Round 2 | Avg big board: 55.0 (12 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 55.0 (12/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 54.0 | realistic range Picks 45 to 63
 
-**Stock note:** No declaration logged. Junior; PFN notes he could return to school in 2027 to build his stock, but no decision has been announced. Consensus No. 54 and DT7, average big board 55.0.
+**Stock note:** No declaration logged. Junior; PFN notes he could return to school in 2027 to build his stock, but no decision has been announced. Consensus No. 54 and DT7, big board avg 55.0 (12/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Justin Scott](https://www.espn.com/college-football/player/_/id/5079678/justin-scott)
@@ -1830,9 +1831,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Hybrid fronts and wide alignments as a dynamic passing-down rusher, with three-down upside if he adds strength (PFN, B/R).
 
-**Draft range:** Round 2 | Avg big board: 50.4 (15 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 50.4 (15/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 55.0 | realistic range Picks 48 to 62
 
-**Stock note:** Senior, draft eligible. Named in an Ole Miss breach-of-contract lawsuit tied to his transfer (ESPN, July and Sept 2026). Consensus No. 55 and EDGE7, average big board 50.4. ESPN lists 244 pounds; board lists 256.
+**Stock note:** Senior, draft eligible. Named in an Ole Miss breach-of-contract lawsuit tied to his transfer (ESPN, July and Sept 2026). Consensus No. 55 and EDGE7, big board avg 50.4 (15/23 boards). ESPN lists 244 pounds; board lists 256.
 
 **Links**
 - Stats: [ESPN player page: Princewill Umanmielen](https://www.espn.com/college-football/player/_/id/4917971/princewill-umanmielen)
@@ -1863,9 +1864,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Hybrid-front gap penetrator. PFN compares him to David Onyemata.
 
-**Draft range:** Round 2 | Avg big board: 49.4 (13 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 49.4 (13/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 56.0 | realistic range Picks 45 to 67
 
-**Stock note:** Senior, draft eligible. B/R says his stock took a hit with a disappointing 2026. Consensus No. 56 and DT8, average big board 49.4.
+**Stock note:** Senior, draft eligible. B/R says his stock took a hit with a disappointing 2026. Consensus No. 56 and DT8, big board avg 49.4 (13/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Ahmad Moten Sr.](https://www.espn.com/college-football/player/_/id/4916996/ahmad-moten-sr)
@@ -1895,9 +1896,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Stand-up rusher in odd and hybrid fronts. Pass-rush specialist with impact-starter upside if he adds mass (PFN).
 
-**Draft range:** Round 1 | Avg big board: 52.7 (10 boards) | Avg mock: 27.2 (4 mocks)
+**Draft range:** Round 2 | big board avg 52.7 (10/23 boards) | R1 mock avg 27.2 (4/19 mocks) | expected slot 51.7 | realistic range Picks 37 to 66
 
-**Stock note:** No declaration logged. A fan site, LSU Odyssey (about Dec 15), reported he finished contract talks to return for 2027; that is not corroborated by the PFN declarations tracker, and a Yahoo/Roundtable Sports piece (Dec 16) predicted he declares. Treat as unconfirmed. Consensus No. 57 and EDGE8, average big board 52.7, average mock 27.2. ESPN lists 246 pounds; board lists 254.
+**Stock note:** No declaration logged. A fan site, LSU Odyssey (about Dec 15), reported he finished contract talks to return for 2027; that is not corroborated by the PFN declarations tracker, and a Yahoo/Roundtable Sports piece (Dec 16) predicted he declares. Treat as unconfirmed. Consensus No. 57 and EDGE8, big board avg 52.7 (10/23 boards), R1 mock avg 27.2 (4/19 mocks). ESPN lists 246 pounds; board lists 254.
 
 **Links**
 - Stats: [ESPN player page: Jordan Ross](https://www.espn.com/college-football/player/_/id/5112647/jordan-ross)
@@ -1928,9 +1929,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Guard or center projection, with center potentially the cleanest long-term fit (B/R). PFN compares him to Peter Skoronski.
 
-**Draft range:** Round 2 | Avg big board: 54.6 (14 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 54.6 (14/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 58.0 | realistic range Picks 43 to 73
 
-**Stock note:** Senior, draft eligible. Consensus No. 58 and OT8, average big board 54.6.
+**Stock note:** Senior, draft eligible. Consensus No. 58 and OT8, big board avg 54.6 (14/23 boards).
 
 **Links**
 - Stats: [ESPN player page: Carter Smith](https://www.espn.com/college-football/player/_/id/4819239/carter-smith)
@@ -1960,9 +1961,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Developmental tackle on either side, with swing-tackle value now and starter upside if footwork improves (PFN).
 
-**Draft range:** Round 2 | Avg big board: 58.3 (9 boards) | Avg mock: N/A
+**Draft range:** Round 2 | big board avg 58.3 (9/23 boards) | no R1 mock avg (0/19 mocks) | expected slot 59.0 | realistic range Picks 46 to 72
 
-**Stock note:** Senior, draft eligible per the board (Texas lists him as a senior). Consensus No. 59 and OT9, average big board 58.3 across 9 boards.
+**Stock note:** Senior, draft eligible per the board (Texas lists him as a senior). Consensus No. 59 and OT9, big board avg 58.3 (9/23 boards) across 9 boards.
 
 **Links**
 - Stats: [ESPN player page: Melvin Siani](https://www.espn.com/college-football/player/_/id/5121994/melvin-siani)
@@ -1992,9 +1993,9 @@ All 60 Top 60 prospects are listed below in consensus order, including No. 20 Bo
 
 **Scheme fit / projection:** Versatile edge in multiple fronts, a complementary rusher and strong run defender. B/R compares him to Kwity Paye or Keion White.
 
-**Draft range:** Round 2 | Avg big board: 49.7 (13 boards) | Avg mock: 24.5 (2 mocks)
+**Draft range:** Round 2 | big board avg 49.7 (13/23 boards) | R1 mock avg 24.5 (2/19 mocks, thin sample) | expected slot 60.0 | realistic range Picks 50 to 70
 
-**Stock note:** Senior, draft eligible. Confirmed his intention to enter the 2027 NFL Draft and will play in the Alamo Bowl (247Sports, Dec 16; SI, Dec 17). Consensus No. 60 and EDGE9, average big board 49.7, average mock 24.5.
+**Stock note:** Senior, draft eligible. Confirmed his intention to enter the 2027 NFL Draft and will play in the Alamo Bowl (247Sports, Dec 16; SI, Dec 17). Consensus No. 60 and EDGE9, big board avg 49.7 (13/23 boards), R1 mock avg 24.5 (2/19 mocks, thin sample).
 
 **Links**
 - Stats: [ESPN player page: Matayo Uiagalelei](https://www.espn.com/college-football/player/_/id/4871052/matayo-uiagalelei)

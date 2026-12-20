@@ -218,7 +218,7 @@ From builder feedback threads:
 - Default to a transparent consensus board (like the Draftcaster 300-deep Consensus Big Board) with the option to switch to any single outlet's board, a user-built board, or an uploaded CSV.
 - Stamp every board with its last update date and show risers and fallers since the last update.
 - Let users blend boards with weights (for example, 50 percent consensus, 50 percent own board).
-- Scouting card on every prospect inside the draft: measurables, production, strengths, weaknesses, scheme fit, projected range, average mock and big board ranks, and odds the player is available at your next pick.
+- Scouting card on every prospect inside the draft: measurables, production, strengths, weaknesses, scheme fit, projected range, R1 mock avg and big board ranks, and odds the player is available at your next pick.
 - Track declarations and return-to-school decisions, with a toggle to include returnees, as Draftanomics does.
 
 ### 5.4 Grading and post-draft breakdowns
@@ -233,7 +233,7 @@ From builder feedback threads:
 - Live war rooms for group drafts with timers, chat, commissioner controls and spectator mode, useful for live shows.
 - Shareable result links (not just screenshots), image cards sized for X, Instagram and YouTube thumbnails, and embeds.
 - Creator mode for radio and podcast hosts: host a room with listeners, publish the host's board as a selectable board, export a segment-ready recap with grades and trade log, and show "what the crowd drafted" for each team.
-- Community analytics: most popular picks by team and fan base, ADP by round, and trends over time.
+- Community analytics: most popular picks by team and fan base, average draft position by round, and trends over time.
 
 ## 6. Highest-leverage differentiators nobody fully nails
 

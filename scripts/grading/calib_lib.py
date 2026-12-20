@@ -134,11 +134,15 @@ def calibrate(C):
     for r in rows:
         anchor = float(r['consensus_rank'])
         k = r['mocks_counted']
-        w = k / N_MOCKS
-        if k:
+        # Thin Round 1 mock samples (0 to 2 of 19) must not pull expected slot.
+        # adjusted_avg_mock still counts misses as pick 33, but a 1- or 2-mock
+        # sample is too small to move grading, CPU value, or availability.
+        if k >= 3:
+            w = k / N_MOCKS
             mock_anchor = r['adjusted_avg_mock']
             exp = (1 - w) * anchor + w * mock_anchor
         else:
+            w = 0.0
             mock_anchor = None
             exp = anchor
         r['board_anchor'] = anchor
@@ -164,7 +168,7 @@ def calibrate(C):
             sd = r['slot_sd_from_boards']
             basis = 'board_spread_converted'
         # anchor disagreement between board anchor and mock anchor adds variance
-        if k and r['mock_weight'] < 1:
+        if k >= 3 and r['mock_weight'] < 1:
             w = r['mock_weight']
             gap = r['board_anchor'] - r['mock_anchor']
             sd = math.sqrt(sd ** 2 + w * (1 - w) * gap ** 2)
