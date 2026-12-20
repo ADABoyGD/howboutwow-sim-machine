@@ -253,3 +253,7 @@ Gavin: remove "R1 mock avg suppressed (thin sample)" style parts from the player
 - Numeric audit fields stay in data only: avg_mock, mocks_counted, avg_big_board, big_boards_counted, expected_draft_slot. Grading/CPU/availability still use expected_draft_slot, never avg_mock. This supersedes earlier README display instructions to show thin-sample labels or sample counts on screen; Gavin's display rule wins. Counts still belong in data and audit reports.
 - Grokbot: keep `role_detail` on every prospect in every data rebuild, regenerate it from scouting text when reports change, keep it short (max two role tags), and do not restore mock/thin-sample/count labels to the UI. Data fetch cache version bumped to data.json?v=20261220c.
 - simulator/index.html synced to live game file, including the mobile Best Available card rows.
+
+## Mobile player profile opens at top (Muse, Dec 20, 2026)
+
+Gavin: on mobile, tapping a player opened the profile at the bottom. Fix: at 760px and below the player dialog is fixed to the top of the screen (top 12px, centered, max-height 100dvh minus 24px), and card() resets dialog scrollTop to 0 on open and again in requestAnimationFrame, focusing the player name heading with preventScroll. Grokbot: keep the top anchor and scroll reset in rebuilds; do not let the profile open scrolled to the bottom or centered low in the iframe.
