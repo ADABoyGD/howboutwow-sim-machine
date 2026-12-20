@@ -300,3 +300,9 @@ Desktop Live Draft Board in-place updates and scroll tracking.
 Gavin wants to scroll the page down so the site header, DraftCaster masthead, toolbar, and needs/controls line move out of the way, with Live Draft Board + Best Available at the top of the screen and the workspace filling the rest of the laptop viewport.
 Site wrapper (tools/build-site.js) no longer locks desktop overflow/height; the frame is taller than the viewport and resizes to workspace offset + one full screen via a same-origin postMessage from the game. Game workspace height is calc(100dvh - var(--dc-workspace-offset)) on desktop, panels keep internal scroll. Mobile keeps the locked full-height frame.
 Grokbot: do not restore the desktop overflow:hidden full-height lock or shrink the workspace back under the header/toolbar in rebuilds. Also synced site PR #12 Living Weekly Stock Board + Recap Export/Howard Verdict into simulator/index.html so sim and live byte-match.
+
+## CPU Need Cap + Inner Scrollbars (Muse, Dec 20, 2026)
+
+Gavin flagged four safeties atop Best Available at pick 43. Diagnosis: Best Available list is pure consensus order (need pill is display only, All filter was selected), but CPU scoring overweighted need (55 scale, about 28 slots max) plus trench/QB/affinity bonuses, and only 3 teams carry S need 60+, so safeties (consensus 34/39/41/42) slid en masse. Sim: 3+ safeties atop BPA at 43 in about 80% of drafts before, about 40% after.
+
+Fix live and synced here: need scale 55 to 22 (about 11 slots max at default Need vs BPA 50), trench 10 to 5, QB urgency 25 to 15, position affinity cap 9 to 5. BPA stays consensus with modest need bump on CPU side. Inner panel scrollbars hidden visually; panels still scroll by wheel/touch. Grokbot: do not restore the old need scale or visible inner scrollbars.
