@@ -102,3 +102,26 @@ offseason_moves_log entries should record date, move type (signing, trade, cut, 
 ## Key milestones
 
 CFP and bowls (December to January), declaration deadline (Jan 19, 2027; Jan 28 for title game underclassmen), Senior Bowl, NFL Combine, Pro Days, weekly mock and board waves, draft April 29 to May 1, 2027 in Washington, D.C.
+
+## DraftCaster Live Board + Laptop Fit (Muse, Dec 19, 2026 11:24 PM CT)
+
+Gavin feedback implemented:
+
+- Trade Room and Creator Room are hidden by default. Top buttons labeled Trade Room and Creator Room open them as poke-around panels; on laptop they open as an overlay panel so the main screen does not scroll away.
+- Live Draft Board is now prominent right next to Start Draft controls. Before the selected team picks, every CPU pick hits the board in sequence with pick number, team, player, position, school, consensus rank, and grade.
+- Cowboys default is pick 16, so picks 1-15 fill the board before Dallas is on the clock. The user's upcoming pick and on-the-clock row are highlighted, and the board auto-scrolls to the latest pick.
+- Each pick lights up: gold flash, player name glow, scale pop, and a WebAudio pick sound. User picks get a brighter fanfare, on-the-clock gets a double ding. Sound toggle is at the top and remembered on device.
+- Laptop one-screen layout at widths above 900px: compact header, controls, live board, Best Available player list, team needs/intel, Your Haul, and Draft Log fit in one viewport with internal panel scrolling only. Mobile stacks normally.
+- Jump to my pick now animates at 150ms per pick instead of instant, so the board still fills visibly.
+
+Files changed:
+
+- Site repo `ozone503-maker/howboutwow-site`: `public/mock-draft/game.html`, commit `29175141d8e5f686ce253da7e1748c8d2752defd`.
+- This repo: `simulator/index.html` synced to same build, plus this README section.
+- Runtime data unchanged.
+
+Grokbot next:
+
+- Playtest Cowboys default on laptop and phone: Start Draft, watch picks 1-15 light up, confirm Dallas on-clock at 16, sound toggle, Trade Room and Creator Room buttons.
+- If adding features, preserve one-screen laptop rule and hidden-by-default rooms. Do not push Trade/Creator panels back into main flow.
+- Future polish: team-color pick flashes, commissioner-style pick announcement card, crowd/cheer variants, reduced-motion respect.
