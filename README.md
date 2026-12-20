@@ -352,3 +352,16 @@ Gavin asked Muse to build the mock draft simulator from this repo data and add a
 4. Upgrade grading to full `data/grading_calibration_2027.json` ledger, expected-slot availability odds from `data/expected_slot_calibration_2027.csv`, future-pick trades, CPU-to-CPU trades, multiplayer/creator rooms, shareable result links with encoded state, 16:9/9:16 recap export.
 5. Keep projected order/comp picks labeled projections. Update board stamp when data refreshes.
 6. Do not post launch announcement without Gavin approval. Banner was Gavin-approved Dec 19, 2026.
+
+### Ranked improvement ideas (Muse, for Gavin)
+
+1. **Shareable result links and recap cards.** Encode draft state in URL, generate 16:9 YouTube and 9:16 Shorts/TikTok recap image. This is the growth loop creators will actually use.
+2. **Full grading ledger.** Wire `grading_calibration_2027.json` explainable grades, expected-slot availability odds, trade surplus, anti-cheese caps. Teach why a pick graded that way.
+3. **Real trade room.** Future picks, CPU-to-CPU trades, counteroffers, Ask Price quotes, QB premium, GM personality acceptance thresholds.
+4. **Player media layer.** Fill film/highlight/stats/news links ranks 1-22 and 61-300, profiles ranks 20-21, headshots/school colors where rights allow.
+5. **Creator rooms.** Multiplayer war room, audience voting on pick/trade, pick timer, webcam safe zone, host board import CSV.
+6. **Cowboys mode.** Dallas-specific needs timeline, Jerry/Stephen tendency intel, what-if trade scenarios, link each Cowboys pick to show/blog discussion.
+7. **Living board.** Weekly consensus refresh, stock up/down arrows, declaration tracker, injury/news flags, last-updated stamp on screen.
+8. **Roster context.** Cap, contracts, depth chart, veterans in trades, post-draft roster projection.
+9. **Draft recap show tie-in.** One-click export for Gavin/Newbear recap, best/worst pick debate prompts, Howard Boutwow grade column draft.
+10. **Email capture at results.** Save/share moment only, newsletter opt-in remembered on device, leaderboard for best class grade by team.
