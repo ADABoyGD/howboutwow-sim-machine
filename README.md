@@ -1,4 +1,4 @@
-# How Bout Wow's Ultimate NFL Draft Simulator
+# How Bout Wow's NFL Draft Simulator
 
 Durable 2027 NFL Draft Simulator workspace for How Bout Wow. This repository holds the consensus board, team needs, GM tendencies, trade math, grading calibration, product research, and rebuild scripts that power the simulator on [howboutwow.com](https://howboutwow.com).
 
@@ -6,7 +6,7 @@ Last data refresh: Saturday, December 19, 2026 (CT). Initial repository sync: De
 
 ## Product Vision and Brand
 
-**How Bout Wow's Ultimate NFL Draft Simulator** is a fan-facing product hosted on `howboutwow.com`. The goal is to drive traffic and growth by giving draft fans a simulator that teaches real front-office thinking while they play.
+**How Bout Wow's NFL Draft Simulator** is a fan-facing product hosted on `howboutwow.com`. The goal is to drive traffic and growth by giving draft fans a simulator that teaches real front-office thinking while they play.
 
 The product educates fans while they simulate by surfacing real front-office intelligence on screen:
 
@@ -40,7 +40,7 @@ Player cards carry curated film, highlight, and game cutup links, college stats,
 | 151 to 300 | Clean deep links, upgraded as players rise on the board |
 | Refresh cadence | Links refresh alongside board updates |
 
-The current durable board already stores measurables, class year, draft status, consensus ranks, mock averages, projected range, and 22 radio-ready scouting reports. Media and news links are the next product layer on top of that board.
+The current durable board already stores measurables, class year, draft status, consensus ranks, mock averages, projected range, and 58 radio-ready scouting reports covering Top 60 ranks 1-19 and 22-60. Ranks 23 to 60 now include verified 2026 stats, 3 strengths, 3 weaknesses, scheme fit, stock/declaration notes, and 6 to 8 live-checked ESPN/Tankathon/YouTube/scouting/news links per player. Ranks 20 and 21 remain unprofiled, matching the prior packet. Media and news links for ranks 1-22 and 61-300 are the next product layer on top of that board.
 
 ### Creator Mode (16:9 Broadcast / Screen-Share Layout)
 
@@ -97,7 +97,7 @@ Full research lives in `reports/mock_draft_simulator_review.md`. Product notes l
 | Round 1 mock drafts averaged | 19 |
 | Source records | 52 (42 averaged in) |
 | Returning players excluded | 14 |
-| Radio-ready scouting profiles | 22 |
+| Radio-ready scouting profiles | 58 (Top 60 ranks 1-19 and 22-60; ranks 20 and 21 still unprofiled) |
 | Projected 7-round picks | 257 (224 standard + 33 projected compensatory) |
 | Traded picks in the projected order | 65 |
 | NFL teams | 32 |
@@ -118,7 +118,8 @@ Pick counts by round in the projected 2027 order: Round 1 = 32, Round 2 = 32, Ro
 
 | File | Purpose | Key counts |
 |---|---|---|
-| `data/consensus_board_2027.json` | Full 2027 Profiler consensus dataset: metadata, methodology, excluded returning players, sources, and every prospect with source ranks, mock picks, averages, consensus score, and scouting reports where profiled | 300 prospects, 52 sources, 23 boards averaged, 19 mocks averaged, 22 scouting reports, 14 excluded returnees |
+| `data/consensus_board_2027.json` | Full 2027 Profiler consensus dataset: metadata, methodology, excluded returning players, sources, and every prospect with source ranks, mock picks, averages, consensus score, scouting reports where profiled, and media links for ranks 23-60 | 300 prospects, 52 sources, 23 boards averaged, 19 mocks averaged, 58 scouting reports, 38 players with 6 to 8 media links, 14 excluded returnees |
+| `data/scouting_reports_23_60.json` | Standalone export of the 38 verified scouting reports for consensus ranks 23-60, including broadcast hooks, 2026 production, 3 strengths, 3 weaknesses, league-neutral scheme fit, stock/declaration notes, 6 to 8 live-checked media links, and sources | 38 reports |
 | `data/consensus_board_2027.csv` | Flat table of the same 300-player board for spreadsheet and CSV import | 300 rows, 18 columns |
 | `data/sources_2027.json` | Every board, mock, and consensus reference with outlet, author, date, type, depth, URL, access notes, and whether it is averaged in | 52 sources (24 big boards, 24 mock drafts, 4 consensus references); 42 averaged in |
 | `data/team_needs_2027.json` | 32-team needs tracker: consensus Top 3 Pre-2027 FA needs, source lists, by-position index, weighted needs, and offseason move log schema | 32 teams, Top 3 needs each, 6 weighted needs each, 11 position codes, phase Pre-Free Agency |
@@ -137,9 +138,9 @@ Pick counts by round in the projected 2027 order: Round 1 = 32, Round 2 = 32, Ro
 
 | File | Purpose | Key counts |
 |---|---|---|
-| `reports/top_prospects_2027.md` | Radio-ready scouting packet: top 25 table plus full profiles | Top 25 table, 22 scouting profiles |
+| `reports/top_prospects_2027.md` | Radio-ready scouting packet: Top 60 table plus full profiles. Ranks 23-60 include verified 2026 stats, 3 strengths, 3 weaknesses, scheme fit, stock/declaration notes, and 6 to 8 live-checked ESPN/Tankathon/YouTube/scouting/news links per player | Top 60 table, 58 scouting profiles |
 | `reports/gm_tendencies_summary_2027.md` | Readable GM tendency briefing: most active traders, trade-up and trade-down leaders, trench builders, Cowboys and Steelers profiles, and all 32 slider rows | 32 teams |
-| `reports/simulator_product_spec_notes.md` | Product spec notes for the Ultimate NFL Draft Simulator: education pillar, player cards, Creator Mode, and draft controls | 4 core pillars |
+| `reports/simulator_product_spec_notes.md` | Product spec notes for the NFL Draft Simulator: education pillar, player cards, Creator Mode, and draft controls | 4 core pillars |
 | `reports/mock_draft_simulator_review.md` | Full competitor teardown and improvement blueprint, with feature table, user feedback, and sources | 9 simulators in the comparison table, plus challenger notes |
 | `reports/mock_draft_simulator_teardown.canvas.tsx` | Interactive canvas version of the teardown for side-by-side review | Core and challenger simulator cards, praise and complaint quotes |
 
@@ -154,6 +155,7 @@ These rebuild scripts were written against the original Profiler workspace (`/wo
 | `scripts/finalize.py` | Builds the earlier top-60 dataset, CSV, sources file, and markdown report |
 | `scripts/finalize_300.py` | Builds the 300-player JSON, CSV, and sources file from the 300-player compute output |
 | `scripts/report_300.py` | Rebuilds `reports/top_prospects_2027.md` from `data/consensus_board_2027.json` |
+| `scripts/verify_reports_23_60.py` | Verifies the 38 ranks 23-60 scouting reports: completeness, standalone export match, markdown coverage, zero em-dashes, and live media-link checks |
 | `scripts/build_team_needs.py` | Builds `data/team_needs_2027.json` from parsed needs snapshots |
 | `scripts/build_weighted_needs_2027.py` | Adds 6 weighted needs per team and writes `data/team_needs_2027.csv` |
 | `scripts/build_draft_picks_2027.py` | Builds the 257-pick 2027 inventory JSON and CSV, including trades, comps, and chart values |
@@ -207,7 +209,9 @@ These rebuild scripts were written against the original Profiler workspace (`/wo
 | `projected_range` | Top 5, Top 10, Round 1, Round 2, Round 3, Rounds 4-5, Rounds 6-7, Late Day 3 / Priority FA |
 | `previous_top60_rank` | Rank in the initial top 60 edition, if listed there |
 | `note` | Short trend, declaration, or mock landing note |
-| `scouting_report` | production, strengths, weaknesses, scheme_fit, note (profiled players only) |
+| `scouting_report` | production, strengths, weaknesses, scheme_fit, note (profiled players only). Ranks 23-60 also store broadcast_hook and stock_note |
+| `media_links` | 6 to 8 live-checked stats, film, highlights, news, and scouting links (ranks 23-60) |
+| `sources` | Source URLs used to verify the scouting report (ranks 23-60) |
 
 ### Methodology (300 edition)
 
@@ -216,6 +220,10 @@ These rebuild scripts were written against the original Profiler workspace (`/wo
 3. The initial top 60 edition used a rank-based adjusted average. With boards from 25 to 600 deep, that method compressed ranks past 100 and lifted players listed on only one deep board, so the 300 edition uses the depth-adjusted score. `previous_top60_rank` shows how the top moved.
 4. Projected range: Top 5 or Top 10 when the adjusted mock average is 5.5 or less, or 10.5 or less. Otherwise Round 1 for ranks 1 to 32 or players in 3 or more Round 1 mocks; Round 2 for ranks 33 to 64; Round 3 for 65 to 100; Rounds 4-5 for 101 to 170; Rounds 6-7 for 171 to 260; Late Day 3 / Priority FA for 261 to 300.
 5. Players listed as returning to school on the PFN declarations tracker are excluded. The excluded list is in `metadata.excluded_returning`.
+
+### Scouting report editorial rule
+
+All player scouting reports are strictly league-neutral. Scheme fit is described in general football terms and is not tied to any single team's coordinator or scheme, so fans of all 32 teams get clean, unbiased intel.
 
 ## Team needs tracker
 
@@ -262,7 +270,7 @@ Each of the 300 prospects has an expected draft slot, board spread, realistic ra
 
 1. Refresh raw snapshots: Tankathon big board and mock, CBS prospect rankings and Renner top 200 article, Drafttek big board pages 1 to 4 (600 players) and mock, PFN big board and declarations tracker, and the MDDB pages for each analyst board and mock (latest edition per analyst). ESPN pages need a fetch tool; curl gets HTTP 202.
 2. Re-parse into the raw JSON files, then run `python3 scripts/build_consensus.py`, `python3 scripts/build_300.py`, `python3 scripts/finalize_300.py`, and `python3 scripts/report_300.py`.
-3. Update scouting text with newly verified stats only.
+3. Update scouting text with newly verified stats only. Keep every report league-neutral, with scheme fit in general football terms.
 4. Check declaration and return news (PFN and Fox Sports declaration trackers) and remove players who return to school.
 5. Rebuild dependent files: team needs, draft picks, GM tendencies, trade pricing, and grading calibration.
 6. Keep zero em-dashes in every output. Use N/A for missing mock averages.
@@ -293,3 +301,13 @@ Initial sync of the durable Profiler / Simulator workspace into `ADABoyGD/howbou
 - Added `reports/` with 22 radio-ready scouting profiles, the GM tendencies summary, product spec notes, the mock draft simulator teardown, and the teardown canvas.
 - Added `scripts/` for consensus, needs, picks, GM tendencies, trade pricing, and grading rebuilds.
 - Wrote this master README from the technical inventory, product spec, and teardown highlights so later sessions can append changelog entries below this one.
+
+### 2026-12-19 (Update 2)
+
+Expanded the Top 60 scouting packet, applied a league-neutral editorial pass, and renamed the product to NFL Draft Simulator.
+
+- Added 38 verified scouting reports for consensus ranks 23-60, including verified 2026 stats, 3 strengths, 3 weaknesses, scheme fit, stock/declaration notes, and 6 to 8 live-checked ESPN/Tankathon/YouTube/scouting/news links per player.
+- Expanded ranks 27 (Kelley Jones) and 32 (Arch Manning) from short reports to full verified profiles, and expanded `reports/top_prospects_2027.md` cleanly to a Top 60 table plus full reports.
+- Added `data/scouting_reports_23_60.json` as a standalone export of the 38 new reports, and `scripts/verify_reports_23_60.py` to check completeness, markdown coverage, and live links.
+- Applied a league-neutral editorial pass across Top 60 scheme-fit language so reports describe fit in general football terms and stay unbiased for fans of all 32 teams.
+- Renamed the product to NFL Draft Simulator in this README and in `reports/simulator_product_spec_notes.md`.

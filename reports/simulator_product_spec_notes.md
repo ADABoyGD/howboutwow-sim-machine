@@ -1,4 +1,4 @@
-# Ultimate NFL Draft Simulator: Product Spec Notes (Gavin Dawson)
+# NFL Draft Simulator: Product Spec Notes (Gavin Dawson)
 
 Last updated: December 19, 2026
 
