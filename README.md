@@ -1,12 +1,12 @@
-# How Bout Wow's NFL Draft Simulator
+# DraftCaster: The Ultimate NFL Draft Simulator
 
-Durable 2027 NFL Draft Simulator workspace for How Bout Wow. This repository holds the consensus board, team needs, GM tendencies, trade math, grading calibration, product research, and rebuild scripts that power the simulator on [howboutwow.com](https://howboutwow.com).
+Durable DraftCaster workspace for How Bout Wow. DraftCaster: The Ultimate NFL Draft Simulator. This repository holds the consensus board, team needs, GM tendencies, trade math, grading calibration, product research, and rebuild scripts that power the simulator on [howboutwow.com](https://howboutwow.com).
 
 Last data refresh: Saturday, December 19, 2026 (CT). Initial repository sync: December 19, 2026.
 
 ## Product Vision and Brand
 
-**How Bout Wow's NFL Draft Simulator** is a fan-facing product hosted on `howboutwow.com`. The goal is to drive traffic and growth by giving draft fans a simulator that teaches real front-office thinking while they play.
+**DraftCaster: The Ultimate NFL Draft Simulator** is a fan-facing How Bout Wow product hosted on `howboutwow.com/draftcaster/` (legacy route `/mock-draft/` also works). The goal is to drive traffic and growth by giving draft fans a simulator that teaches real front-office thinking while they play.
 
 The product educates fans while they simulate by surfacing real front-office intelligence on screen:
 
@@ -140,7 +140,7 @@ Pick counts by round in the projected 2027 order: Round 1 = 32, Round 2 = 32, Ro
 |---|---|---|
 | `reports/top_prospects_2027.md` | Radio-ready scouting packet: Top 60 table plus full profiles. Ranks 23-60 include verified 2026 stats, 3 strengths, 3 weaknesses, scheme fit, stock/declaration notes, and 6 to 8 live-checked ESPN/Tankathon/YouTube/scouting/news links per player | Top 60 table, 58 scouting profiles |
 | `reports/gm_tendencies_summary_2027.md` | Readable GM tendency briefing: most active traders, trade-up and trade-down leaders, trench builders, Cowboys and Steelers profiles, and all 32 slider rows | 32 teams |
-| `reports/simulator_product_spec_notes.md` | Product spec notes for the NFL Draft Simulator: education pillar, player cards, Creator Mode, and draft controls | 4 core pillars |
+| `reports/simulator_product_spec_notes.md` | Product spec notes for DraftCaster: education pillar, player cards, Creator Mode, and draft controls | 4 core pillars |
 | `reports/mock_draft_simulator_review.md` | Full competitor teardown and improvement blueprint, with feature table, user feedback, and sources | 9 simulators in the comparison table, plus challenger notes |
 | `reports/mock_draft_simulator_teardown.canvas.tsx` | Interactive canvas version of the teardown for side-by-side review | Core and challenger simulator cards, praise and complaint quotes |
 
@@ -419,3 +419,15 @@ Gavin clarified: Muse should integrate the top five ranked improvements first, t
 - Multiplayer war room needs backend/room state; current voting is local creator/audience-on-same-screen only.
 - Playtest full Cowboys 7-round mock, Round 1-only mock, share link decode, recap card downloads, custom CSV import, Ask Price/counter, CPU-to-CPU trade announcement.
 - Do not post launch announcement without Gavin approval.
+
+
+## DraftCaster Rebrand (Muse, Dec 19, 2026 night CT)
+
+Gavin named the product **DraftCaster: The Ultimate NFL Draft Simulator** per updated Grokbot notes.
+
+- Live primary route: https://howboutwow.com/draftcaster/
+- Legacy route kept working: https://howboutwow.com/mock-draft/
+- Homepage banner, homepage game promo, Arcade card, page title/meta, simulator header, share text, recap cards, and this README rebranded to DraftCaster.
+- Sitemap includes `/draftcaster/` and `/mock-draft/`.
+- Simulator source remains `simulator/index.html` here and `public/mock-draft/game.html` in the site repo; runtime data paths unchanged.
+- Grokbot: use DraftCaster name in future notes, data refreshes, and product copy. Do not post a launch announcement without Gavin approval.
