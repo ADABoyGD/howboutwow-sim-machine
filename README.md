@@ -347,3 +347,8 @@ New motivated-buyer engine in buildTradeOffers(): every unique team picking with
 - Trade-down offers render only on the clock; during CPU picks the desk shows a placeholder naming your next pick, never blank white.
 - On the clock the right rail gets .offerslive: Your Haul compacts, Trade Desk gets a gold outline/flash, first offer above the fold. Trade-down offers button shows the count.
 - Trade offers / Trade-down offers buttons postMessage draftcaster-scroll-to with the desk offset; the site wrapper scrolls the parent page to the Trade Desk top. Do not restore scrollIntoView block:nearest inside the tall iframe, it stops at the board.
+
+## Your Haul grade strip (Dec 20, 2026, Muse)
+- Gavin: final Your Haul grade smaller, just the orange line at the top, more space for players so he does not scroll beyond two players.
+- Grade is now one compact strip: orange top line, DRAFT GRADE label and small grade pill on one line; Remaining Picks label and pills share one line.
+- Haul player list max-height raised to min(44dvh, 400px) desktop / 48dvh mobile (was 118px, about two players), so most of a class shows without scrolling. On the clock with live offers it caps at 132px so the Trade Desk stays visible. Grokbot: do not restore the big grade box or the 88/118px haul cap.
